@@ -1,0 +1,13 @@
+{
+  "title": "Voice Browser Suite",
+  "modules": {
+    "foundational": "foundational.ttl",
+    "voicexml": "voicexml.ttl",
+    "ssml": "ssml.ttl",
+    "srgs": "srgs.ttl",
+    "pls": "pls.ttl",
+    "emma": "emma.ttl",
+    "mediatypes": "mediatypes.ttl",
+    "alignment": "alignment.ttl"
+  }
+}

@@ -1,0 +1,37 @@
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# T2 alignment. This module does not import the XML ontology, the Namespaces
+# ontology, or the DOM ontology. markup:alignsWith is the markup property.
+# It is not redeclared here. A triple here is not rdfs:subClassOf.
+
+<https://hiltonroscoe.com/ns/gufo/voice#alignment> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/voice#> ;
+    dc:title "Voice Browser alignment"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment """
+        Same idea, cited edition is not the modeled edition.
+        A VoiceXML, SSML, SRGS, PLS, or EMMA document aligns with the XML
+        document of the Fifth Edition and is not a subclass of it.
+        A VoiceXML document aligns with a namespace-well-formed document and
+        is not a subclass of it. The cited Namespaces edition is not the
+        Third Edition of 8 December 2009.
+    """@en .
+
+dct:license a owl:AnnotationProperty .
+
+voice:VoiceXmlDocument markup:alignsWith <https://hiltonroscoe.com/ns/gufo/xml#Document> .
+voice:VoiceXmlDocument markup:alignsWith <https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceWellFormedDocument> .
+voice:VoiceXmlElement markup:alignsWith <https://hiltonroscoe.com/ns/gufo/xml#Element> .
+voice:VoiceXmlElement markup:alignsWith <https://hiltonroscoe.com/ns/gufo/xmlns#NamespaceWellFormedElement> .
+voice:VoiceXmlAttribute markup:alignsWith <https://hiltonroscoe.com/ns/gufo/xml#Attribute> .
+voice:SsmlDocument markup:alignsWith <https://hiltonroscoe.com/ns/gufo/xml#Document> .
+voice:SsmlElement markup:alignsWith <https://hiltonroscoe.com/ns/gufo/xml#Element> .
+voice:SrgsXmlDocument markup:alignsWith <https://hiltonroscoe.com/ns/gufo/xml#Document> .
+voice:LexiconDocument markup:alignsWith <https://hiltonroscoe.com/ns/gufo/xml#Document> .
+voice:EmmaDocument markup:alignsWith <https://hiltonroscoe.com/ns/gufo/xml#Document> .
+voice:EmmaElement markup:alignsWith <https://hiltonroscoe.com/ns/gufo/xml#Element> .

@@ -1,0 +1,84 @@
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://hiltonroscoe.com/ns/gufo/voice#pls> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/voice#> ;
+    dc:title "PLS constructs"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "Phase 5. PLS 1.0, 14 October 2008. This module imports the spine only. It does not declare a URI class."@en .
+
+skos:definition a owl:AnnotationProperty .
+cov:clauseNumber a owl:AnnotationProperty .
+dct:license a owl:AnnotationProperty .
+
+voice:PlsLanguage a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:FormalLanguage ;
+    rdfs:label "PLS language"@en ;
+    skos:definition "The rule-set of the pronunciation-lexicon recommendation of 14 October 2008."@en ;
+    cov:clauseNumber "S1" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType."@en .
+voice:LexiconDocument a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "pronunciation lexicon document"@en ;
+    skos:definition "A document whose root is a lexicon element."@en ;
+    cov:clauseNumber "S3.1" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:Kind. Not a subclass of the XML document class. The SSML lexicon element points at this document and is not this document."@en .
+voice:PlsElement a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "PLS element"@en ;
+    skos:definition "An element of a pronunciation lexicon."@en ;
+    rdfs:comment "Particular: object. Stereotype: gufo:Kind. The lexicon root and the lexeme children specialize this kind."@en .
+voice:PlsLexiconRoot a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:PlsElement ;
+    rdfs:label "lexicon root"@en ;
+    skos:definition "The root element of a pronunciation lexicon."@en ;
+    cov:clauseNumber "S4.1" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. This is the PLS root, not the SSML lexicon element that references a lexicon."@en .
+voice:Grapheme a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:PlsElement ;
+    rdfs:label "grapheme"@en ;
+    skos:definition "An element that carries the written form of a lexeme."@en ;
+    cov:clauseNumber "S4.5" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind."@en .
+voice:PlsPhoneme a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:PlsElement ;
+    rdfs:label "PLS phoneme"@en ;
+    skos:definition "An element that carries a pronunciation of a lexeme. It is not an SSML phoneme element."@en ;
+    cov:clauseNumber "S4.6" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind."@en .
+voice:Alias a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:PlsElement ;
+    rdfs:label "alias"@en ;
+    skos:definition "An element that carries an alternate written form."@en ;
+    cov:clauseNumber "S4.7" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind."@en .
+voice:ExampleElement a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:PlsElement ;
+    rdfs:label "example element"@en ;
+    skos:definition "An element that carries an example of a lexeme."@en ;
+    cov:clauseNumber "S4.8" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind."@en .
+voice:PlsMetaElement a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:PlsElement ;
+    rdfs:label "PLS meta"@en ;
+    skos:definition "A meta element in a lexicon."@en ;
+    cov:clauseNumber "S4.2" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind."@en .
+voice:PlsProcessor a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Object ;
+    rdfs:label "PLS processor"@en ;
+    skos:definition "A processor that reads pronunciation lexicons."@en ;
+    cov:clauseNumber "S3.2.3" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:Kind. Direct parent gufo:Object. No finer gUFO class applies: a program is not a functional complex, a collection, or a quantity."@en .
+voice:LexiconDocument owl:disjointWith voice:SsmlDocument .
+voice:PlsPhoneme owl:disjointWith voice:SsmlPhonemeElement .
+voice:PlsLexiconRoot owl:disjointWith voice:LexiconElement .
+voice:LexiconDocument owl:disjointWith voice:VoiceXmlDocument .

@@ -1,0 +1,2606 @@
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://hiltonroscoe.com/ns/gufo/voice#coverage> a owl:Ontology ;
+    dc:title "Voice Browser clause coverage"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "One registry entry per manifest leaf. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology."@en .
+
+voice:Coverage-w3c-recommendation-10-february-2009-2 a cov:ClauseCoverage ;
+    cov:clauseNumber "w3c-recommendation-10-february-2009" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section W3C Recommendation states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-abstract-3 a cov:ClauseCoverage ;
+    cov:clauseNumber "abstract" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-status-4 a cov:ClauseCoverage ;
+    cov:clauseNumber "status" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-conv-5 a cov:ClauseCoverage ;
+    cov:clauseNumber "conv" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section fixes how requirement keywords and namespace prefixes are read. It does not add an annotation construct." .
+
+voice:Coverage-toc-6 a cov:ClauseCoverage ;
+    cov:clauseNumber "toc" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-s1-1-8 a cov:ClauseCoverage ;
+    cov:clauseNumber "s1.1" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:EmmaLanguage .
+
+voice:Coverage-s1-2-9 a cov:ClauseCoverage ;
+    cov:clauseNumber "s1.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.2 Terminology states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-s2-1-11 a cov:ClauseCoverage ;
+    cov:clauseNumber "s2.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2. 1 Data model states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-s2-2-12 a cov:ClauseCoverage ;
+    cov:clauseNumber "s2.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2. 2 EMMA namespace prefixes states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-s3-1-14 a cov:ClauseCoverage ;
+    cov:clauseNumber "s3.1" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:EmmaDocument .
+
+voice:Coverage-s3-2-15 a cov:ClauseCoverage ;
+    cov:clauseNumber "s3.2" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Interpretation .
+
+voice:Coverage-s3-3-16 a cov:ClauseCoverage ;
+    cov:clauseNumber "s3.3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 3.3 Container elements states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-s3-3-1-17 a cov:ClauseCoverage ;
+    cov:clauseNumber "s3.3.1" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:OneOf .
+
+voice:Coverage-s3-3-2-18 a cov:ClauseCoverage ;
+    cov:clauseNumber "s3.3.2" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Group .
+
+voice:Coverage-s3-3-2-1-19 a cov:ClauseCoverage ;
+    cov:clauseNumber "s3.3.2.1" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:GroupInfo .
+
+voice:Coverage-s3-3-3-20 a cov:ClauseCoverage ;
+    cov:clauseNumber "s3.3.3" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Sequence .
+
+voice:Coverage-s3-4-21 a cov:ClauseCoverage ;
+    cov:clauseNumber "s3.4" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Lattice .
+
+voice:Coverage-s3-4-1-22 a cov:ClauseCoverage ;
+    cov:clauseNumber "s3.4.1" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:EmmaArc, voice:EmmaNode .
+
+voice:Coverage-s3-4-2-23 a cov:ClauseCoverage ;
+    cov:clauseNumber "s3.4.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Annotations on a lattice are an open set of attributes. OWL 2 DL does not close that set. voice:Lattice is the element that bears them." .
+
+voice:Coverage-s3-4-3-24 a cov:ClauseCoverage ;
+    cov:clauseNumber "s3.4.3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Relative timestamps on a lattice are a clock calculation along arcs. OWL 2 DL does not state that arithmetic. voice:EmmaArc is the arc." .
+
+voice:Coverage-s3-5-25 a cov:ClauseCoverage ;
+    cov:clauseNumber "s3.5" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Literal .
+
+voice:Coverage-s4-1-1-28 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.1.1" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:EmmaModel .
+
+voice:Coverage-s4-1-2-29 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.1.2" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:DerivedFrom .
+
+voice:Coverage-s4-1-3-30 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.1.3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.1.3 Reference to grammar used: lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-s4-1-4-31 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.1.4" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:EmmaInfo .
+
+voice:Coverage-s4-1-5-32 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.1.5" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.1.5 Endpoint reference: lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-s4-2-1-34 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2.1 Tokens of input: emma:tokens states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-s4-2-2-35 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-s4-2-3-36 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.3" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:NoInput .
+
+voice:Coverage-s4-2-4-37 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.4" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Uninterpreted .
+
+voice:Coverage-s4-2-5-38 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.5" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:EmmaLang .
+
+voice:Coverage-s4-2-6-39 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.6" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2.6 Reference to signal: emma:signal lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-s4-2-7-40 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.7" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2.7 Media type: emma:media-type states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-s4-2-8-41 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.8" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Confidence .
+
+voice:Coverage-s4-2-9-42 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.9" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2.9 Input source: emma:source states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-s4-2-10-1-44 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.10.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2.10.1 Absolute timestamps: states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-s4-2-10-2-45 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.10.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2.10.2 Relative timestamps: states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-s4-2-10-3-46 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.10.3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2.10.3 Duration of input: states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-s4-2-10-4-47 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.10.4" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2.10.4 Composite Input and Relative states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-s4-2-11-48 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.11" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2.11 Medium, mode, and function of user inputs: states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-s4-2-12-49 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.12" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2.12 Composite multimodality: states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-s4-2-13-50 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.13" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2.13 Cost: emma:cost attribute lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-s4-2-14-51 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.14" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2.14 Endpoint properties: lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-s4-2-15-52 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.15" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2.15 Reference to emma:grammar lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-s4-2-16-53 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.16" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2.16 Reference to emma:model lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-s4-2-17-54 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.2.17" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2.17 Dialog turns: emma:dialog-turn states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-s4-3-55 a cov:ClauseCoverage ;
+    cov:clauseNumber "s4.3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Annotation scope walks ancestors and descendants. OWL 2 DL does not state that tree walk. The annotation classes are the attributes encoded in the attribute sections." .
+
+voice:Coverage-s5-1-57 a cov:ClauseCoverage ;
+    cov:clauseNumber "s5.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-s5-2-58 a cov:ClauseCoverage ;
+    cov:clauseNumber "s5.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.2 Using EMMA with other Namespaces states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-s5-3-59 a cov:ClauseCoverage ;
+    cov:clauseNumber "s5.3" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:EmmaProcessor .
+
+voice:Coverage-appendices-60 a cov:ClauseCoverage ;
+    cov:clauseNumber "appendices" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendices states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-appA-61 a cov:ClauseCoverage ;
+    cov:clauseNumber "appA" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-media-type-registration-63 a cov:ClauseCoverage ;
+    cov:clauseNumber "media-type-registration" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section B.1 Registration of MIME media states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-appC-64 a cov:ClauseCoverage ;
+    cov:clauseNumber "appC" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix C. emma:hook and SRGS lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-appD-65 a cov:ClauseCoverage ;
+    cov:clauseNumber "appD" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix D. EMMA event interface lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-appE1-67 a cov:ClauseCoverage ;
+    cov:clauseNumber "appE1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section E.1 Normative references lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-appE2-68 a cov:ClauseCoverage ;
+    cov:clauseNumber "appE2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section E.2 Informative references lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-appF-69 a cov:ClauseCoverage ;
+    cov:clauseNumber "appF" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-appG-70 a cov:ClauseCoverage ;
+    cov:clauseNumber "appG" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-date-72 a cov:ClauseCoverage ;
+    cov:clauseNumber "date" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section W3C Recommendation 14 October 2008 states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-Status-73 a cov:ClauseCoverage ;
+    cov:clauseNumber "Status" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-contents-74 a cov:ClauseCoverage ;
+    cov:clauseNumber "contents" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S1-75 a cov:ClauseCoverage ;
+    cov:clauseNumber "S1" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:PlsLanguage .
+
+voice:Coverage-S1-1-0-77 a cov:ClauseCoverage ;
+    cov:clauseNumber "S1.1.0" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Informative Note: lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-S1-2-78 a cov:ClauseCoverage ;
+    cov:clauseNumber "S1.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.2. How ASR Uses PLS states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-S1-3-79 a cov:ClauseCoverage ;
+    cov:clauseNumber "S1.3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.3. How VoiceXML Applications Use PLS states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-S1-4-80 a cov:ClauseCoverage ;
+    cov:clauseNumber "S1.4" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.4. What PLS does not Support states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-S1-5-81 a cov:ClauseCoverage ;
+    cov:clauseNumber "S1.5" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.5. Glossary of Terms states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-term-uri-82 a cov:ClauseCoverage ;
+    cov:clauseNumber "term-uri" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "A pronunciation alphabet is identified by a URI. This ontology does not declare a URI class. The alphabet registry is not an OWL enumeration. voice:PlsPhoneme names the element that carries an alphabet." .
+
+voice:Coverage-S2-0-83 a cov:ClauseCoverage ;
+    cov:clauseNumber "S2.0" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Informative Note: lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-S2-1-84 a cov:ClauseCoverage ;
+    cov:clauseNumber "S2.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Informative Note: lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-S2-2-85 a cov:ClauseCoverage ;
+    cov:clauseNumber "S2.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Informative Note: lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-S3-1-87 a cov:ClauseCoverage ;
+    cov:clauseNumber "S3.1" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:LexiconDocument .
+
+voice:Coverage-S3-2-88 a cov:ClauseCoverage ;
+    cov:clauseNumber "S3.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This conformance section lists processor duties. Those duties are a checklist, not a cardinality axiom. voice:PlsProcessor is the processor." .
+
+voice:Coverage-S3-2-1-89 a cov:ClauseCoverage ;
+    cov:clauseNumber "S3.2.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-S3-2-2-90 a cov:ClauseCoverage ;
+    cov:clauseNumber "S3.2.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 3.2.2 Using PLS with other Namespaces states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-S3-2-3-91 a cov:ClauseCoverage ;
+    cov:clauseNumber "S3.2.3" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:PlsProcessor .
+
+voice:Coverage-S4-1-93 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.1" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:PlsLexiconRoot .
+
+voice:Coverage-S4-1-0-0-94 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.1.0.0" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Informative Note: lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-S4-1-1-95 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.1.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-2-96 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.2" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:PlsMetaElement .
+
+voice:Coverage-S4-2-0-97 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.2.0" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Informative Note: lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-S4-2-1-98 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.2.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-3-1-100 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.3.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-4-1-102 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.4.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-4-2-103 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.4.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Informative Note: lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-S4-5-104 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.5" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Grapheme .
+
+voice:Coverage-S4-5-1-105 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.5.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-6-106 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.6" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:PlsPhoneme .
+
+voice:Coverage-S4-6-1-107 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.6.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-7-108 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.7" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Alias .
+
+voice:Coverage-S4-7-1-109 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.7.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-8-110 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.8" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:ExampleElement .
+
+voice:Coverage-S4-8-1-111 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.8.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-9-112 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.9" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.9 Multiple Pronunciations for ASR and TTS states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-S4-9-1-113 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.9.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Choosing one pronunciation during recognition is a recognizer procedure. OWL 2 DL does not state that choice. voice:Grapheme and voice:PlsPhoneme are the paired elements." .
+
+voice:Coverage-S4-9-2-114 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.9.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Choosing one pronunciation during synthesis is a synthesis procedure. OWL 2 DL does not state that choice. voice:Grapheme and voice:PlsPhoneme are the paired elements." .
+
+voice:Coverage-S4-9-3ex1-116 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.9.3ex1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-9-3ex2-117 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.9.3ex2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-9-3ex3-118 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.9.3ex3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-9-3ex4-119 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.9.3ex4" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-9-3ex5-120 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.9.3ex5" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-9-3ex6-121 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.9.3ex6" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-9-3ex7-122 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.9.3ex7" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-9-3ex8-123 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.9.3ex8" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S4-9-3ex9-124 a cov:ClauseCoverage ;
+    cov:clauseNumber "S4.9.3ex9" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-S5-1-126 a cov:ClauseCoverage ;
+    cov:clauseNumber "S5.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1 Simple Case states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-S5-2-127 a cov:ClauseCoverage ;
+    cov:clauseNumber "S5.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.2 Multiple pronunciations for the same orthography states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-S5-3-128 a cov:ClauseCoverage ;
+    cov:clauseNumber "S5.3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.3 Multiple orthographies states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-S5-4-129 a cov:ClauseCoverage ;
+    cov:clauseNumber "S5.4" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.4 Homophones states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-S5-5-130 a cov:ClauseCoverage ;
+    cov:clauseNumber "S5.5" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.5 Homographs states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-S5-6-131 a cov:ClauseCoverage ;
+    cov:clauseNumber "S5.6" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.6 Pronunciation by Orthography (Acronyms, Abbreviations, etc.) states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-S6-1-133 a cov:ClauseCoverage ;
+    cov:clauseNumber "S6.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 6.1 Normative References lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-S6-2-134 a cov:ClauseCoverage ;
+    cov:clauseNumber "S6.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 6.2 Informative References lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-S7-135 a cov:ClauseCoverage ;
+    cov:clauseNumber "S7" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-AppA-136 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppA" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-AppB-137 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppB" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix B - MIME Type and File Suffix lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-AppC-1-139 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppC.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-AppD-5-141 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppD.5" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-AppD-4-142 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppD.4" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-AppD-3-143 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppD.3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-AppD-2-144 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppD.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-AppD-1-145 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppD.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-pub-date-147 a cov:ClauseCoverage ;
+    cov:clauseNumber "pub-date" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section W3C Recommendation 16 March 2004 states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id1-148 a cov:ClauseCoverage ;
+    cov:clauseNumber "id1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-id2-149 a cov:ClauseCoverage ;
+    cov:clauseNumber "id2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-id-S0-150 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S0" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-id-S1-1-152 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S1.1" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SrgsProcessor .
+
+voice:Coverage-id-S1-2-153 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S1.2" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SrgsLanguage .
+
+voice:Coverage-id-S1-3-154 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S1.3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.3 Grammar Conversions states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S1-4-155 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S1.4" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.4 Semantic Interpretation states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S1-5-156 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S1.5" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.5 Embedded Grammars states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S1-6-157 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S1.6" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section fixes the meaning of words the grammar recommendation uses later. A word that names a construct is the class encoded where that construct is introduced. This section does not add a second class for those words." .
+
+voice:Coverage-id-S2-1-abnf-160 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.1-abnf" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SrgsAbnfDocument .
+
+voice:Coverage-id-S2-1-xml-161 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.1-xml" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SrgsXmlDocument .
+
+voice:Coverage-id-S2-1-1-163 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.1.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.2.1 Local References lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-id-S2-1-1-abnf-164 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.1.1-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S2-1-1-xml-165 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.1.1-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S2-2-2-166 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.2.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.2.2 External Reference by URI lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-id-S2-2-2-abnf-167 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.2.2-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S2-2-2-xml-168 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.2.2-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S2-2-3-169 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.2.3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.2.3 Special Rules states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S2-2-4-170 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.2.4" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.2.4 Referencing N-gram Documents (Informative) states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S2-2-4-abnf-171 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.2.4-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S2-2-4-xml-172 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.2.4-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-special-cases-175 a cov:ClauseCoverage ;
+    cov:clauseNumber "special-cases" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Special cases states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S2-4-1-178 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.4.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.4.1 Weights states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-common-repeats-182 a cov:ClauseCoverage ;
+    cov:clauseNumber "common-repeats" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Common Repeats states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S2-5-1-183 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.5.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.5.1 Repeat Probabilities states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S2-5-abnf-184 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.5-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S2-5-xml-185 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.5-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S2-6-abnf-187 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.6-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S2-6-xml-188 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.6-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S2-7-abnf-190 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.7-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S2-7-xml-191 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.7-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S2-8-abnf-193 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.8-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S2-8-xml-194 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S2.8-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-command-199 a cov:ClauseCoverage ;
+    cov:clauseNumber "command" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Special Cases states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S3-2-abnf-201 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S3.2-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S3-2-xml-202 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S3.2-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S3-3-abnf-204 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S3.3-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S3-3-xml-205 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S3.3-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S4-1-abnf-208 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.1-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S4-1-xml-209 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.1-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form: Header Summary states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S4-2-210 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.2" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SrgsAbnfDocument .
+
+voice:Coverage-id-S4-3-211 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.3" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SrgsXmlDocument .
+
+voice:Coverage-id-S4-4-abnf-213 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.4-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S4-4-xml-214 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.4-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S4-5-abnf-216 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.5-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S4-5-xml-217 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.5-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S4-6-abnf-219 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.6-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S4-6-xml-220 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.6-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S4-7-abnf-222 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.7-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S4-7-xml-223 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.7-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S4-8-abnf-225 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.8-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S4-8-xml-226 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.8-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S4-9-abnf-228 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.9-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S4-9-xml-229 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.9-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S4-9-1-abnf-230 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.9.1-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-id-S4-10-abnf-232 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.10-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S4-10-xml-233 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.10-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S4-11-1-235 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.11.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.11.1 Meta and HTTP-Equiv states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S4-11-1-abnf-236 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.11.1-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S4-11-1-xml-237 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.11.1-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S4-11-2-238 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.11.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.11.2 XML Metadata (XML Only) states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S4-11-2-xml-239 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.11.2-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S4-12-abnf-241 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.12-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S4-12-xml-242 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.12-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S4-13-abnf-244 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.13-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S4-13-xml-245 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.13-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S4-14-246 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.14" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-id-S4-15-247 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S4.15" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S5-1-249 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S5.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-id-S5-2-250 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S5.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-id-S5-3-251 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S5.3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.3 Using XML Form Grammars with other Namespaces states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-S5-4-252 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S5.4" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SrgsProcessor .
+
+voice:Coverage-id-S5-5-253 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S5.5" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S5-6-254 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S5.6" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SrgsProcessor .
+
+voice:Coverage-id-S5-7-255 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S5.7" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-S5-8-256 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S5.8" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-id-S6-257 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-S6" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-id-AppA-1-259 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-AppA.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section A.1: Normative References lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-id-AppA-2-260 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-AppA.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section A.2: Informative References lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-id-AppB-261 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-AppB" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-AppC-262 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-AppC" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-AppD-263 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-AppD" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-AppE-264 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-AppE" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix E: DTMF Grammars lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-id-AppF-265 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-AppF" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-id-AppG-266 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-AppG" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix G. Media Types and File Suffix lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-AppH-1-special-269 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppH.1-special" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Special Cases states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-AppH-1-amb-270 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppH.1-amb" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Ambiguity states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-AppH-1-examples-271 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppH.1-examples" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-AppH-2-example-273 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppH.2.example" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-AppH-3-examples-275 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppH.3.examples" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-id-AppI-276 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-AppI" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix I. Features under Consideration for Future Versions lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-AppJ-1-abnf-279 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppJ.1-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-AppJ-1-xml-280 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppJ.1-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-id-AppJ-2-281 a cov:ClauseCoverage ;
+    cov:clauseNumber "id-AppJ.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-AppJ-3-abnf-283 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppJ.3-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-AppJ-3-xml-284 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppJ.3-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form Grammar with Unicode Characters in UTF-8 Encoding states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-AppJ-3-xml-esc-285 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppJ.3-xml-esc" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form Grammar with Character Escaping of Unicode Characters states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-AppJ-4-abnf-287 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppJ.4-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-AppJ-4-xml-288 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppJ.4-xml" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form Grammar with Unicode Characters in UTF-8 Encoding states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-AppJ-4-xml-esc-289 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppJ.4-xml-esc" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form Grammar with Character Escaping of Unicode Characters states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-AppJ-5-abnf-291 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppJ.5-abnf" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section XML Form Grammar with ISO-8859-1 states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-abstr-293 a cov:ClauseCoverage ;
+    cov:clauseNumber "abstr" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-n-1-1-design-concepts-295 a cov:ClauseCoverage ;
+    cov:clauseNumber "1-1-design-concepts" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SsmlLanguage .
+
+voice:Coverage-n-1-2-speech-synthesis-process-steps-296 a cov:ClauseCoverage ;
+    cov:clauseNumber "1-2-speech-synthesis-process-steps" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The synthesis steps are an ordered processor procedure. OWL 2 DL does not state that order. voice:SynthesisRun is the occurrence, and the steps are not a cardinality on that event." .
+
+voice:Coverage-text-normalization-297 a cov:ClauseCoverage ;
+    cov:clauseNumber "text_normalization" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.3 Document Generation, Applications and Contexts states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-1-4-platform-dependent-output-behavior-of-ssml-content-298 a cov:ClauseCoverage ;
+    cov:clauseNumber "1-4-platform-dependent-output-behavior-of-ssml-content" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.4 Platform-Dependent Output Behavior of SSML Content states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-1-5-terminology-299 a cov:ClauseCoverage ;
+    cov:clauseNumber "1-5-terminology" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section fixes the meaning of words the recommendation uses later. A word that names a construct is the class encoded where that construct is introduced. This section does not add a second class for those words." .
+
+voice:Coverage-g29-301 a cov:ClauseCoverage ;
+    cov:clauseNumber "g29" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SsmlDocument .
+
+voice:Coverage-g2-2-1-303 a cov:ClauseCoverage ;
+    cov:clauseNumber "g2.2.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-g2-2-1-1-304 a cov:ClauseCoverage ;
+    cov:clauseNumber "g2.2.1.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-g2-2-1-2-305 a cov:ClauseCoverage ;
+    cov:clauseNumber "g2.2.1.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-g36-306 a cov:ClauseCoverage ;
+    cov:clauseNumber "g36" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-g2-2-2-1-307 a cov:ClauseCoverage ;
+    cov:clauseNumber "g2.2.2.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-g2-2-2-2-308 a cov:ClauseCoverage ;
+    cov:clauseNumber "g2.2.2.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-n-2-2-3-using-ssml-with-other-namespaces-309 a cov:ClauseCoverage ;
+    cov:clauseNumber "2-2-3-using-ssml-with-other-namespaces" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.2.3 Using SSML with other Namespaces states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-g38-310 a cov:ClauseCoverage ;
+    cov:clauseNumber "g38" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SsmlProcessor .
+
+voice:Coverage-g2-2-4-1-311 a cov:ClauseCoverage ;
+    cov:clauseNumber "g2.2.4.1" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SsmlProcessor .
+
+voice:Coverage-g2-2-4-2-312 a cov:ClauseCoverage ;
+    cov:clauseNumber "g2.2.4.2" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SsmlProcessor .
+
+voice:Coverage-g2-2-5-313 a cov:ClauseCoverage ;
+    cov:clauseNumber "g2.2.5" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.2.5 Profiles states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-g2-2-6-314 a cov:ClauseCoverage ;
+    cov:clauseNumber "g2.2.6" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SsmlProcessor .
+
+voice:Coverage-g31-316 a cov:ClauseCoverage ;
+    cov:clauseNumber "g31" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.3.1 SMIL states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-g32-317 a cov:ClauseCoverage ;
+    cov:clauseNumber "g32" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.3.2 ACSS states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-g2-3-3t-318 a cov:ClauseCoverage ;
+    cov:clauseNumber "g2.3.3t" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.3.3 VoiceXML states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-g33-319 a cov:ClauseCoverage ;
+    cov:clauseNumber "g33" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-n-3-elements-and-attributes-320 a cov:ClauseCoverage ;
+    cov:clauseNumber "3-elements-and-attributes" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 3. Elements and Attributes lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-g3-1-1-322 a cov:ClauseCoverage ;
+    cov:clauseNumber "g3.1.1" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SpeakElement .
+
+voice:Coverage-g3-1-1-1-e-324 a cov:ClauseCoverage ;
+    cov:clauseNumber "g3.1.1.1.e" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-g3-1-2-325 a cov:ClauseCoverage ;
+    cov:clauseNumber "g3.1.2" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SsmlLangAttribute .
+
+voice:Coverage-s25-327 a cov:ClauseCoverage ;
+    cov:clauseNumber "s25" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Resolving a relative URI is the retrieval procedure of the cited URI specification. OWL 2 DL does not state that ordered retrieval. This ontology does not declare a URI class." .
+
+voice:Coverage-g314-328 a cov:ClauseCoverage ;
+    cov:clauseNumber "g314" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 3.1.4 Identifier: xml:id Attribute lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-g3151-330 a cov:ClauseCoverage ;
+    cov:clauseNumber "g3151" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:LexiconElement .
+
+voice:Coverage-lexicon-type-331 a cov:ClauseCoverage ;
+    cov:clauseNumber "lexicon_type" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The type attribute names a media type for a lexicon resource. The legal set is not a closed enumeration. voice:LexiconElement is the element. The type tokens are not a second class." .
+
+voice:Coverage-g3152-332 a cov:ClauseCoverage ;
+    cov:clauseNumber "g3152" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:LookupElement .
+
+voice:Coverage-g316-333 a cov:ClauseCoverage ;
+    cov:clauseNumber "g316" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SsmlMetaElement .
+
+voice:Coverage-g317-334 a cov:ClauseCoverage ;
+    cov:clauseNumber "g317" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SsmlMetadataElement .
+
+voice:Coverage-g318-335 a cov:ClauseCoverage ;
+    cov:clauseNumber "g318" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 3.1.8 Text Structure states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-g3181-336 a cov:ClauseCoverage ;
+    cov:clauseNumber "g3181" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:ParagraphElement, voice:SentenceElement .
+
+voice:Coverage-g3182-337 a cov:ClauseCoverage ;
+    cov:clauseNumber "g3182" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:TokenElement, voice:WordElement .
+
+voice:Coverage-mylex-338 a cov:ClauseCoverage ;
+    cov:clauseNumber "mylex" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SayAsElement .
+
+voice:Coverage-g972-339 a cov:ClauseCoverage ;
+    cov:clauseNumber "g972" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SayAsElement .
+
+voice:Coverage-g1000-340 a cov:ClauseCoverage ;
+    cov:clauseNumber "g1000" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SayAsElement .
+
+voice:Coverage-g9-341 a cov:ClauseCoverage ;
+    cov:clauseNumber "g9" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SsmlPhonemeElement .
+
+voice:Coverage-g10-342 a cov:ClauseCoverage ;
+    cov:clauseNumber "g10" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 3.1.10.1 Pronunciation Alphabet Registry states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-g11-343 a cov:ClauseCoverage ;
+    cov:clauseNumber "g11" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SubElement .
+
+voice:Coverage-g3-1-1-12-344 a cov:ClauseCoverage ;
+    cov:clauseNumber "g3.1.1.12" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:LangElement .
+
+voice:Coverage-n-3-1-13-language-speaking-failure-onlangfailure-attribute-345 a cov:ClauseCoverage ;
+    cov:clauseNumber "3-1-13-language-speaking-failure-onlangfailure-attribute" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:OnLangFailure .
+
+voice:Coverage-g13-347 a cov:ClauseCoverage ;
+    cov:clauseNumber "g13" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:VoiceElement .
+
+voice:Coverage-voice-descriptions-348 a cov:ClauseCoverage ;
+    cov:clauseNumber "voice_descriptions" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Voice descriptions are an open registry of voice tokens. OWL 2 DL does not close that registry. voice:VoiceElement is the element. The tokens are not individuals of a closed enumeration." .
+
+voice:Coverage-g15-349 a cov:ClauseCoverage ;
+    cov:clauseNumber "g15" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:EmphasisElement .
+
+voice:Coverage-g16-350 a cov:ClauseCoverage ;
+    cov:clauseNumber "g16" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:BreakElement .
+
+voice:Coverage-g499-352 a cov:ClauseCoverage ;
+    cov:clauseNumber "g499" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Number states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-g4999-353 a cov:ClauseCoverage ;
+    cov:clauseNumber "g4999" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Non-negative percentage states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-g19-354 a cov:ClauseCoverage ;
+    cov:clauseNumber "g19" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Relative values states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-g20-355 a cov:ClauseCoverage ;
+    cov:clauseNumber "g20" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Pitch contour states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-g22-356 a cov:ClauseCoverage ;
+    cov:clauseNumber "g22" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "These limits are processor-dependent numeric and token restrictions. A numeric limit is not a class, and the token set is not closed by OWL 2 DL." .
+
+voice:Coverage-g24-358 a cov:ClauseCoverage ;
+    cov:clauseNumber "g24" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:AudioElement .
+
+voice:Coverage-g3311-359 a cov:ClauseCoverage ;
+    cov:clauseNumber "g3311" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:AudioTrim .
+
+voice:Coverage-def-real-number-360 a cov:ClauseCoverage ;
+    cov:clauseNumber "def_real_number" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Real Numbers states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-def-time-designation-361 a cov:ClauseCoverage ;
+    cov:clauseNumber "def_time_designation" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Time Designation states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-g3311-e-362 a cov:ClauseCoverage ;
+    cov:clauseNumber "g3311.e" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-g3-3-1-2-363 a cov:ClauseCoverage ;
+    cov:clauseNumber "g3.3.1.2" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SoundLevel .
+
+voice:Coverage-g3-3-1-3-364 a cov:ClauseCoverage ;
+    cov:clauseNumber "g3.3.1.3" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Speed .
+
+voice:Coverage-g26-365 a cov:ClauseCoverage ;
+    cov:clauseNumber "g26" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:MarkElement .
+
+voice:Coverage-g233-366 a cov:ClauseCoverage ;
+    cov:clauseNumber "g233" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:DescElement .
+
+voice:Coverage-g41-368 a cov:ClauseCoverage ;
+    cov:clauseNumber "g41" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.1 Normative References lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-g43-369 a cov:ClauseCoverage ;
+    cov:clauseNumber "g43" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.2 Informative References lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-g44-370 a cov:ClauseCoverage ;
+    cov:clauseNumber "g44" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-g49-371 a cov:ClauseCoverage ;
+    cov:clauseNumber "g49" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The audio-format appendix names byte layouts a processor may accept. OWL 2 DL does not state those byte layouts. voice:AudioElement is the element that carries the resource." .
+
+voice:Coverage-g51-372 a cov:ClauseCoverage ;
+    cov:clauseNumber "g51" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix B : Internationalization lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-g50-373 a cov:ClauseCoverage ;
+    cov:clauseNumber "g50" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix C : Media Types and File Suffix lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-g48-374 a cov:ClauseCoverage ;
+    cov:clauseNumber "g48" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-g47-375 a cov:ClauseCoverage ;
+    cov:clauseNumber "g47" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-g46-376 a cov:ClauseCoverage ;
+    cov:clauseNumber "g46" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-AppFVoiceXML-377 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppFVoiceXML" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-SAppF-378 a cov:ClauseCoverage ;
+    cov:clauseNumber "SAppF" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-SAppG-379 a cov:ClauseCoverage ;
+    cov:clauseNumber "SAppG" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-n-0-table-of-contents-380 a cov:ClauseCoverage ;
+    cov:clauseNumber "0-table-of-contents" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-g35-381 a cov:ClauseCoverage ;
+    cov:clauseNumber "g35" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-g388-382 a cov:ClauseCoverage ;
+    cov:clauseNumber "g388" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-n-3-1-1-speak-root-element-384 a cov:ClauseCoverage ;
+    cov:clauseNumber "3-1-1-speak-root-element" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SpeakElement .
+
+voice:Coverage-n-3-1-2-language-xml-lang-attribute-385 a cov:ClauseCoverage ;
+    cov:clauseNumber "3-1-2-language-xml-lang-attribute" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SsmlLangAttribute .
+
+voice:Coverage-the-lexicon-element-386 a cov:ClauseCoverage ;
+    cov:clauseNumber "the-lexicon-element" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:LexiconElement .
+
+voice:Coverage-S3-1-5t-387 a cov:ClauseCoverage ;
+    cov:clauseNumber "S3.1.5t" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SsmlMetaElement .
+
+voice:Coverage-S3-1-6t-388 a cov:ClauseCoverage ;
+    cov:clauseNumber "S3.1.6t" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SsmlMetadataElement .
+
+voice:Coverage-CreatorsAlphabeticalBySurname-389 a cov:ClauseCoverage ;
+    cov:clauseNumber "CreatorsAlphabeticalBySurname" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:ParagraphElement, voice:SentenceElement .
+
+voice:Coverage-AppGt-392 a cov:ClauseCoverage ;
+    cov:clauseNumber "AppGt" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-Working-394 a cov:ClauseCoverage ;
+    cov:clauseNumber "Working" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section W3C Recommendation 16 March 2004 states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-Abstract001-395 a cov:ClauseCoverage ;
+    cov:clauseNumber "Abstract001" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-Convention-396 a cov:ClauseCoverage ;
+    cov:clauseNumber "Convention" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Conventions of this Document states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-Abbreviate-398 a cov:ClauseCoverage ;
+    cov:clauseNumber "Abbreviate" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Abbreviated Contents states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-Full-399 a cov:ClauseCoverage ;
+    cov:clauseNumber "Full" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Full Contents states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L904-401 a cov:ClauseCoverage ;
+    cov:clauseNumber "L904" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:VoiceXmlLanguage .
+
+voice:Coverage-L965-403 a cov:ClauseCoverage ;
+    cov:clauseNumber "L965" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.2.1 Architectural Model states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L1000-404 a cov:ClauseCoverage ;
+    cov:clauseNumber "L1000" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.2.2 Goals of VoiceXML states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L1029-405 a cov:ClauseCoverage ;
+    cov:clauseNumber "L1029" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L1058-406 a cov:ClauseCoverage ;
+    cov:clauseNumber "L1058" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.2.4 Principles of Design states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L1106-407 a cov:ClauseCoverage ;
+    cov:clauseNumber "L1106" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.2.5 Implementation Platform Requirements states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L1187-409 a cov:ClauseCoverage ;
+    cov:clauseNumber "L1187" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Dialog .
+
+voice:Coverage-L1203-410 a cov:ClauseCoverage ;
+    cov:clauseNumber "L1203" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Session .
+
+voice:Coverage-L1211-411 a cov:ClauseCoverage ;
+    cov:clauseNumber "L1211" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Application .
+
+voice:Coverage-L1234-412 a cov:ClauseCoverage ;
+    cov:clauseNumber "L1234" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.3.4 Grammars states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L1257-413 a cov:ClauseCoverage ;
+    cov:clauseNumber "L1257" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:VoiceXmlEvent .
+
+voice:Coverage-L1264-414 a cov:ClauseCoverage ;
+    cov:clauseNumber "L1264" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Link, voice:LinkElement .
+
+voice:Coverage-L1276-415 a cov:ClauseCoverage ;
+    cov:clauseNumber "L1276" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:VoiceXmlElement, voice:VxmlElement .
+
+voice:Coverage-L1781-417 a cov:ClauseCoverage ;
+    cov:clauseNumber "L1781" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.5.1 Execution within One Document states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L1843-418 a cov:ClauseCoverage ;
+    cov:clauseNumber "L1843" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.5.2 Executing a Multi-Document Application states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L1999-419 a cov:ClauseCoverage ;
+    cov:clauseNumber "L1999" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Subdialog .
+
+voice:Coverage-LXXXXq234523421341-420 a cov:ClauseCoverage ;
+    cov:clauseNumber "LXXXXq234523421341" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L2116-423 a cov:ClauseCoverage ;
+    cov:clauseNumber "L2116" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:FormInterpretation .
+
+voice:Coverage-L2149-425 a cov:ClauseCoverage ;
+    cov:clauseNumber "L2149" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.1.2.1 Input Items states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L2202-426 a cov:ClauseCoverage ;
+    cov:clauseNumber "L2202" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.1.2.2 Control Items states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L2231-427 a cov:ClauseCoverage ;
+    cov:clauseNumber "L2231" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.1.3 Form Item Variables and Conditions states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L2286-428 a cov:ClauseCoverage ;
+    cov:clauseNumber "L2286" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Form .
+
+voice:Coverage-L2501-430 a cov:ClauseCoverage ;
+    cov:clauseNumber "L2501" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.1.5.1 Controlling the order of field collection. states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L2526-432 a cov:ClauseCoverage ;
+    cov:clauseNumber "L2526" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L2533-433 a cov:ClauseCoverage ;
+    cov:clauseNumber "L2533" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L2566-434 a cov:ClauseCoverage ;
+    cov:clauseNumber "L2566" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L2582-435 a cov:ClauseCoverage ;
+    cov:clauseNumber "L2582" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L2610-436 a cov:ClauseCoverage ;
+    cov:clauseNumber "L2610" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L221-438 a cov:ClauseCoverage ;
+    cov:clauseNumber "L221" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Menu .
+
+voice:Coverage-L222-439 a cov:ClauseCoverage ;
+    cov:clauseNumber "L222" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:ChoiceElement .
+
+voice:Coverage-L223-440 a cov:ClauseCoverage ;
+    cov:clauseNumber "L223" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.2.3 DTMF in Menus states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L224-441 a cov:ClauseCoverage ;
+    cov:clauseNumber "L224" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:EnumerateElement .
+
+voice:Coverage-L225-442 a cov:ClauseCoverage ;
+    cov:clauseNumber "L225" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.2.5 Grammar Generation states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L226-443 a cov:ClauseCoverage ;
+    cov:clauseNumber "L226" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.2.6 Interpretation Model states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L3180-446 a cov:ClauseCoverage ;
+    cov:clauseNumber "L3180" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Field .
+
+voice:Coverage-L3292-447 a cov:ClauseCoverage ;
+    cov:clauseNumber "L3292" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Field .
+
+voice:Coverage-L3193-448 a cov:ClauseCoverage ;
+    cov:clauseNumber "L3193" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Field .
+
+voice:Coverage-L3429-449 a cov:ClauseCoverage ;
+    cov:clauseNumber "L3429" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Block .
+
+voice:Coverage-L3475-450 a cov:ClauseCoverage ;
+    cov:clauseNumber "L3475" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Initial .
+
+voice:Coverage-Document-452 a cov:ClauseCoverage ;
+    cov:clauseNumber "Document" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Document with form that calls a subdialog states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-Document1-453 a cov:ClauseCoverage ;
+    cov:clauseNumber "Document1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Document containing the subdialog (generated by /cgi-bin/getlib) states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L3697-454 a cov:ClauseCoverage ;
+    cov:clauseNumber "L3697" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:ObjectElement .
+
+voice:Coverage-L3844-455 a cov:ClauseCoverage ;
+    cov:clauseNumber "L3844" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Record .
+
+voice:Coverage-L40021-457 a cov:ClauseCoverage ;
+    cov:clauseNumber "L40021" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:TransferElement, voice:TransferAttempt .
+
+voice:Coverage-L400221-459 a cov:ClauseCoverage ;
+    cov:clauseNumber "L400221" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.3.7.2.1 Listening for user input during a transfer states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L400222-460 a cov:ClauseCoverage ;
+    cov:clauseNumber "L400222" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.3.7.2.2 Handling caller, callee, or network disconnections states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L400223-461 a cov:ClauseCoverage ;
+    cov:clauseNumber "L400223" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.3.7.2.3 Audio during bridge transfer attempt states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L40023-462 a cov:ClauseCoverage ;
+    cov:clauseNumber "L40023" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 2.3.7.3 Transfer Errors and Events states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L40024-463 a cov:ClauseCoverage ;
+    cov:clauseNumber "L40024" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-L4272-464 a cov:ClauseCoverage ;
+    cov:clauseNumber "L4272" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:FilledElement .
+
+voice:Coverage-L4317-465 a cov:ClauseCoverage ;
+    cov:clauseNumber "L4317" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:LinkElement, voice:Link .
+
+voice:Coverage-L400257965955-469 a cov:ClauseCoverage ;
+    cov:clauseNumber "L400257965955" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Elements of XML Form of SRGS states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L4615-470 a cov:ClauseCoverage ;
+    cov:clauseNumber "L4615" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 3.1.1.1 Inline Grammars states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L4720-471 a cov:ClauseCoverage ;
+    cov:clauseNumber "L4720" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 3.1.1.2 External Grammars states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L4754-472 a cov:ClauseCoverage ;
+    cov:clauseNumber "L4754" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:hasGrammarWeightValue .
+
+voice:Coverage-L4797-473 a cov:ClauseCoverage ;
+    cov:clauseNumber "L4797" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:GrammarElement .
+
+voice:Coverage-L4986-474 a cov:ClauseCoverage ;
+    cov:clauseNumber "L4986" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 3.1.2 DTMF Grammars states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L5010-475 a cov:ClauseCoverage ;
+    cov:clauseNumber "L5010" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L5033-476 a cov:ClauseCoverage ;
+    cov:clauseNumber "L5033" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L5067-477 a cov:ClauseCoverage ;
+    cov:clauseNumber "L5067" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 3.1.5 Semantic Interpretation of Input states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L5128-479 a cov:ClauseCoverage ;
+    cov:clauseNumber "L5128" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 3.1.6.1 Mapping form-level results states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L5238-480 a cov:ClauseCoverage ;
+    cov:clauseNumber "L5238" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 3.1.6.2 Mapping a field-level result states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L5273-481 a cov:ClauseCoverage ;
+    cov:clauseNumber "L5273" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-L5274-482 a cov:ClauseCoverage ;
+    cov:clauseNumber "L5274" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 3.1.6.4 Additional issues states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L5393-485 a cov:ClauseCoverage ;
+    cov:clauseNumber "L5393" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:PromptElement .
+
+voice:Coverage-L5367-486 a cov:ClauseCoverage ;
+    cov:clauseNumber "L5367" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.1.2 Basic Prompts states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L5820-487 a cov:ClauseCoverage ;
+    cov:clauseNumber "L5820" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.1.3 Audio Prompting states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L5919-488 a cov:ClauseCoverage ;
+    cov:clauseNumber "L5919" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:ValueElement .
+
+voice:Coverage-L6037-489 a cov:ClauseCoverage ;
+    cov:clauseNumber "L6037" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L6056-490 a cov:ClauseCoverage ;
+    cov:clauseNumber "L6056" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L6107-491 a cov:ClauseCoverage ;
+    cov:clauseNumber "L6107" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 4.1.6 Prompt Selection states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L6183-492 a cov:ClauseCoverage ;
+    cov:clauseNumber "L6183" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L56544561-494 a cov:ClauseCoverage ;
+    cov:clauseNumber "L56544561" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Case 1 states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L56544562-495 a cov:ClauseCoverage ;
+    cov:clauseNumber "L56544562" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Case 2 states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L56544563-496 a cov:ClauseCoverage ;
+    cov:clauseNumber "L56544563" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Case 3 states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L6400-499 a cov:ClauseCoverage ;
+    cov:clauseNumber "L6400" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:VarElement .
+
+voice:Coverage-L6421-500 a cov:ClauseCoverage ;
+    cov:clauseNumber "L6421" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L6494-501 a cov:ClauseCoverage ;
+    cov:clauseNumber "L6494" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1.3 Referencing Variables states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L6509-502 a cov:ClauseCoverage ;
+    cov:clauseNumber "L6509" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1.4 Standard Session Variables states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L6603-503 a cov:ClauseCoverage ;
+    cov:clauseNumber "L6603" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1.5 Standard Application Variables states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L6692-505 a cov:ClauseCoverage ;
+    cov:clauseNumber "L6692" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:ThrowElement .
+
+voice:Coverage-L6748-506 a cov:ClauseCoverage ;
+    cov:clauseNumber "L6748" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:CatchElement .
+
+voice:Coverage-L6808-507 a cov:ClauseCoverage ;
+    cov:clauseNumber "L6808" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.2.3 Shorthand Notation states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L6855-508 a cov:ClauseCoverage ;
+    cov:clauseNumber "L6855" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.2.4 catch element selection states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L6904-509 a cov:ClauseCoverage ;
+    cov:clauseNumber "L6904" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.2.5 Default catch elements states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L7036-510 a cov:ClauseCoverage ;
+    cov:clauseNumber "L7036" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.2.6 Event Types states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L7212-512 a cov:ClauseCoverage ;
+    cov:clauseNumber "L7212" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:VarElement .
+
+voice:Coverage-L7255-513 a cov:ClauseCoverage ;
+    cov:clauseNumber "L7255" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:AssignElement .
+
+voice:Coverage-L7288-514 a cov:ClauseCoverage ;
+    cov:clauseNumber "L7288" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:ClearElement .
+
+voice:Coverage-L7320-515 a cov:ClauseCoverage ;
+    cov:clauseNumber "L7320" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:IfElement .
+
+voice:Coverage-L7327-516 a cov:ClauseCoverage ;
+    cov:clauseNumber "L7327" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.3.5 prompts states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L7340-517 a cov:ClauseCoverage ;
+    cov:clauseNumber "L7340" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:RepromptElement .
+
+voice:Coverage-L7410-518 a cov:ClauseCoverage ;
+    cov:clauseNumber "L7410" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:GotoElement .
+
+voice:Coverage-L7544-519 a cov:ClauseCoverage ;
+    cov:clauseNumber "L7544" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SubmitElement .
+
+voice:Coverage-L7652-520 a cov:ClauseCoverage ;
+    cov:clauseNumber "L7652" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:ExitElement .
+
+voice:Coverage-L7691-521 a cov:ClauseCoverage ;
+    cov:clauseNumber "L7691" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:ReturnElement .
+
+voice:Coverage-L7732-522 a cov:ClauseCoverage ;
+    cov:clauseNumber "L7732" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:DisconnectElement .
+
+voice:Coverage-L7741-523 a cov:ClauseCoverage ;
+    cov:clauseNumber "L7741" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:ScriptElement .
+
+voice:Coverage-L7845-524 a cov:ClauseCoverage ;
+    cov:clauseNumber "L7845" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:LogElement .
+
+voice:Coverage-L7898-527 a cov:ClauseCoverage ;
+    cov:clauseNumber "L7898" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L8044-529 a cov:ClauseCoverage ;
+    cov:clauseNumber "L8044" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 6.1.2.1 Controlling the Caching Policy states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L8052-530 a cov:ClauseCoverage ;
+    cov:clauseNumber "L8052" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L8059-531 a cov:ClauseCoverage ;
+    cov:clauseNumber "L8059" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 6.1.4 Protocols states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L80641-533 a cov:ClauseCoverage ;
+    cov:clauseNumber "L80641" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:MetaElement .
+
+voice:Coverage-L806412-534 a cov:ClauseCoverage ;
+    cov:clauseNumber "L806412" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:MetadataElement .
+
+voice:Coverage-L8179-536 a cov:ClauseCoverage ;
+    cov:clauseNumber "L8179" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 6.3.1 Platform-Specific Properties lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-L8199-537 a cov:ClauseCoverage ;
+    cov:clauseNumber "L8199" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 6.3.2 Generic Speech Recognizer Properties lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-L8276-538 a cov:ClauseCoverage ;
+    cov:clauseNumber "L8276" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 6.3.3 Generic DTMF Recognizer Properties lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-L8321-539 a cov:ClauseCoverage ;
+    cov:clauseNumber "L8321" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 6.3.4 Prompt and Collect Properties lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-L8363-540 a cov:ClauseCoverage ;
+    cov:clauseNumber "L8363" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L8511-541 a cov:ClauseCoverage ;
+    cov:clauseNumber "L8511" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 6.3.6 Miscellaneous Properties lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-Form1-543 a cov:ClauseCoverage ;
+    cov:clauseNumber "Form1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Form with calling dialog states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-Subdialog1-544 a cov:ClauseCoverage ;
+    cov:clauseNumber "Subdialog1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-L86191-546 a cov:ClauseCoverage ;
+    cov:clauseNumber "L86191" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 6.5.1 Integers and Real Numbers states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L86192-547 a cov:ClauseCoverage ;
+    cov:clauseNumber "L86192" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 6.5.2 Times states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-Appendix-549 a cov:ClauseCoverage ;
+    cov:clauseNumber "Appendix" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix A &#8212; Glossary of Terms lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-Appendix1-550 a cov:ClauseCoverage ;
+    cov:clauseNumber "Appendix1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix B &#8212; VoiceXML Document Type Definition lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-Appendix2-551 a cov:ClauseCoverage ;
+    cov:clauseNumber "Appendix2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L9217-554 a cov:ClauseCoverage ;
+    cov:clauseNumber "L9217" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L9226-555 a cov:ClauseCoverage ;
+    cov:clauseNumber "L9226" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-L9235-556 a cov:ClauseCoverage ;
+    cov:clauseNumber "L9235" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-termchar-557 a cov:ClauseCoverage ;
+    cov:clauseNumber "termchar" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-termchar1-558 a cov:ClauseCoverage ;
+    cov:clauseNumber "termchar1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section termchar Empty When Grammar Must Terminate states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-termchar2-559 a cov:ClauseCoverage ;
+    cov:clauseNumber "termchar2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-termchar3-560 a cov:ClauseCoverage ;
+    cov:clauseNumber "termchar3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-invaliddtmf1-561 a cov:ClauseCoverage ;
+    cov:clauseNumber "invaliddtmf1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Invalid DTMF Input states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-timeout-563 a cov:ClauseCoverage ;
+    cov:clauseNumber "timeout" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-completeti-564 a cov:ClauseCoverage ;
+    cov:clauseNumber "completeti" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-incomplete-565 a cov:ClauseCoverage ;
+    cov:clauseNumber "incomplete" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-Appendix4-566 a cov:ClauseCoverage ;
+    cov:clauseNumber "Appendix4" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix E &#8212; Audio File Formats lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-Conforming-568 a cov:ClauseCoverage ;
+    cov:clauseNumber "Conforming" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:VoiceXmlDocument, voice:VoiceXmlProcessor .
+
+voice:Coverage-ConformingNS-569 a cov:ClauseCoverage ;
+    cov:clauseNumber "ConformingNS" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section F.2 Using VoiceXML with other namespaces states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-Conforming1-570 a cov:ClauseCoverage ;
+    cov:clauseNumber "Conforming1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-Appendix6-571 a cov:ClauseCoverage ;
+    cov:clauseNumber "Appendix6" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix G &#8212;Internationalization lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-Appendix7-572 a cov:ClauseCoverage ;
+    cov:clauseNumber "Appendix7" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix H &#8212;Accessibility lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-Appendix8-573 a cov:ClauseCoverage ;
+    cov:clauseNumber "Appendix8" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix I &#8212;Privacy lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-Elements-575 a cov:ClauseCoverage ;
+    cov:clauseNumber "Elements" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section New Elements states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-Obsolete-576 a cov:ClauseCoverage ;
+    cov:clauseNumber "Obsolete" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Obsolete Elements states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-Incompatib-577 a cov:ClauseCoverage ;
+    cov:clauseNumber "Incompatib" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Incompatibly Modified Elements states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-Modified-578 a cov:ClauseCoverage ;
+    cov:clauseNumber "Modified" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Modified Elements states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-Clarificat-579 a cov:ClauseCoverage ;
+    cov:clauseNumber "Clarificat" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Clarifications states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-Miscellane-580 a cov:ClauseCoverage ;
+    cov:clauseNumber "Miscellane" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Miscellaneous states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L10470-582 a cov:ClauseCoverage ;
+    cov:clauseNumber "L10470" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section K.1 Reusable dialog components states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-L10480-583 a cov:ClauseCoverage ;
+    cov:clauseNumber "L10480" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section K.2 Templates and samples states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-Appendix1l-584 a cov:ClauseCoverage ;
+    cov:clauseNumber "Appendix1l" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-Appendix1m-585 a cov:ClauseCoverage ;
+    cov:clauseNumber "Appendix1m" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix M &#8212;References lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-m-1-normative-references-586 a cov:ClauseCoverage ;
+    cov:clauseNumber "m-1-normative-references" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section M.1. Normative References lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-ref-XMLNAMES-587 a cov:ClauseCoverage ;
+    cov:clauseNumber "ref_XMLNAMES" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section M.2. Informative References lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-Appendix1n-588 a cov:ClauseCoverage ;
+    cov:clauseNumber "Appendix1n" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix N &#8212;Media Type and File Suffix lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-Appendix1schema1-589 a cov:ClauseCoverage ;
+    cov:clauseNumber "Appendix1schema1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-Appendixbuiltins-590 a cov:ClauseCoverage ;
+    cov:clauseNumber "Appendixbuiltins" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Appendix P &#8212; Builtin Grammar Types lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-w3c-recommendation-19-june-2007-592 a cov:ClauseCoverage ;
+    cov:clauseNumber "w3c-recommendation-19-june-2007" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section W3C Recommendation 19 June 2007 states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-status-of-this-document-593 a cov:ClauseCoverage ;
+    cov:clauseNumber "status-of-this-document" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-n-1-1-terminology-595 a cov:ClauseCoverage ;
+    cov:clauseNumber "1-1-terminology" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.1 Terminology states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-1-2-elements-introduced-or-enhanced-in-voicexml-2-1-596 a cov:ClauseCoverage ;
+    cov:clauseNumber "1-2-elements-introduced-or-enhanced-in-voicexml-2-1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.2 Elements Introduced or Enhanced in VoiceXML 2.1 states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-2-referencing-grammars-dynamically-597 a cov:ClauseCoverage ;
+    cov:clauseNumber "2-referencing-grammars-dynamically" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:GrammarElement .
+
+voice:Coverage-get-address-598 a cov:ClauseCoverage ;
+    cov:clauseNumber "get_address" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:ScriptElement .
+
+voice:Coverage-n-4-using-mark-to-detect-barge-in-during-prompt-playback-599 a cov:ClauseCoverage ;
+    cov:clauseNumber "4-using-mark-to-detect-barge-in-during-prompt-playback" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:MarkElement .
+
+voice:Coverage-play-quote-601 a cov:ClauseCoverage ;
+    cov:clauseNumber "play_quote" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:DataElement .
+
+voice:Coverage-n-6-using-foreach-to-concatenate-prompts-and-loop-through-executable-content-602 a cov:ClauseCoverage ;
+    cov:clauseNumber "6-using-foreach-to-concatenate-prompts-and-loop-through-executable-content" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:ForeachElement .
+
+voice:Coverage-n-7-1-specifying-the-media-format-of-utterance-recordings-604 a cov:ClauseCoverage ;
+    cov:clauseNumber "7-1-specifying-the-media-format-of-utterance-recordings" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:Record .
+
+voice:Coverage-n-8-adding-namelist-to-disconnect-605 a cov:ClauseCoverage ;
+    cov:clauseNumber "8-adding-namelist-to-disconnect" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:DisconnectElement .
+
+voice:Coverage-n-9-1-consultation-transfer-607 a cov:ClauseCoverage ;
+    cov:clauseNumber "9-1-consultation-transfer" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:ConsultationTransfer .
+
+voice:Coverage-n-9-2-consultation-transfer-errors-and-events-608 a cov:ClauseCoverage ;
+    cov:clauseNumber "9-2-consultation-transfer-errors-and-events" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 9.2 Consultation Transfer Errors and Events states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-9-3-example-of-a-consultation-transfer-609 a cov:ClauseCoverage ;
+    cov:clauseNumber "9-3-example-of-a-consultation-transfer" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-consultation-xfer-610 a cov:ClauseCoverage ;
+    cov:clauseNumber "consultation_xfer" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section A VoiceXML Document Type Definition states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-b-voicexml-schema-611 a cov:ClauseCoverage ;
+    cov:clauseNumber "b-voicexml-schema" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section prints a grammar, a schema, or a transform. Token-level productions are a character procedure. OWL 2 DL does not state those productions. The language class is the rule-set, and this listing is not a second class." .
+
+voice:Coverage-c-1-conforming-voicexml-2-1-document-613 a cov:ClauseCoverage ;
+    cov:clauseNumber "c-1-conforming-voicexml-2-1-document" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-c-2-using-voicexml-with-other-namespaces-614 a cov:ClauseCoverage ;
+    cov:clauseNumber "c-2-using-voicexml-with-other-namespaces" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section C.2 Using VoiceXML with other namespaces states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-c-3-conforming-voicexml-2-1-processors-615 a cov:ClauseCoverage ;
+    cov:clauseNumber "c-3-conforming-voicexml-2-1-processors" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section states an ordered processor procedure or a conformance checklist. OWL 2 DL does not state that order. The processor or the event of this phase is the class. The checklist is not a cardinality axiom." .
+
+voice:Coverage-d-ecmascript-language-binding-for-dom-616 a cov:ClauseCoverage ;
+    cov:clauseNumber "d-ecmascript-language-binding-for-dom" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section D ECMAScript Language Binding for DOM states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-e-voicexml-media-type-617 a cov:ClauseCoverage ;
+    cov:clauseNumber "e-voicexml-media-type" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section E VoiceXML Media Type states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-f-1-normative-references-619 a cov:ClauseCoverage ;
+    cov:clauseNumber "f-1-normative-references" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section F.1 Normative References lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+
+voice:Coverage-ref-SIP-EX-620 a cov:ClauseCoverage ;
+    cov:clauseNumber "ref_SIP_EX" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-g-1-summary-of-changes-since-the-last-call-working-draft-622 a cov:ClauseCoverage ;
+    cov:clauseNumber "g-1-summary-of-changes-since-the-last-call-working-draft" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-g-2-summary-of-changes-since-the-candidate-recommendation-623 a cov:ClauseCoverage ;
+    cov:clauseNumber "g-2-summary-of-changes-since-the-candidate-recommendation" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-g-3-summary-of-changes-since-the-second-last-call-working-draft-624 a cov:ClauseCoverage ;
+    cov:clauseNumber "g-3-summary-of-changes-since-the-second-last-call-working-draft" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-n-1-625 a cov:ClauseCoverage ;
+    cov:clauseNumber "1" ;
+    cov:status "encoded" ;
+    cov:addressedBy voice:SpeechMediaType .
+
+voice:Coverage-n-2-1-627 a cov:ClauseCoverage ;
+    cov:clauseNumber "2.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Encoding Considerations states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-2-2-628 a cov:ClauseCoverage ;
+    cov:clauseNumber "2.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Interoperability Considerations states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-2-3-629 a cov:ClauseCoverage ;
+    cov:clauseNumber "2.3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Published Specifications states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-2-4-630 a cov:ClauseCoverage ;
+    cov:clauseNumber "2.4" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Applications that Use These Media Types states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-2-5-631 a cov:ClauseCoverage ;
+    cov:clauseNumber "2.5" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Security Considerations states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-2-6-1-633 a cov:ClauseCoverage ;
+    cov:clauseNumber "2.6.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Magic Numbers states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-2-6-2-634 a cov:ClauseCoverage ;
+    cov:clauseNumber "2.6.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section File Extensions states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-2-6-3-635 a cov:ClauseCoverage ;
+    cov:clauseNumber "2.6.3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Fragment Identifiers states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-2-6-4-636 a cov:ClauseCoverage ;
+    cov:clauseNumber "2.6.4" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Macintosh File Type Code states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-2-6-5-637 a cov:ClauseCoverage ;
+    cov:clauseNumber "2.6.5" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Person and Email Address to Contact for Further Information states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-2-6-6-638 a cov:ClauseCoverage ;
+    cov:clauseNumber "2.6.6" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Intended Usage states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-2-6-7-639 a cov:ClauseCoverage ;
+    cov:clauseNumber "2.6.7" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-n-3-1-641 a cov:ClauseCoverage ;
+    cov:clauseNumber "3.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Encoding Considerations states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-3-2-642 a cov:ClauseCoverage ;
+    cov:clauseNumber "3.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Interoperability Considerations states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-3-3-643 a cov:ClauseCoverage ;
+    cov:clauseNumber "3.3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Published Specifications states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-3-4-644 a cov:ClauseCoverage ;
+    cov:clauseNumber "3.4" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Applications That Use This Media Type states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-3-5-645 a cov:ClauseCoverage ;
+    cov:clauseNumber "3.5" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Security Considerations states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-3-6-1-647 a cov:ClauseCoverage ;
+    cov:clauseNumber "3.6.1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Magic Numbers states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-3-6-2-648 a cov:ClauseCoverage ;
+    cov:clauseNumber "3.6.2" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section File Extensions states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-3-6-3-649 a cov:ClauseCoverage ;
+    cov:clauseNumber "3.6.3" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Macintosh File Type Code states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-3-6-4-650 a cov:ClauseCoverage ;
+    cov:clauseNumber "3.6.4" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Person and Email Address to Contact for Further Information states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-3-6-5-651 a cov:ClauseCoverage ;
+    cov:clauseNumber "3.6.5" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Intended Usage states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-3-6-6-652 a cov:ClauseCoverage ;
+    cov:clauseNumber "3.6.6" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is front matter, an example, a change log, or a bibliography. It names no construct beyond the classes encoded from the recommendation body. Cited editions are individuals in ontology/citations.ttl." .
+
+voice:Coverage-n-4-653 a cov:ClauseCoverage ;
+    cov:clauseNumber "4" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section IANA Considerations states processor behavior or an open token set. OWL 2 DL does not state that procedure. It does not add a second class beside the classes of this phase." .
+
+voice:Coverage-n-5-654 a cov:ClauseCoverage ;
+    cov:clauseNumber "5" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Normative References lists tokens, attributes, or a bibliographic note whose set is open or whose work is a character procedure. OWL 2 DL does not close that set. The construct it belongs to is the class of this phase." .
+

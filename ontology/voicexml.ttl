@@ -1,0 +1,375 @@
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://hiltonroscoe.com/ns/gufo/voice#voicexml> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/voice#> ;
+    dc:title "VoiceXML constructs"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "Phase 2. VoiceXML 2.1, 19 June 2007, and the VoiceXML 2.0 it incorporates, 16 March 2004. This module imports the spine only. It does not import XML, Namespaces, DOM, or the citation vocabulary. Particular, then stereotype, is written on each class."@en .
+
+skos:definition a owl:AnnotationProperty .
+cov:clauseNumber a owl:AnnotationProperty .
+dct:license a owl:AnnotationProperty .
+
+voice:VoiceXmlElementType a owl:Class , gufo:Type ;
+    rdfs:label "VoiceXML element type"@en ;
+    skos:definition "A powertype whose instances are VoiceXML element types."@en ;
+    rdfs:comment "Particular: types. Stereotype: gufo:Type. An instance is an element type. An element is an instance of that type, and the type is also a subclass of voice:VoiceXmlElement. Both facets are asserted."@en .
+voice:VoiceXmlLanguage a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:FormalLanguage ;
+    rdfs:label "VoiceXML language"@en ;
+    skos:definition "The rule-set of a VoiceXML recommendation: dialogs, forms, events, and the form-interpretation cycle."@en ;
+    cov:clauseNumber "L904" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The recommendation that states the rules is an object. This class is the rule-set. VoiceXML 2.0 and VoiceXML 2.1 are two individuals of this class."@en .
+voice:VoiceXmlDocument a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "VoiceXML document"@en ;
+    skos:definition "A document whose root is a vxml element and whose dialogues a VoiceXML processor can run."@en ;
+    cov:clauseNumber "Conforming" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:Kind. A functional complex. The cited XML edition is February 2004 or 6 October 2000, not the Fifth Edition of 26 November 2008, so this class is not a subclass of the XML document class. ontology/alignment.ttl states markup:alignsWith."@en .
+voice:VoiceXmlElement a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "VoiceXML element"@en ;
+    skos:definition "An element in the VoiceXML namespace. The element is not the document that contains it."@en ;
+    cov:clauseNumber "L1276" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:Kind. A functional complex. Not a subclass of the XML element class. The cited XML edition is not the edition gUFO-XML models."@en .
+voice:VoiceXmlAttribute a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:IntrinsicMode ;
+    rdfs:label "VoiceXML attribute"@en ;
+    skos:definition "An attribute that inheres in a VoiceXML element. The attribute is not the element."@en ;
+    rdfs:comment "Particular: intrinsic mode. Stereotype: gufo:Kind. Not a subclass of the XML attribute class."@en .
+voice:VxmlElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "vxml element"@en ;
+    skos:definition "The root element of a VoiceXML document. It is a dialog container, not a form item."@en ;
+    cov:clauseNumber "L1276" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:Dialog a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "dialog"@en ;
+    skos:definition "A form or a menu. A dialog is an element, not the session in which it is visited."@en ;
+    cov:clauseNumber "L1187" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind."@en .
+voice:Form a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:Dialog ;
+    rdfs:label "form"@en ;
+    skos:definition "A dialog that collects a set of form items under the form-interpretation cycle."@en ;
+    cov:clauseNumber "L2286" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:Menu a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:Dialog ;
+    rdfs:label "menu"@en ;
+    skos:definition "A dialog that offers choices. A menu is not a form."@en ;
+    cov:clauseNumber "L221" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:FormItem a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "form item"@en ;
+    skos:definition "An element a form collects: a field, a block, or one of the other input or control items. A form item is not a dialog."@en ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Disjoint with voice:Dialog."@en .
+voice:Field a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:FormItem ;
+    rdfs:label "field"@en ;
+    skos:definition "A form item that collects one result under a grammar or an option list."@en ;
+    cov:clauseNumber "L3180" ;
+    cov:clauseNumber "L3292" ;
+    cov:clauseNumber "L3193" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:Block a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:FormItem ;
+    rdfs:label "block"@en ;
+    skos:definition "A form item of executable content that is not collected from the user."@en ;
+    cov:clauseNumber "L3429" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:Initial a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:FormItem ;
+    rdfs:label "initial element"@en ;
+    skos:definition "A form item that prompts and collects before the other items of a mixed-initiative form."@en ;
+    cov:clauseNumber "L3475" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:Subdialog a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:FormItem ;
+    rdfs:label "subdialog"@en ;
+    skos:definition "A form item that invokes another dialog and receives its result."@en ;
+    cov:clauseNumber "L1999" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:ObjectElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:FormItem ;
+    rdfs:label "object element"@en ;
+    skos:definition "A form item that invokes a platform object."@en ;
+    cov:clauseNumber "L3697" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:Record a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:FormItem ;
+    rdfs:label "record"@en ;
+    skos:definition "A form item that captures an utterance."@en ;
+    cov:clauseNumber "L3844" ;
+    cov:clauseNumber "7-1-specifying-the-media-format-of-utterance-recordings" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:TransferElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:FormItem ;
+    rdfs:label "transfer element"@en ;
+    skos:definition "A form item that attempts a telephone transfer. The element is not the transfer attempt."@en ;
+    cov:clauseNumber "L40021" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:PromptElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "prompt"@en ;
+    skos:definition "An element that queues speech or audio for playback."@en ;
+    cov:clauseNumber "L5393" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:GrammarElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "grammar element"@en ;
+    skos:definition "A VoiceXML element that points at a grammar document. The element is not that document."@en ;
+    cov:clauseNumber "L4797" ;
+    cov:clauseNumber "2-referencing-grammars-dynamically" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:FilledElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "filled"@en ;
+    skos:definition "An element of executable content that runs when a result arrives."@en ;
+    cov:clauseNumber "L4272" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:LinkElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "link element"@en ;
+    skos:definition "An element that spells a link. The element is not the link relator."@en ;
+    cov:clauseNumber "L1264" ;
+    cov:clauseNumber "L4317" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:ChoiceElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "choice"@en ;
+    skos:definition "An element that offers one menu choice."@en ;
+    cov:clauseNumber "L222" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:EnumerateElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "enumerate"@en ;
+    skos:definition "An element that inserts the choices of a menu into a prompt."@en ;
+    cov:clauseNumber "L224" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:ValueElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "value element"@en ;
+    skos:definition "An element that inserts a variable into prompt content."@en ;
+    cov:clauseNumber "L5919" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:ThrowElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "throw element"@en ;
+    skos:definition "An element that causes an event. The element is not the event."@en ;
+    cov:clauseNumber "L6692" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:CatchElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "catch"@en ;
+    skos:definition "An element that handles an event. The element is not the event."@en ;
+    cov:clauseNumber "L6748" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:VarElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "var element"@en ;
+    skos:definition "An element that declares a variable."@en ;
+    cov:clauseNumber "L6400" ;
+    cov:clauseNumber "L7212" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:AssignElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "assign"@en ;
+    skos:definition "An element that assigns a variable."@en ;
+    cov:clauseNumber "L7255" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:ClearElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "clear"@en ;
+    skos:definition "An element that resets form-item variables."@en ;
+    cov:clauseNumber "L7288" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:IfElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "if element"@en ;
+    skos:definition "An element of conditional executable content."@en ;
+    cov:clauseNumber "L7320" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:RepromptElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "reprompt"@en ;
+    skos:definition "An element that requests the current item be prompted again."@en ;
+    cov:clauseNumber "L7340" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:GotoElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "goto"@en ;
+    skos:definition "An element that transitions to another dialog or item."@en ;
+    cov:clauseNumber "L7410" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:SubmitElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "submit"@en ;
+    skos:definition "An element that sends variables to a server and transitions to the response."@en ;
+    cov:clauseNumber "L7544" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:ExitElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "exit"@en ;
+    skos:definition "An element that ends a session."@en ;
+    cov:clauseNumber "L7652" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:ReturnElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "return element"@en ;
+    skos:definition "An element that returns a result from a subdialog."@en ;
+    cov:clauseNumber "L7691" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:DisconnectElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "disconnect"@en ;
+    skos:definition "An element that drops the caller's connection."@en ;
+    cov:clauseNumber "L7732" ;
+    cov:clauseNumber "8-adding-namelist-to-disconnect" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:ScriptElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "script element"@en ;
+    skos:definition "A VoiceXML element that carries a script. The element is not the ECMAScript language cited from December 1999."@en ;
+    cov:clauseNumber "L7741" ;
+    cov:clauseNumber "get_address" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:LogElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "log"@en ;
+    skos:definition "An element that writes a platform log entry."@en ;
+    cov:clauseNumber "L7845" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:DataElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "data element"@en ;
+    skos:definition "An element that fetches an XML document into an ECMAScript variable. The element is not that document."@en ;
+    cov:clauseNumber "play_quote" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:ForeachElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "foreach"@en ;
+    skos:definition "An element that walks an ECMAScript array. The element is not the array."@en ;
+    cov:clauseNumber "6-using-foreach-to-concatenate-prompts-and-loop-through-executable-content" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:MetaElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "meta element"@en ;
+    skos:definition "A VoiceXML meta element."@en ;
+    cov:clauseNumber "L80641" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:MetadataElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "metadata element"@en ;
+    skos:definition "A VoiceXML metadata element."@en ;
+    cov:clauseNumber "L806412" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:PropertyElement a owl:Class , gufo:SubKind , voice:VoiceXmlElementType ;
+    rdfs:subClassOf voice:VoiceXmlElement ;
+    rdfs:label "property element"@en ;
+    skos:definition "An element that sets a platform property."@en ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:VoiceXmlElementType."@en .
+voice:Link a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Relator ;
+    rdfs:label "link"@en ;
+    skos:definition "A relator that binds a grammar to a transition. The link element spells this relator and is not the relator."@en ;
+    cov:clauseNumber "L1264" ;
+    cov:clauseNumber "L4317" ;
+    rdfs:comment "Particular: relator. Stereotype: gufo:Kind."@en .
+voice:VoiceXmlEvent a owl:Class , gufo:EventType ;
+    rdfs:subClassOf gufo:Event ;
+    rdfs:label "VoiceXML event"@en ;
+    skos:definition "An event in which a platform or a throw element signals a named condition for a catch element to handle."@en ;
+    cov:clauseNumber "L1257" ;
+    rdfs:comment "Particular: event. Stereotype: gufo:EventType. The throw element and the catch element are not this event."@en .
+voice:FormInterpretation a owl:Class , gufo:EventType ;
+    rdfs:subClassOf gufo:Event ;
+    rdfs:label "form interpretation"@en ;
+    skos:definition "An event in which an interpreter runs the select, collect, and process cycle over one form."@en ;
+    cov:clauseNumber "L2116" ;
+    rdfs:comment "Particular: event. Stereotype: gufo:EventType. The form element is not this event. The ordered cycle is recorded. OWL 2 DL does not state that cycle."@en .
+voice:Session a owl:Class , gufo:EventType ;
+    rdfs:subClassOf gufo:Event ;
+    rdfs:label "session"@en ;
+    skos:definition "An event in which a user and an interpreter interact from the start of a call until the interaction ends."@en ;
+    cov:clauseNumber "L1203" ;
+    rdfs:comment "Particular: event. Stereotype: gufo:EventType. A session is not a document and not an application."@en .
+voice:TransferAttempt a owl:Class , gufo:EventType ;
+    rdfs:subClassOf gufo:Event ;
+    rdfs:label "transfer attempt"@en ;
+    skos:definition "An event in which a platform attempts to connect the caller to another party."@en ;
+    cov:clauseNumber "L40021" ;
+    rdfs:comment "Particular: event. Stereotype: gufo:EventType. The transfer element is not this event."@en .
+voice:ConsultationTransfer a owl:Class , gufo:EventType ;
+    rdfs:subClassOf voice:TransferAttempt ;
+    rdfs:label "consultation transfer"@en ;
+    skos:definition "An event in which the platform bridges the caller only after the callee answers."@en ;
+    cov:clauseNumber "9-1-consultation-transfer" ;
+    rdfs:comment "Particular: event. Stereotype: gufo:EventType. VoiceXML 2.1 adds this attempt. It is not a new document class."@en .
+voice:SynthesisRun a owl:Class , gufo:EventType ;
+    rdfs:subClassOf gufo:Event ;
+    rdfs:label "synthesis run"@en ;
+    skos:definition "An event in which a synthesis processor turns prompt content into audio."@en ;
+    rdfs:comment "Particular: event. Stereotype: gufo:EventType. The ordered synthesis steps are recorded."@en .
+voice:Application a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Collection ;
+    rdfs:label "application"@en ;
+    skos:definition "A collection of VoiceXML documents that share an application root."@en ;
+    cov:clauseNumber "L1211" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:Kind. A collection of documents, not itself a document."@en .
+voice:VoiceXmlProcessor a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Object ;
+    rdfs:label "VoiceXML processor"@en ;
+    skos:definition "A processor that runs VoiceXML documents."@en ;
+    cov:clauseNumber "Conforming" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:Kind. Direct parent gufo:Object. No finer gUFO class applies: a program is not a functional complex, a collection, or a quantity."@en .
+voice:VoiceXmlConstraint a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "VoiceXML constraint"@en ;
+    skos:definition "A rule of VoiceXML. The rule is the same rule for every document."@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType."@en .
+voice:VoiceXmlViolation a owl:Class , gufo:SituationType ;
+    rdfs:subClassOf markup:Violation ;
+    rdfs:label "VoiceXML violation"@en ;
+    skos:definition "A situation in which a VoiceXML constraint fails of a document or an element."@en ;
+    rdfs:comment "Particular: situation. Stereotype: gufo:SituationType."@en .
+voice:GrammarWeight a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Quality ;
+    rdfs:label "grammar weight"@en ;
+    skos:definition "A quality, inhering in a grammar element, whose value is the weight of that grammar."@en ;
+    rdfs:comment "Particular: quality. Stereotype: gufo:Kind. The value is voice:hasGrammarWeightValue. The grammar element is not this quality."@en .
+
+voice:hasGrammarWeightValue a owl:DatatypeProperty ;
+    rdfs:subPropertyOf gufo:hasQualityValue ;
+    rdfs:domain voice:GrammarWeight ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "has grammar weight value"@en ;
+    skos:definition "The decimal weight of a grammar element."@en ;
+    cov:clauseNumber "L4754" .
+
+voice:indicatesGrammar a owl:ObjectProperty ;
+    rdfs:domain voice:GrammarElement ;
+    rdfs:range voice:SrgsGrammarDocument ;
+    rdfs:label "indicates grammar"@en ;
+    skos:definition "Relates a VoiceXML grammar element to the SRGS grammar document it references."@en ;
+    cov:clauseNumber "L4797" ;
+    rdfs:comment "The element is not the grammar document. The range class is declared in ontology/srgs.ttl."@en .
+
+[ a owl:AllDisjointClasses ; owl:members ( voice:VxmlElement voice:Form voice:Menu voice:Field voice:Block voice:Initial voice:Subdialog voice:ObjectElement voice:Record voice:TransferElement voice:PromptElement voice:GrammarElement voice:FilledElement voice:LinkElement voice:ChoiceElement voice:EnumerateElement voice:ValueElement voice:ThrowElement voice:CatchElement voice:VarElement voice:AssignElement voice:ClearElement voice:IfElement voice:RepromptElement voice:GotoElement voice:SubmitElement voice:ExitElement voice:ReturnElement voice:DisconnectElement voice:ScriptElement voice:LogElement voice:DataElement voice:ForeachElement voice:MetaElement voice:MetadataElement voice:PropertyElement ) ] .
+voice:FormItem owl:disjointWith voice:Dialog .
+voice:VoiceXmlDocument owl:disjointWith voice:VoiceXmlElement .
+voice:VoiceXmlAttribute owl:disjointWith voice:VoiceXmlElement .
+voice:TransferElement owl:disjointWith voice:TransferAttempt .
+voice:LinkElement owl:disjointWith voice:Link .
+voice:VoiceXmlDocument owl:disjointWith voice:Session .

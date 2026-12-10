@@ -1,0 +1,149 @@
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix cq: <https://hiltonroscoe.com/ns/gufo/cq#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/voice#suite-cq> a owl:Ontology ;
+    dc:title "Voice Browser competency questions"@en ;
+    rdfs:comment "Positive entailments for the sample individuals, and negatives that are disjointness or an inconsistency probe. An expected count of 0 is not used."@en .
+
+voice:cq-recommendation-defines-language a cq:Question ;
+    cq:id "recommendation-defines-language" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX voice: <https://hiltonroscoe.com/ns/gufo/voice#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        SELECT ?language WHERE {
+            voice:voiceXml21Recommendation a markup:Recommendation ;
+                markup:defines ?language .
+            ?language a markup:FormalLanguage .
+        }
+        """ .
+
+voice:cq-sample-form a cq:Question ;
+    cq:id "sample-form" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX voice: <https://hiltonroscoe.com/ns/gufo/voice#>
+        SELECT ?form WHERE { ?form a voice:Form }
+        """ .
+
+voice:cq-speak-is-ssml10 a cq:Question ;
+    cq:id "speak-is-ssml10" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX voice: <https://hiltonroscoe.com/ns/gufo/voice#>
+        ASK { voice:sampleSpeak a voice:Ssml10Element }
+        """ .
+
+voice:cq-document-aligns-with-xml a cq:Question ;
+    cq:id "document-aligns-with-xml" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX voice: <https://hiltonroscoe.com/ns/gufo/voice#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK {
+            voice:VoiceXmlDocument markup:alignsWith <https://hiltonroscoe.com/ns/gufo/xml#Document> .
+        }
+        """ .
+
+voice:cq-grammar-weight a cq:Question ;
+    cq:id "grammar-weight" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX voice: <https://hiltonroscoe.com/ns/gufo/voice#>
+        PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+        ASK { voice:sampleWeight voice:hasGrammarWeightValue "1.0"^^xsd:decimal }
+        """ .
+
+voice:cq-confidence a cq:Question ;
+    cq:id "confidence" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX voice: <https://hiltonroscoe.com/ns/gufo/voice#>
+        PREFIX gufo: <http://purl.org/nemo/gufo#>
+        SELECT ?quality WHERE {
+            ?quality a voice:Confidence ;
+                gufo:inheresIn ?element .
+            ?element a voice:Interpretation .
+        }
+        """ .
+
+voice:cq-media-type a cq:Question ;
+    cq:id "media-type" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX voice: <https://hiltonroscoe.com/ns/gufo/voice#>
+        ASK { voice:applicationVoicexmlXml a voice:SpeechMediaType }
+        """ .
+
+voice:cq-form-not-menu a cq:Question ;
+    cq:id "form-not-menu" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left voice:Form ;
+    cq:right voice:Menu .
+
+voice:cq-form-individual-not-menu a cq:Question ;
+    cq:id "form-individual-not-menu" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+        voice:forbiddenFormMenu a voice:Form, voice:Menu .
+        """ .
+
+voice:cq-voicexml-document-not-ssml a cq:Question ;
+    cq:id "voicexml-document-not-ssml" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left voice:VoiceXmlDocument ;
+    cq:right voice:SsmlDocument .
+
+voice:cq-document-individual-not-both a cq:Question ;
+    cq:id "document-individual-not-both" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+        voice:forbiddenBothDocuments a voice:VoiceXmlDocument, voice:SsmlDocument .
+        """ .
+
+voice:cq-lookup-not-ssml10 a cq:Question ;
+    cq:id "lookup-not-ssml10" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left voice:LookupElement ;
+    cq:right voice:Ssml10Element .
+
+voice:cq-lookup-individual-not-ssml10 a cq:Question ;
+    cq:id "lookup-individual-not-ssml10" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+        voice:forbiddenLookup a voice:LookupElement, voice:Ssml10Element .
+        """ .
+
+voice:cq-element-not-ssml-element a cq:Question ;
+    cq:id "element-not-ssml-element" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left voice:VoiceXmlElement ;
+    cq:right voice:SsmlElement .

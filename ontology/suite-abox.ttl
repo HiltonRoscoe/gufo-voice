@@ -1,0 +1,95 @@
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/voice#suite-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/voice#> ;
+    dc:title "Voice Browser examples"@en ;
+    rdfs:comment "Examples that make the competency questions non-vacuous. One negative probe is not asserted here. It is added by a competency question."@en .
+
+voice:voiceXml21Recommendation a markup:Recommendation ;
+    rdfs:label "VoiceXML 2.1"@en ;
+    markup:defines voice:voiceXml21 .
+
+voice:voiceXml20Recommendation a markup:Recommendation ;
+    rdfs:label "VoiceXML 2.0"@en ;
+    markup:defines voice:voiceXml20 .
+
+voice:ssml10Recommendation a markup:Recommendation ;
+    rdfs:label "SSML 1.0"@en ;
+    markup:defines voice:ssml10 .
+
+voice:ssml11Recommendation a markup:Recommendation ;
+    rdfs:label "SSML 1.1"@en ;
+    markup:defines voice:ssml11 .
+
+voice:srgsRecommendation a markup:Recommendation ;
+    rdfs:label "SRGS 1.0"@en ;
+    markup:defines voice:srgs10 .
+
+voice:plsRecommendation a markup:Recommendation ;
+    rdfs:label "PLS 1.0"@en ;
+    markup:defines voice:pls10 .
+
+voice:emmaRecommendation a markup:Recommendation ;
+    rdfs:label "EMMA 1.0"@en ;
+    markup:defines voice:emma10 .
+
+voice:voiceXml21 a voice:VoiceXmlLanguage .
+voice:voiceXml20 a voice:VoiceXmlLanguage .
+voice:ssml10 a voice:SsmlLanguage .
+voice:ssml11 a voice:SsmlLanguage .
+voice:srgs10 a voice:SrgsLanguage .
+voice:pls10 a voice:PlsLanguage .
+voice:emma10 a voice:EmmaLanguage .
+
+voice:sampleForm a voice:Form ;
+    rdfs:label "sample form"@en .
+
+voice:sampleMenu a voice:Menu ;
+    rdfs:label "sample menu"@en .
+
+voice:sampleSession a voice:Session ;
+    rdfs:label "sample session"@en .
+
+voice:sampleSpeak a voice:SpeakElement ;
+    rdfs:label "sample speak"@en .
+
+voice:sampleLookup a voice:LookupElement ;
+    rdfs:label "sample lookup"@en .
+
+voice:sampleGrammarElement a voice:GrammarElement ;
+    rdfs:label "sample grammar element"@en .
+
+voice:sampleWeight a voice:GrammarWeight ;
+    voice:hasGrammarWeightValue "1.0"^^xsd:decimal ;
+    gufo:inheresIn voice:sampleGrammarElement .
+
+voice:sampleInterpretation a voice:Interpretation ;
+    rdfs:label "sample interpretation"@en .
+
+voice:sampleConfidence a voice:Confidence ;
+    voice:hasConfidenceValue "0.5"^^xsd:decimal ;
+    gufo:inheresIn voice:sampleInterpretation .
+
+voice:applicationVoicexmlXml a voice:SpeechMediaType ;
+    rdfs:label "application/voicexml+xml"@en .
+
+voice:applicationSsmlXml a voice:SpeechMediaType ;
+    rdfs:label "application/ssml+xml"@en .
+
+voice:applicationSrgs a voice:SpeechMediaType ;
+    rdfs:label "application/srgs"@en .
+
+voice:applicationSrgsXml a voice:SpeechMediaType ;
+    rdfs:label "application/srgs+xml"@en .
+
+voice:applicationCcxmlXml a voice:SpeechMediaType ;
+    rdfs:label "application/ccxml+xml"@en .
+
+voice:applicationPlsXml a voice:SpeechMediaType ;
+    rdfs:label "application/pls+xml"@en .

@@ -1,0 +1,224 @@
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://hiltonroscoe.com/ns/gufo/voice#ssml> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/voice#> ;
+    dc:title "SSML constructs"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "Phase 3. SSML 1.0, 7 September 2004, is the edition VoiceXML 2.1 cites. SSML 1.1, 7 September 2010, adds elements that are disjoint with voice:Ssml10Element. This module imports the spine only. It does not import XML."@en .
+
+skos:definition a owl:AnnotationProperty .
+cov:clauseNumber a owl:AnnotationProperty .
+dct:license a owl:AnnotationProperty .
+
+voice:SsmlElementType a owl:Class , gufo:Type ;
+    rdfs:label "SSML element type"@en ;
+    skos:definition "A powertype whose instances are SSML element types."@en ;
+    rdfs:comment "Particular: types. Stereotype: gufo:Type."@en .
+voice:SsmlLanguage a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:FormalLanguage ;
+    rdfs:label "SSML language"@en ;
+    skos:definition "The rule-set of a speech-synthesis recommendation."@en ;
+    cov:clauseNumber "1-1-design-concepts" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. SSML 1.0 and SSML 1.1 are two individuals. VoiceXML 2.1 cites the 1.0 individual."@en .
+voice:SsmlDocument a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "SSML document"@en ;
+    skos:definition "A document whose root is a speak element."@en ;
+    cov:clauseNumber "g29" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:Kind. Not a subclass of the XML document class, and not a VoiceXML document."@en .
+voice:SsmlElement a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "SSML element"@en ;
+    skos:definition "An element of a speech-synthesis document or of prompt content."@en ;
+    rdfs:comment "Particular: object. Stereotype: gufo:Kind. Disjoint with voice:VoiceXmlElement. The element that spells a prompt construct is not a VoiceXML form item."@en .
+voice:Ssml10Element a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:SsmlElement ;
+    rdfs:label "SSML 1.0 element"@en ;
+    skos:definition "An SSML element defined by the Recommendation of 7 September 2004."@en ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. VoiceXML prompt content uses this class. An element that only SSML 1.1 defines is disjoint with this class."@en .
+voice:SsmlAttribute a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:IntrinsicMode ;
+    rdfs:label "SSML attribute"@en ;
+    skos:definition "An attribute that inheres in an SSML element."@en ;
+    rdfs:comment "Particular: intrinsic mode. Stereotype: gufo:Kind."@en .
+voice:SpeakElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:Ssml10Element ;
+    rdfs:label "speak"@en ;
+    skos:definition "The root element of an SSML document."@en ;
+    cov:clauseNumber "3-1-1-speak-root-element" ;
+    cov:clauseNumber "g3.1.1" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites."@en .
+voice:ParagraphElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:Ssml10Element ;
+    rdfs:label "paragraph"@en ;
+    skos:definition "A text-structure element that groups sentences."@en ;
+    cov:clauseNumber "CreatorsAlphabeticalBySurname" ;
+    cov:clauseNumber "g3181" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites."@en .
+voice:SentenceElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:Ssml10Element ;
+    rdfs:label "sentence"@en ;
+    skos:definition "A text-structure element that groups a sentence."@en ;
+    cov:clauseNumber "CreatorsAlphabeticalBySurname" ;
+    cov:clauseNumber "g3181" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites."@en .
+voice:SayAsElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:Ssml10Element ;
+    rdfs:label "say-as"@en ;
+    skos:definition "An element that says text under an interpret-as category."@en ;
+    cov:clauseNumber "3-1-8-say-as-element" ;
+    cov:clauseNumber "mylex" ;
+    cov:clauseNumber "g972" ;
+    cov:clauseNumber "g1000" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites."@en .
+voice:SsmlPhonemeElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:Ssml10Element ;
+    rdfs:label "SSML phoneme"@en ;
+    skos:definition "An element that supplies a pronunciation for text."@en ;
+    cov:clauseNumber "g9" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites."@en .
+voice:SubElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:Ssml10Element ;
+    rdfs:label "sub"@en ;
+    skos:definition "An element that substitutes alias text for pronunciation lookup."@en ;
+    cov:clauseNumber "g11" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites."@en .
+voice:EmphasisElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:Ssml10Element ;
+    rdfs:label "emphasis"@en ;
+    skos:definition "An element that marks text for emphasis."@en ;
+    cov:clauseNumber "g15" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites."@en .
+voice:BreakElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:Ssml10Element ;
+    rdfs:label "break"@en ;
+    skos:definition "An element that inserts a pause."@en ;
+    cov:clauseNumber "g16" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites."@en .
+voice:VoiceElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:Ssml10Element ;
+    rdfs:label "voice"@en ;
+    skos:definition "An element that requests a voice for the enclosed text."@en ;
+    cov:clauseNumber "g13" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites."@en .
+voice:AudioElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:Ssml10Element ;
+    rdfs:label "audio"@en ;
+    skos:definition "An element that inserts an audio resource."@en ;
+    cov:clauseNumber "g24" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites."@en .
+voice:MarkElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:Ssml10Element ;
+    rdfs:label "mark"@en ;
+    skos:definition "An element that names a point in prompt playback. VoiceXML 2.1 uses this element to detect barge-in."@en ;
+    cov:clauseNumber "4-using-mark-to-detect-barge-in-during-prompt-playback" ;
+    cov:clauseNumber "g26" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites."@en .
+voice:DescElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:Ssml10Element ;
+    rdfs:label "desc"@en ;
+    skos:definition "An element that describes an audio resource."@en ;
+    cov:clauseNumber "g233" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites."@en .
+voice:LexiconElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:Ssml10Element ;
+    rdfs:label "lexicon element"@en ;
+    skos:definition "An element that points at a pronunciation lexicon. The element is not the lexicon document."@en ;
+    cov:clauseNumber "the-lexicon-element" ;
+    cov:clauseNumber "g3151" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites."@en .
+voice:SsmlMetaElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:Ssml10Element ;
+    rdfs:label "SSML meta"@en ;
+    skos:definition "A meta element in an SSML document."@en ;
+    cov:clauseNumber "S3.1.5t" ;
+    cov:clauseNumber "g316" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites."@en .
+voice:SsmlMetadataElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:Ssml10Element ;
+    rdfs:label "SSML metadata"@en ;
+    skos:definition "A metadata element in an SSML document."@en ;
+    cov:clauseNumber "S3.1.6t" ;
+    cov:clauseNumber "g317" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. This element is in SSML 1.0, which VoiceXML 2.1 cites."@en .
+voice:LookupElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:SsmlElement ;
+    rdfs:label "lookup"@en ;
+    skos:definition "An element, added in SSML 1.1, that looks a token up in a lexicon. It is not an SSML 1.0 element."@en ;
+    cov:clauseNumber "g3152" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. Disjoint with voice:Ssml10Element. VoiceXML 2.1 cites SSML 1.0, so a prompt is not inferred to contain this element."@en .
+voice:TokenElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:SsmlElement ;
+    rdfs:label "token element"@en ;
+    skos:definition "An element, added in SSML 1.1, that marks a token. It is not an SSML 1.0 element."@en ;
+    cov:clauseNumber "g3182" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. Disjoint with voice:Ssml10Element. VoiceXML 2.1 cites SSML 1.0, so a prompt is not inferred to contain this element."@en .
+voice:WordElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:SsmlElement ;
+    rdfs:label "w element"@en ;
+    skos:definition "An element, added in SSML 1.1, that marks a word. It is not an SSML 1.0 element."@en ;
+    cov:clauseNumber "g3182" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. Disjoint with voice:Ssml10Element. VoiceXML 2.1 cites SSML 1.0, so a prompt is not inferred to contain this element."@en .
+voice:LangElement a owl:Class , gufo:SubKind , voice:SsmlElementType ;
+    rdfs:subClassOf voice:SsmlElement ;
+    rdfs:label "lang element"@en ;
+    skos:definition "An element, added in SSML 1.1, that sets a language on enclosed text. It is not an SSML 1.0 element."@en ;
+    cov:clauseNumber "g3.1.1.12" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:SsmlElementType. Disjoint with voice:Ssml10Element. VoiceXML 2.1 cites SSML 1.0, so a prompt is not inferred to contain this element."@en .
+voice:SsmlLangAttribute a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:SsmlAttribute ;
+    rdfs:label "SSML language attribute"@en ;
+    skos:definition "An attribute that names the language of an element's text. The attribute is not a language-tag class."@en ;
+    cov:clauseNumber "3-1-2-language-xml-lang-attribute" ;
+    cov:clauseNumber "g3.1.2" ;
+    rdfs:comment "Particular: intrinsic mode. Stereotype: gufo:SubKind. The attribute is not the element it inheres in."@en .
+voice:OnLangFailure a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:SsmlAttribute ;
+    rdfs:label "onlangfailure"@en ;
+    skos:definition "An attribute, added in SSML 1.1, that names what a processor does when it cannot speak a language."@en ;
+    cov:clauseNumber "3-1-13-language-speaking-failure-onlangfailure-attribute" ;
+    rdfs:comment "Particular: intrinsic mode. Stereotype: gufo:SubKind. The attribute is not the element it inheres in."@en .
+voice:AudioTrim a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:SsmlAttribute ;
+    rdfs:label "audio trim"@en ;
+    skos:definition "An attribute that names how an audio resource is trimmed."@en ;
+    cov:clauseNumber "g3311" ;
+    rdfs:comment "Particular: intrinsic mode. Stereotype: gufo:SubKind. The attribute is not the element it inheres in."@en .
+voice:SoundLevel a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:SsmlAttribute ;
+    rdfs:label "sound level"@en ;
+    skos:definition "An attribute that names a sound level on an audio element."@en ;
+    cov:clauseNumber "g3.3.1.2" ;
+    rdfs:comment "Particular: intrinsic mode. Stereotype: gufo:SubKind. The attribute is not the element it inheres in."@en .
+voice:Speed a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:SsmlAttribute ;
+    rdfs:label "speed"@en ;
+    skos:definition "An attribute that names a playback speed on an audio element."@en ;
+    cov:clauseNumber "g3.3.1.3" ;
+    rdfs:comment "Particular: intrinsic mode. Stereotype: gufo:SubKind. The attribute is not the element it inheres in."@en .
+voice:SsmlProcessor a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Object ;
+    rdfs:label "SSML processor"@en ;
+    skos:definition "A processor that speaks SSML documents."@en ;
+    cov:clauseNumber "g38" ;
+    cov:clauseNumber "g2.2.4.1" ;
+    cov:clauseNumber "g2.2.4.2" ;
+    cov:clauseNumber "g2.2.6" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:Kind. Direct parent gufo:Object. No finer gUFO class applies: a program is not a functional complex, a collection, or a quantity."@en .
+voice:SsmlElement owl:disjointWith voice:VoiceXmlElement .
+voice:SsmlDocument owl:disjointWith voice:VoiceXmlDocument .
+voice:SsmlAttribute owl:disjointWith voice:SsmlElement .
+[ a owl:AllDisjointClasses ; owl:members ( voice:LookupElement voice:TokenElement voice:WordElement voice:LangElement ) ] .
+voice:LookupElement owl:disjointWith voice:Ssml10Element .
+voice:TokenElement owl:disjointWith voice:Ssml10Element .
+voice:WordElement owl:disjointWith voice:Ssml10Element .
+voice:LangElement owl:disjointWith voice:Ssml10Element .

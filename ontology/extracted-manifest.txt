@@ -1,0 +1,1078 @@
+FILE references/REC-emma-20090210.html
+SECTIONS
+s0		EMMA: Extensible MultiModal Annotation  markup language
+w3c-recommendation-10-february-2009	s0	  W3C  Recommendation  10 February 2009 
+abstract	s0	Abstract
+status	s0	Status of this Document
+conv	s0	Conventions of this Document
+toc	s0	Table of Contents
+s1	s0	1. Introduction
+s1.1	s1	1.1 Uses of EMMA
+s1.2	s1	1.2 Terminology
+s2	s0	2. Structure of EMMA documents
+s2.1	s2	2. 1  Data model
+s2.2	s2	2. 2  EMMA namespace prefixes
+s3	s0	3. EMMA structural elements
+s3.1	s3	3.1 Root element:  emma:emma 
+s3.2	s3	3.2 Interpretation element:   emma:interpretation 
+s3.3	s3	3.3 Container elements
+s3.3.1	s3	3.3.1  emma:one-of  element
+s3.3.2	s3	3.3.2  emma:group  element
+s3.3.2.1	s3.3.2	3.3.2.1 Indirect grouping criteria:   emma:group-info  element
+s3.3.3	s3	3.3.3  emma:sequence  element
+s3.4	s3	3.4 Lattice element
+s3.4.1	s3.4	3.4.1 Lattice markup:  emma:lattice ,   emma:arc ,  emma:node  elements
+s3.4.2	s3.4	3.4.2 Annotations on lattices
+s3.4.3	s3.4	3.4.3 Relative timestamps on lattices
+s3.5	s3	3.5 Literal semantics:  emma:literal   element
+s4	s0	4. EMMA annotations
+s4.1	s4	4.1 EMMA annotation elements
+s4.1.1	s4.1	4.1.1 Data model:  emma:model   element
+s4.1.2	s4.1	4.1.2 Interpretation derivation:   emma:derived-from  element and   emma:derivation  element
+s4.1.3	s4.1	4.1.3 Reference to grammar used:   emma:grammar  element
+s4.1.4	s4	4.1.4 Extensibility to application/vendor specific  annotations:  emma:info  element
+s4.1.5	s4	4.1.5 Endpoint reference:   emma:endpoint-info  element and   emma:endpoint  element
+s4.2	s0	4.2 EMMA annotation attributes
+s4.2.1	s4.2	4.2.1 Tokens of input:  emma:tokens   attribute
+s4.2.2	s4.2	4.2.2 Reference to processing:   emma:process  attribute
+s4.2.3	s4.2	4.2.3 Lack of input:  emma:no-input   attribute
+s4.2.4	s4.2	4.2.4 Uninterpreted input:   emma:uninterpreted  attribute
+s4.2.5	s4.2	4.2.5 Human language of input:   emma:lang  attribute
+s4.2.6	s4.2	4.2.6 Reference to signal:  emma:signal    and  emma:signal-size   attributes
+s4.2.7	s4.2	4.2.7 Media type:  emma:media-type   attribute
+s4.2.8	s4.2	4.2.8 Confidence scores:   emma:confidence  attribute
+s4.2.9	s4.2	4.2.9 Input source:  emma:source   attribute
+s4.2.10	s4.2	4.2.10 Timestamps
+s4.2.10.1	s4.2.10	4.2.10.1 Absolute timestamps:   emma:start ,  emma:end  attributes
+s4.2.10.2	s4.2.10	4.2.10.2 Relative timestamps:   emma:time-ref-uri ,   emma:time-ref-anchor-point ,   emma:offset-to-start  attributes
+s4.2.10.3	s4.2.10	4.2.10.3 Duration of input:   emma:duration  attribute
+s4.2.10.4	s4.2.10	4.2.10.4 Composite Input and Relative  Timestamps
+s4.2.11	s4.2	4.2.11 Medium, mode, and function of user inputs:   emma:medium ,  emma:mode ,   emma:function ,  emma:verbal   attributes
+s4.2.12	s4.2	4.2.12 Composite multimodality:   emma:hook  attribute
+s4.2.13	s4.2	4.2.13 Cost:  emma:cost  attribute
+s4.2.14	s4.2	4.2.14 Endpoint properties:   emma:endpoint-role ,   emma:endpoint-address ,  emma:port-type ,   emma:port-num ,  emma:message-id ,   emma:service-name ,  emma:endpoint-pair-ref ,   emma:endpoint-info-ref   attributes
+s4.2.15	s4.2	4.2.15 Reference to  emma:grammar   element:  emma:grammar-ref  attribute
+s4.2.16	s4.2	4.2.16 Reference to  emma:model   element:  emma:model-ref  attribute
+s4.2.17	s4.2	4.2.17 Dialog turns:  emma:dialog-turn   attribute
+s4.3	s0	4.3 Scope of EMMA annotations
+s5	s0	5. Conformance
+s5.1	s5	5.1 Conforming EMMA Documents
+s5.2	s5	5.2 Using EMMA with other Namespaces
+s5.3	s5	5.3 Conforming EMMA Processors
+appendices	s0	Appendices
+appA	appendices	Appendix A. XML and  RELAX NG   schemata
+appB	s0	Appendix B. MIME type
+media-type-registration	appB	B.1 Registration of MIME media  type application/emma+xml
+appC	s0	Appendix C.  emma:hook  and SRGS
+appD	s0	Appendix D. EMMA event interface
+appE	s0	Appendix E. References
+appE1	appE	E.1 Normative references
+appE2	appE	E.2 Informative references
+appF	s0	Appendix F. Changes since last draft
+appG	s0	Appendix G. Acknowledgements
+PRODUCTIONS
+PROVISIONS
+conv	MUST	The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [ RFC2119 ].
+s3.1	MUST	Children The emma:emma element MUST immediately contain a single emma:interpretation element or EMMA container element: emma:one-of , emma:group , emma:sequence .
+s3.1	MAY	It MAY also contain an optional single emma:derivation element and an optional single emma:info annotation element.
+s3.1	MAY	It MAY also contain multiple optional emma:grammar annotation elements, emma:model annotation elements, and emma:endpoint-info annotation elements.
+s3.1	MUST	Interpretations expressed using this specification MUST use 1.0 for the value.
+s3.1	MAY	It MAY also contain a single emma:derivation element containing earlier stages of the processing of the input (See Section 4.1.2 ).
+s3.1	MAY	It MAY also contain an optional single annotation element: emma:info and multiple optional emma:grammar , emma:model , and emma:endpoint-info elements.
+s3.1	MAY	It MAY hold attributes for information pertaining to EMMA itself, along with any namespaces which are declared for the entire document, and any other EMMA annotative data.
+s3.1	MUST	EMMA processors MUST support the full range of ways of declaring XML namespaces as defined by the Namespaces in XML 1.1 (Second Edition) [ XMLNS ].
+s3.1	MAY	Application markup MAY be declared in an explicit application namespace, or an undefined namespace (equivalent to setting xmlns="").
+s3.2	MUST	Children The emma:interpretation element MUST immediately contain either application instance data, or a single emma:lattice element, or a single emma:literal element, or in the case of uninterpreted input or no input emma:interpretation MUST be empty.
+s3.2	MAY	It MAY also contain multiple optional emma:derived-from element s and an optional single emma:info element .
+s3.2	MUST	The emma:interpretation element MUST be empty if it is marked with emma:no-input="true" ( Section 4.2.3 ) .
+s3.2	MUST	The emma:interpretation element MUST be empty if it has been annotated with emma:uninterpreted="true" ( Section 4.2.4 ) or emma:function="recording" ( Section 4.2.11 ) .
+s3.2	REQUIRED	Attributes: id a REQUIRED xsd:ID value that uniquely identifies the interpretation within the EMMA document.
+s3.3.1	MUST	Children The emma:one-of element MUST immediately contain a collection of one or more emma:interpretation elements or container elements: emma:one-of , emma:group , emma:sequence .
+s3.3.1	MAY	It MAY also contain multiple optional emma:derived-from element s and an optional single emma:info element .
+s3.3.1	MUST	Attributes Required : Attribute id of type xsd:ID The attribute disjunction-type MUST be present if emma:one-of is embedded within emma:one-of .
+s3.3.1	MAY	Applies to The emma:one-of element MAY only appear as a child of emma:emma , emma:one-of , emma:group , emma:sequence , or emma:derivation .
+s3.3.1	MUST	An N-best list of choices in EMMA MUST be represented as a set of emma:interpretation elements contained within an emma:one-of element.
+s3.3.1	MAY	In order to make explicit these different kinds of multiple interpretations and allow for concise statement of the annotations associated with each, the emma:one-of element MAY appear within another emma:one-of element.
+s3.3.1	MUST	If emma:one-of elements are nested then they MUST indicate the kind of disjunction using the attribute disjunction-type .
+s3.3.1	MAY	As an example, in an interactive flight reservation application, recognition yielded 'Boston' or 'Austin' and each had a semantic interpretation as either the assertion of city name or the specification of a flight query with the city as the destination, this would be represented as follows in EMMA: <emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:one-of disjunction-type="recognition" start="12457990" end="12457995" emma:medium="acoustic" emma:mode="voice" > <emma:one-of disjunction-type="understanding" emma:tokens="boston"> <emma:interpretation> <assert><city>boston</city></assert> </emma:interpretation> <emma:interpretation> <flight><dest><city>boston</city></dest></flight> </emma:interpretation> </emma:one-of> <emma:one-of disjunction-type="understanding" emma:tokens="austin"> <emma:interpretation> <assert><city>austin</city></assert> </emma:interpretation> <emma:interpretation> <flight><dest><city>austin</city></dest></flight> </emma:interpretation> </emma:one-of> </emma:one-of> </emma:emma> EMMA MAY explicitly represent ambiguity resulting from different processes, devices, or sources using embedded emma:one-of and the disjunction-type attribute.
+s3.3.1	MAY	Multiple different interpretations resulting from different factors MAY also be listed within a single unstructured emma:one-of though in this case it is more complex or impossible to uncover the sources of the ambiguity if required by later stages of processing.
+s3.3.1	MUST	A list of emma:interpretation elements within an emma:one-of MUST be sorted best-first by some measure of quality.
+s3.3.2	MUST	Children The emma:group element MUST immediately contain a collection of one or more emma:interpretation elements or container elements: emma:one-of , emma:group , emma:sequence .
+s3.3.2	MAY	It MAY also contain an optional single emma:group-info element.
+s3.3.2	MAY	It MAY also contain multiple optional emma:derived-from element s and an optional single emma:info element .
+s3.3.2	MUST NOT	emma:group MUST NOT be used for containing the multiple stages of processing of a single user input.
+s3.3.2	MUST	Those MUST be contained in the emma:derivation element instead ( Section 4.1.2 ) .
+s3.3.2	MUST	For groups of inputs in temporal order the more specialized container emma:sequence MUST be used ( Section 3.3.3 ) .
+s3.3.2	MAY	<emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:group id="grp" emma:start="1087995961542" emma:end="1087995964542"> <emma:interpretation id="int1" emma:medium="acoustic" emma:mode="voice" > <action>move</action> <object>ambulance</object> <destination>here</destination> </emma:interpretation> <emma:interpretation id="int2" emma:medium="tactile" emma:mode="ink" > <x>0.253</x> <y>0.124</y> </emma:interpretation> <emma:interpretation id="int3" emma:medium="tactile" emma:mode="ink" > <x>0.866</x> <y>0.724</y> </emma:interpretation> </emma:group> </emma:emma> The emma:one-of and emma:group containers MAY be nested arbitrarily.
+s3.3.2.1	MUST	Children The emma:group-info element MUST either immediately contain inline instance data specifying grouping criteria or have the attribute ref referencing the criteria.
+s3.3.2.1	MAY	Attributes Optional : ref of type xsd:anyURI referencing the grouping criteria; alternatively the criteria MAY be provided inline as the content of the emma:group-info element.
+s3.3.3	MUST	Children The emma:sequence element MUST immediately contain a collection of one or more emma:interpretation elements or container elements: emma:one-of , emma:group , emma:sequence .
+s3.3.3	MAY	It MAY also contain multiple optional emma:derived-from element s and an optional single emma:info element .
+s3.3.3	MAY	<emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:sequence id="seq1"> <emma:interpretation id="int1" emma:medium="tactile" emma:mode="ink"> <x>0.253</x> <y>0.124</y> </emma:interpretation> <emma:interpretation id="int2" emma:medium="tactile" emma:mode="ink"> <x>0.866</x> <y>0.724</y> </emma:interpretation> </emma:sequence> </emma:emma> The emma:sequence container MAY be combined with emma:one-of and emma:group in arbitrary nesting structures.
+s3.4	MUST	For each transition the start and end nodes MUST be defined, along with the label for the transition.
+s3.4	MUST	Initial and final nodes MUST also be indicated.
+s3.4.1	MUST	Children The emma:lattice element MUST immediately contain one or more emma:arc elements and zero or more emma:node elements.
+s3.4.1	MUST	Children The emma:arc element MUST immediately contain either character data or a single application namespace element or be empty, in the case of epsilon transitions.
+s3.4.1	MAY	It MAY contain an emma:info element containing application or vendor specific annotations.
+s3.4.1	MUST	There MUST be at most one emma:node specification for each numbered node in the lattice.
+s3.4.1	OPTIONAL	Children An OPTIONAL emma:info element for application or vendor specific annotations on the node.
+s3.4.1	MUST	If there is more than one distinct final node in the lattice the nodes MUST be represented as a space separated list in the value of the final attribute e.g.
+s3.4.1	MUST	There MUST only be one initial node in an EMMA lattice.
+s3.4.1	MUST	The arc's label is represented as the content of the emma:arc element and MUST be any well-formed character or XML content.
+s3.4.1	MUST	Empty (epsilon) transitions in a lattice MUST be represented in the emma:lattice representation as emma:arc empty elements, e.g.
+s3.4.1	MAY	For example a sequence of two gestures, each of which is recognized as either a line or a circle , might be represented as follows: <emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:interpretation id="interp1" emma:medium="acoustic" emma:mode="voice" > <emma:lattice initial="1" final="3"> <emma:arc from="1" to="2"> <circle radius="100"/> </emma:arc> <emma:arc from="2" to="3"> <line length="628"/> </emma:arc> <emma:arc from="1" to="2"> <circle radius="200"/> </emma:arc> <emma:arc from="2" to="3"> <line length="1256"/> </emma:arc> </emma:lattice> </emma:interpretation> </emma:emma> As an example of a lattice of semantic interpretations, in a travel application where the source is either "Boston" or "Austin"and the destination is either "Newark" or "New York", the possibilities might be represented in a lattice as follows: <emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:interpretation id="interp1" emma:medium="acoustic" emma:mode="voice" > <emma:lattice initial="1" final="3"> <emma:arc from="1" to="2"> <source city="boston"/> </emma:arc> <emma:arc from="2" to="3"> <destination city="newark"/> </emma:arc> <emma:arc from="1" to="2"> <source city="austin"/> </emma:arc> <emma:arc from="2" to="3"> <destination city="new york"/> </emma:arc> </emma:lattice> </emma:interpretation> </emma:emma> The emma:arc element MAY contain either an application namespace element or character data.
+s3.4.1	MUST NOT	It MUST NOT contain combinations of application namespace elements and character data.
+s3.4.1	MAY	However, an emma:info element MAY appear within an emma:arc element alongside character data, in order to allow for the association of vendor or application specific annotations on a single word or symbol in a lattice.
+s3.4.2	MAY	</emma:lattice> </emma:interpretation> </emma:emma> The following EMMA attributes MAY be placed on emma:arc elements: absolute timestamps ( emma:start , emma:end ), relative timestamps ( emma:offset-to-start , emma:duration ), emma:confidence , emma:cost , the human language of the input ( emma:lang ), emma:medium , emma:mode , and emma:source .
+s3.4.2	MAY	The emma:arc element MAY also contain an emma:info element for specification of vendor and application specific annotations on the arc.
+s3.4.2	MAY	They MAY indicate the start and end of the signal corresponding to the label on the arc.
+s3.4.2	MUST	The emma:node element MUST have an attribute node-number which indicates the number of the node.
+s3.4.2	MUST	There MUST be at most one emma:node specification for a given numbered node in the lattice.
+s3.4.3	MAY	In order to do this the absolute time MAY be specified on emma:interpretation ; both emma:time-ref-uri and emma:time-ref-anchor-point apply to emma:lattice and MAY be used there to set the anchor point for offsets to the start of the absolute time specified on emma:interpretation .
+s3.4.3	MAY	The offset in milliseconds to the beginning of each arc MAY then be indicated on each emma:arc in the emma:offset-to-start attribute.
+s3.4.3	MUST	<emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:interpretation id="interp1" emma:start="1087995961542" emma:end="1087995963042" emma:medium="acoustic" emma:mode="voice" > <emma:lattice emma:time-ref-uri="#interp1" emma:time-ref-anchor-point="start" initial="1" final="4"> <emma:arc from="1" to="2" emma:offset-to-start="0"> flights </emma:arc> <emma:arc from="2" to="3" emma:offset-to-start="500"> to </emma:arc> <emma:arc from="3" to="4" emma:offset-to-start="1000"> boston </emma:arc> </emma:lattice> </emma:interpretation> </emma:emma> Note that the offset for the first emma:arc MUST always be zero since the EMMA attribute emma:offset-to-start indicates the number of milliseconds from the anchor point to the start of the piece of input associated with the emma:arc , in this case the word "flights".
+s3.5	MUST	These MUST be placed with the EMMA element emma:literal within emma:interpretation .
+s4.1.1	MUST	Note that either an ref attribute or in-line data model (but not both) MUST be specified.
+s4.1.1	MAY	Applies to The emma:model element MAY appear only as a child of emma:emma .
+s4.1.1	OPTIONAL	Specifying the data model is OPTIONAL, in which case the data model can be said to be implicit.
+s4.1.1	MUST	If the data model for the contents of a emma:interpretation , container elements, or application namespace element is to be specified in EMMA, the attribute emma:model-ref MUST be specified on the emma:interpretation , container element, or application namespace element.
+s4.1.1	MAY	<emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:model id="model1" ref="http://example.com/models/city.xml"/> <emma:interpretation id="int1" emma:model-ref="model1" emma:medium="acoustic" emma:mode="voice" > <city> London </city> <country> UK </country> </emma:interpretation> </emma:emma> The emma:model annotation MAY reference any element or attribute in the application instance data, as well as any EMMA container element ( emma:one-of , emma:group , or emma:sequence ).
+s4.1.1	MAY	The data model annotation MAY be used to either reference an external data model with the ref attribute or provide a data model as in-line content.
+s4.1.1	MUST	Either a ref attribute or in-line data model (but not both) MUST be specified.
+s4.1.2	MAY	Attributes None Applies to The emma:derivation MAY appear only as a child of the emma:emma element.
+s4.1.2	MAY	The emma:derived-from annotation element can be used to establish a chain of derivation relationships as in the following example: <emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:derivation> <emma:interpretation id="raw" emma:medium="acoustic" emma:mode="voice" > <answer>From Boston to Denver tomorrow</answer> </emma:interpretation> <emma:interpretation id="better"> <emma:derived-from resource="#raw" composite="false"/> <origin>Boston</origin> <destination>Denver</destination> <date>tomorrow</date> </emma:interpretation> </emma:derivation> <emma:interpretation id="best"> <emma:derived-from resource="#better" composite="false"/> <origin>Boston</origin> <destination>Denver</destination> <date>20030315</date> </emma:interpretation> </emma:emma> The emma:derivation element MAY be used as a container for representations of the earlier stages in the interpretation of the input.
+s4.1.2	MUST	The latest stage of processing MUST be a direct child of emma:emma .
+s4.1.2	MUST	A composite emma:derived-from MUST be marked as composite="true" while a sequential emma:derived-from element is marked as composite="false" .
+s4.1.2	MUST	The only constraints the EMMA specification places on the annotations that appear on a composite input are that the emma:medium attribute MUST contain the union of the emma:medium attributes on the combining inputs, represented as a space delimited set of nmtokens as defined in Section 4.2.11 , and that the emma:mode attribute MUST contain the union of the emma:mode attributes on the combining inputs, represented as a space delimited set of nmtokens as defined in Section 4.2.11 .
+s4.1.3	MAY	The grammar that was used to derive the EMMA result MAY be specified with the emma:grammar annotation defined as an element in the EMMA namespace.
+s4.1.4	MUST	The element emma:info MUST be used as a container for these annotations, UNLESS they are explicitly covered by emma:endpoint-info .
+s4.1.4	MAY	In addition to emma:emma , emma:info MAY also appear as a child of other structural elements such as emma:interpretation , emma:info and so on.
+s4.1.5	SHOULD	If the annotation is specifically related to the description of the endpoint, then the vendor/application specific annotation SHOULD be placed within emma:endpoint-info , otherwise it SHOULD be placed within emma:info .
+s4.2.1	MAY	The emma:tokens annotation MAY be applied not just to the lexical words and phrases of language but to any level of input processing.
+s4.2.2	MAY	Applies to emma:interpretation , emma:one-of , emma:group , emma:sequence A reference to the information concerning the processing that was used for generating an interpretation MAY be made using the emma:process attribute.
+s4.2.2	MAY	For example: <emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:derivation> <emma:interpretation id="raw" emma:medium="acoustic" emma:mode="voice" > <answer>From Boston to Denver tomorrow</answer> </emma:interpretation> <emma:interpretation id="better" emma:process="http://example.com/mysemproc1.xml"> <origin>Boston</origin> <destination>Denver</destination> <date>tomorrow</date> <emma:derived-from resource="#raw"/> </emma:interpretation> </emma:derivation> <emma:interpretation id="best" emma:process="http://example.com/mysemproc2.xml"> <origin>Boston</origin> <destination>Denver</destination> <date>03152003</date> <emma:derived-from resource="#better"/> </emma:interpretation> </emma:emma> The process description document, referenced by the emma:process annotation MAY include information on the process itself, such as grammar, type of parser, etc.
+s4.2.3	MUST	Applies to emma:interpretation The case of lack of input MUST be annotated as follows: <emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:interpretation id="int1" emma:no-input="true" emma:medium="acoustic" emma:mode="voice" /> </emma:emma> If the emma:interpretation is annotated with emma:no-input="true" then the emma:interpretation MUST be empty.
+s4.2.4	MUST	Annotation emma:uninterpreted Definition Attribute holding xsd:boolean value that is true if no interpretation was produced in response to the input Applies to emma:interpretation An emma:interpretation element representing input for which no interpretation was produced MUST be annotated with emma:uninterpreted="true" .
+s4.2.4	MAY	For example: <emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:interpretation id="interp1" emma:uninterpreted="true" emma:medium="acoustic" emma:mode="voice" /> </emma:emma> The notation for uninterpreted input MAY refer to any possible stage of interpretation processing, including raw transcriptions.
+s4.2.4	MUST	Likewise, if a spoken input was recognized but cannot be parsed by a language understanding component, it can be tagged as emma:uninterpreted as in the following example: <emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:interpretation id="understanding" emma:process="http://example.com/mynlu.xml" emma:uninterpreted="true" emma:tokens="From Cambridge to London tomorrow" emma:medium="acoustic" emma:mode="voice" /> </emma:emma> The emma:interpretation MUST be empty if the emma:interpretation element is annotated with emma:uninterpreted="true" .
+s4.2.5	MAY	emma:lang MAY be applied to any emma:interpretation element.
+s4.2.5	MUST	If these non-linguistic inputs are annotated with emma:lang then they MUST be annotated as emma:lang="zxx" .
+s4.2.5	MUST	</points> </location> </emma:interpretation> </emma:emma> If inputs for which there is no information about whether the source input is in a particular human language, and if so which language, are annotated with emma:lang, then they MUST be annotated as emma:lang="" .
+s4.2.5	MAY	<emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:interpretation emma:lang="it" emma:mode="voice" emma:medium="acoustic"> <transcription xml:lang="it">condizionatore</transcription> </emma:interpretation> </emma:emma> <emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:interpretation emma:lang="it" emma:mode="voice" emma:medium="acoustic"> <translation xml:lang="en-US">air conditioner</translation> </emma:interpretation> </emma:emma> <emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:interpretation emma:lang="it" emma:mode="voice" emma:medium="acoustic"> <understanding xml:lang="zxx">id1456</understanding> </emma:interpretation> </emma:emma> In order to handle inputs involving multiple languages, such as through code switching, the emma:lang tag MAY contain several language identifiers separated by spaces.
+s4.2.6	MAY	A URI reference to the signal that originated the input recognition process MAY be represented in EMMA using the emma:signal annotation.
+s4.2.7	MAY	The data format of the signal that originated the input MAY be represented in EMMA using the emma:media-type annotation.
+s4.2.8	MUST	The confidence score in EMMA is used to indicate the quality of the input, and if confidence is annotated on an input it MUST be given as the value of emma:confidence .
+s4.2.8	MUST	The confidence score MUST be a number in the range from 0.0 to 1.0 inclusive.
+s4.2.8	MAY	<emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:one-of id="nbest1" emma:medium="acoustic" emma:mode="voice" > <emma:interpretation id="meaning1" emma:confidence="0.6"> <location>Boston</location> </emma:interpretation> <emma:interpretation id="meaning2" emma:confidence="0.4"> <location> Austin </location> </emma:interpretation> </emma:one-of> </emma:emma> In addition to its use as an attribute on the EMMA interpretation and container elements, the emma:confidence attribute MAY also be used to assign confidences to elements in instance data in the application namespace.
+s4.2.8	SHOULD	Consequently, instance data that is expected to be assigned confidences SHOULD be represented using elements, as in the above example.
+s4.2.9	MAY	The source of an interpreted input MAY be represented in EMMA as a URI resource using the emma:source annotation.
+s4.2.10	MAY	The start and end times for input MAY be indicated using either absolute timestamps or relative timestamps.
+s4.2.10.1	MAY	<emma:emma version="1.0" xmlns:emma="http://www.w3.org/2003/04/emma" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2003/04/emma http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd" xmlns="http://www.example.com/example"> <emma:interpretation id="int1" emma:start="1087995961542" emma:end="1087995963542" emma:medium="acoustic" emma:mode="voice" > <destination>Chicago</destination> </emma:interpretation> </emma:emma> The emma:start and emma:end annotations on an input MAY be identical, however the emma:end value MUST NOT be less than the emma:start value.
+s4.2.10.2	MAY	This MAY be combined with emma:time-ref-anchor-point attribute to specify whether the anchor point is the start or end of this interval.
+s4.2.10.3	MAY	Applies to emma:interpretation , emma:group , emma:one-of , emma:sequence , emma:arc , and application instance data The duration of an input in milliseconds MAY be specified with the emma:duration attribute.
+s4.2.10.3	MAY	The emma:duration attribute MAY be used either in combination with timestamps or independently, for example in the annotation of speech corpora.
+s4.2.11	MAY	This MAY be used to distinguish the use of electronic ink to convey handwritten commands from the user of electronic ink for symbolic gestures such as circles and arrows.
+s4.2.12	MAY	Annotation emma:hook Definition An attribute of type xsd:string constrained to values in the open set { voice , dtmf , ink , gui , keys , video , photograph , ...} or the wildcard any Applies to Application instance data The attribute emma:hook MAY be used to mark the elements in the application semantics within an emma:interpretation which are expected to be integrated with content from input in another mode to yield a complete interpretation.
+s4.2.13	MAY	emma:cost MAY also be used to indicate the total cost associated with particular recognition results or semantic interpretations.
+s4.2.14	MAY	The same emma:endpoint-address MAY appear in multiple emma:endpoint elements, provided that the same endpoint address is used to serve multiple roles, e.g.
+s4.2.14	MAY	One sink endpoint MAY link to multiple source endpoints through emma:endpoint-pair-ref .
+s4.3	MUST	These two EMMA documents MUST yield the same result when processed by an EMMA processor.
+s5.3	MUST	In a Conforming EMMA Processor, the XML parser MUST be able to parse and process all XML constructs defined by XML 1.1 [ XML ] and Namespaces in XML [ XMLNS ].
+s5.3	MUST	A Conforming EMMA Processor MUST correctly understand and apply the semantics of each markup element or attribute as described by this document.
+appA	RECOMMENDED	For stability it is RECOMMENDED that you use the dated URI available at http://www.w3.org/TR/2009/REC-emma-20090210/emma.xsd and http://www.w3.org/TR/2009/REC-emma-20090210/emma.rng .
+media-type-registration	MAY	Because EMMA is extensible, conformant " application/emma+xml " processors MAY expect that content received is well-formed XML, but processors SHOULD NOT assume that the content is valid EMMA or expect to recognize all of the elements and attributes in the document.
+FILE references/REC-pronunciation-lexicon-20081014.html
+SECTIONS
+name		Pronunciation Lexicon Specification     (PLS) Version 1.0
+date	name	W3C Recommendation 14 October 2008
+abstract	name	Abstract
+Status	name	Status of this Document
+contents	name	Table of Contents
+S1	name	1. Introduction to Pronunciation Lexicon   Specification
+S1.1	name	1.1. How TTS Uses PLS
+S1.1.0	S1.1	Informative Note:
+S1.2	name	1.2. How ASR Uses PLS
+S1.3	name	1.3. How VoiceXML Applications Use PLS
+S1.4	name	1.4. What PLS does not Support
+S1.5	name	1.5. Glossary of Terms
+term-uri	name	  2. Pronunciation Alphabets
+S2.0	term-uri	Informative Note:
+S2.1	term-uri	Informative Note:
+S2.2	term-uri	Informative Note:
+S3	name	3. PLS Documents
+S3.1	S3	3.1 Document Form
+S3.2	S3	3.2 Conformance
+S3.2.1	S3	3.2.1 Conforming Pronunciation Lexicon     Specification Documents
+S3.2.2	S3	3.2.2 Using PLS with other Namespaces
+S3.2.3	S3	3.2.3 Conforming Pronunciation Lexicon     Specification Processors
+S4	name	4. Pronunciation Lexicon Markup Language   Definition
+S4.1	S4	4.1  <lexicon>  Element
+S4.1.0.0	S4.1	Informative Note:
+S4.1.1	S4.1	Example:
+S4.2	S4	4.2  <meta>  Element
+S4.2.0	S4.2	Informative Note:
+S4.2.1	S4.2	Example:
+S4.3	S4	4.3  <metadata>  Element
+S4.3.1	S4.3	Example:
+S4.4	S4	4.4  <lexeme>  Element
+S4.4.1	S4.4	Example:
+S4.4.2	S4.4	Informative Note:
+S4.5	S4	4.5  <grapheme>  Element
+S4.5.1	S4.5	Examples:
+S4.6	S4	4.6  <phoneme>  Element
+S4.6.1	S4.6	Examples:
+S4.7	S4	4.7  <alias>  Element
+S4.7.1	S4.7	Examples:
+S4.8	S4	4.8  <example>  Element
+S4.8.1	S4.8	Example:
+S4.9	S4	4.9 Multiple Pronunciations for ASR and TTS
+S4.9.1	S4	4.9.1 Multiple Pronunciations for ASR
+S4.9.2	S4	4.9.2 Multiple Pronunciations for TTS
+S4.9.3	S4	4.9.3 Examples of Multiple Pronunciations
+S4.9.3ex1	S4.9.3	Example 1:
+S4.9.3ex2	S4.9.3	Example 2:
+S4.9.3ex3	S4.9.3	Example 3:
+S4.9.3ex4	S4.9.3	Example 4:
+S4.9.3ex5	S4.9.3	Example 5:
+S4.9.3ex6	S4.9.3	Example 6:
+S4.9.3ex7	S4.9.3	Example 7:
+S4.9.3ex8	S4.9.3	Example 8:
+S4.9.3ex9	S4.9.3	Example 9:
+S5	name	5. Examples
+S5.1	S5	5.1 Simple Case
+S5.2	S5	5.2 Multiple pronunciations for the same   orthography
+S5.3	S5	5.3 Multiple orthographies
+S5.4	S5	5.4 Homophones
+S5.5	S5	5.5 Homographs
+S5.6	S5	5.6 Pronunciation by Orthography (Acronyms,   Abbreviations, etc.)
+S6	name	6. References
+S6.1	S6	6.1 Normative References
+S6.2	S6	6.2 Informative References
+S7	name	7. Contributors and Acknowledgements
+AppA	name	Appendix A - Schema for Pronunciation Lexicon   Specification
+AppB	name	Appendix B - MIME Type and File Suffix
+AppC	name	Appendix C - Issues in Retrieving Lexical   Content
+AppC.1	AppC	Example:
+AppD	name	Appendix D - Changes
+AppD.5	AppD	Changes in this document:
+AppD.4	AppD	Changes in the Proposed Recommendation (18   August 2008):
+AppD.3	AppD	Changes in the Candidate Recommendation (12   December 2007):
+AppD.2	AppD	Changes in the second Last Call Working Draft (26   October 2006):
+AppD.1	AppD	Changes in the first Last Call Working Draft (31   January 2006):
+PRODUCTIONS
+PROVISIONS
+term-uri	MUST	A compliant PLS processor MUST support "ipa" as the value of the alphabet attribute.
+term-uri	MUST	This means that the PLS processor MUST support the Unicode representations of the phonetic characters developed by the International Phonetic Association [ IPA ].
+term-uri	MUST	For processors supporting this alphabet, The processor MUST syntactically accept all legal values.
+term-uri	SHOULD	The processor SHOULD handle all Unicode IPA codes that can reasonably be considered to belong to the current language.
+S3.1	MUST	A legal Pronunciation Lexicon Specification document MUST have a legal XML Prolog from Section 2.8 of either XML 1.0 [ XML10 ] or XML 1.1 [ XML11 ].
+S3.1	MUST	The <lexicon> element MUST designate the PLS namespace.
+S3.1	RECOMMENDED	It is RECOMMENDED that the <lexicon> element also indicate the location of the PLS schema (see Appendix A ) via the xsi:schemaLocation attribute from Section 2.6.3 of XML Schema Part 1: Structures Second Edition [ XML-SCHEMA-1 ].
+S3.2	MUST	The key words " MUST ", " MUST NOT ", " REQUIRED ", " SHALL ", " SHALL NOT ", " SHOULD ", " SHOULD NOT ", " RECOMMENDED ", " MAY ", and " OPTIONAL " in this document are to be interpreted as described in [ RFC2119 ].
+S3.2.2	MAY	The PLS namespace MAY be used with other XML namespaces as per the Namespaces in XML Recommendations (Namespaces in XML 1.0 [ XML-NS10 ] or Namespaces in XML 1.1 [ XML-NS11 ]).
+S3.2.3	MUST	A Conforming Pronunciation Lexicon Specification Processor MUST be able to parse and process Conforming Pronunciation Lexicon Specification documents .
+S3.2.3	MUST	In a Conforming Pronunciation Lexicon Specification Processor , the XML parser MUST be able to parse and process all XML constructs defined by either XML 1.0 [ XML10 ] or XML 1.1 [ XML11 ] and conforms to the corresponding Namespaces in XML specification (Namespaces in XML 1.0 [ XML-NS10 ] or Namespaces in XML 1.1 [ XML-NS11 ]).
+S3.2.3	MUST	A Conforming Pronunciation Lexicon Specification Processor MUST conform to the XML 1.0 or XML 1.1 requirements for conformant non validating processors.
+S3.2.3	MUST	A Conforming Pronunciation Lexicon Specification Processor MUST correctly understand and apply the semantics of each markup element as described by this document.
+S3.2.3	MUST	A Conforming Pronunciation Lexicon Specification Processor MUST meet the following requirements for handling of natural (human) languages: A Conforming Pronunciation Lexicon Specification Processor is REQUIRED to parse all legal natural (human) language declarations successfully.
+S3.2.3	REQUIRED	For any Conforming Pronunciation Lexicon Specification Document whose xml:lang attribute (on the <lexicon> element) has a value representing a natural (human) language that the Pronunciation Lexicon Specification Processor claims to support, the Processor is REQUIRED to successfully parse and treat all text encountered as if in that language in order to be a Conforming Processor.
+S3.2.3	SHOULD	A Conforming Pronunciation Lexicon Specification Processor SHOULD inform the hosting environment when it parses a Conforming Pronunciation Lexicon Specification Document whose xml:lang attribute (on the <lexicon> element) has a value representing a natural (human) language that the Processor does not support.
+S3.2.3	MAY	When a Conforming Pronunciation Lexicon Specification Processor encounters elements or attributes that are not declared in this specification and such elements or attributes occur where it is not forbidden in this specification, the processor MAY choose to: ignore the non-standard elements and/or attributes or, process the non-standard elements and/or attributes or, reject the document containing those elements and/or attributes Except where stated in this document, there is no conformance requirement with respect to performance of rendering pronunciations as acoustic structures (models, waveforms, etc.) for ASR and TTS .
+S4.1	MUST	A <lexicon> element MUST contain zero or more <meta> elements, followed by an OPTIONAL <metadata> element, followed by zero or more <lexeme> elements.
+S4.1	MUST	The <lexicon> element MUST specify an alphabet attribute which indicates the default pronunciation alphabet to be used within the PLS document.
+S4.1	MAY	The default pronunciation alphabet MAY be overridden for a given lexeme using the <phoneme> element.
+S4.1	REQUIRED	The REQUIRED version attribute indicates the version of the specification to be used for the document and MUST have the value "1.0" .
+S4.1	REQUIRED	The REQUIRED xml:lang attribute allows identification of the language for which the pronunciation lexicon is relevant.
+S4.1	MUST	All PLS markup MUST be associated with the PLS namespace, using a Namespace Declaration as described in either Namespaces in XML 1.0 [ XML-NS10 ] or Namespaces in XML 1.1 [ XML-NS11 ].
+S4.1	MAY	PLS documents MAY include the xml:base attribute as defined in [ XML-BASE ].
+S4.2	REQUIRED	Either a name or http-equiv attribute is REQUIRED .
+S4.2	REQUIRED	A content attribute is also REQUIRED .
+S4.2	MAY	Although the preferred method of providing HTTP header information is to use HTTP header fields, the http-equiv content MAY be used in situations where the PLS document author is unable to configure HTTP header fields associated with their document on the origin server, for example, cache control information.
+S4.3	RECOMMENDED	Although any metadata markup can be used within <metadata> , it is RECOMMENDED that the RDF/XML Syntax [ RDF-XMLSYNTAX ] be used, in conjunction with the general metadata properties defined by the Dublin Core Metadata Initiative [ DC ] (e.g., Title, Creator, Subject, Description, Rights, etc.)
+S4.4	MAY	The <lexeme> element is a container for a lexical entry which MAY include multiple orthographies and multiple pronunciation information.
+S4.4	MAY	The children of the <lexeme> element MAY appear in any order, but note that the order will have an impact on the treatment of multiple pronunciations (see Section 4.9 ).
+S4.4	OPTIONAL	The <lexeme> element has an OPTIONAL xml:id [ XML-ID ] attribute, allowing the element to be referenced from other documents (through fragment identifiers or XPointer [ XPOINTER ], for instance).
+S4.4	OPTIONAL	The <lexeme> element has an OPTIONAL role attribute which takes as its value one or more white space separated QNames as defined in Section 4 of Namespaces in XML (1.0 [ XML-NS10 ] or 1.1 [ XML-NS11 ], depending on the version of XML being used).
+S4.5	MUST	The <grapheme> element MUST contain 'character' child information items.
+S4.5	MUST NOT	The <grapheme> element MUST NOT contain 'element' child information items from any namespace, i.e.
+S4.5	MAY	In order to remove the need for duplication of pronunciation information to cope with the above variations, the <lexeme> element MAY contain more than one <grapheme> element to define the base orthography and any variants.
+S4.6	MAY	A <lexeme> MAY contain one or more <phoneme> elements.
+S4.6	MUST	The <phoneme> element MUST contain 'character' child information items.
+S4.6	MUST NOT	The <phoneme> element MUST NOT contain 'element' child information items from any namespace, i.e.
+S4.6	MAY	A <phoneme> element MAY have an alphabet attribute, which indicates the pronunciation alphabet that is used for this <phoneme> element only.
+S4.6	OPTIONAL	The prefer is an OPTIONAL attribute, which indicates the pronunciation that MUST be used by a speech synthesis engine when it is set to "true" .
+S4.7	MAY	A <lexeme> element MAY contain one or more <alias> elements which are used to indicate the pronunciation of an acronym or an abbreviated term, in terms of other orthographies , or other substitutions as necessary; see examples below and in Section 4.9.3 .
+S4.7	MUST	The <alias> element MUST contain 'character' child information items.
+S4.7	MUST NOT	The <alias> element MUST NOT contain 'element' child information items from any namespace, i.e.
+S4.7	MAY	In a <lexeme> element, both <alias> elements and <phoneme> elements MAY be present.
+S4.7	OPTIONAL	The <alias> element has an OPTIONAL prefer attribute analogous to the prefer attribute for the <phoneme> element; see Section 4.6 for a normative description of the prefer attribute.
+S4.7	MUST	Pronunciations of <alias> element contents MUST be generated by the processor using pronunciations described by the <phoneme> element of any constituent graphemes in the PLS document and without invoking recursive access to the PLS document on the <alias> elements of any constituent graphemes.
+S4.7	SHOULD	The processor SHOULD determine the pronunciations of the remaining <alias> element contents by the same process that it determines the pronunciation of out-of-lexicon graphemes.
+S4.8	MUST	The <example> element MUST contain 'character' child information items.
+S4.8	MUST NOT	The <example> element MUST NOT contain 'element' child information items from any namespace, i.e.
+S4.8	MAY	Zero, one or many <example> elements MAY be provided for a single <lexeme> element.
+S4.9.1	MUST	If more than one pronunciation for a given <lexeme> is specified (either by <phoneme> elements or <alias> elements or a combination of both), an ASR processor MUST consider each of them as valid pronunciations for the <grapheme> .
+S4.9.1	MUST	If more than one <lexeme> contains the same <grapheme> , all relevant pronunciations (see discussion in Section 4.4 regarding the selection of relevant pronunciations using the role attribute) will be collected in document order and an ASR processor MUST consider all of them as valid pronunciations for the <grapheme> .
+S4.9.2	MUST	If more than one pronunciation for a given <lexeme> is specified (either by <phoneme> elements or <alias> elements or a combination of both), a TTS processor MUST use the first one in document order that has the prefer attribute set to "true" .
+S4.9.2	MUST	If none of the pronunciations has prefer set to "true" , the TTS processor MUST use the first one in document order unless the TTS processor is documented as having a method of selecting pronunciations, in which case the processor MUST use any one of the pronunciations.
+S4.9.2	MUST	If more than one <lexeme> contains the same <grapheme> , all relevant pronunciations (see discussion in Section 4.4 regarding the selection of relevant pronunciations using the role attribute) will be collected in document order and a TTS processor MUST use the first one in document order that has the prefer attribute set to "true" .
+S4.9.2	MUST	If none of the relevant pronunciations has prefer set to "true" , the TTS processor MUST use the first one in document order unless the TTS processor is documented as having a method of selecting pronunciations, in which case the processor MUST use any one of the relevant pronunciations.
+AppA	RECOMMENDED	The latest version of the schemas are available at: The XML schema: "http://www.w3.org/TR/pronunciation-lexicon/pls.xsd" The RELAX NG schema: "http://www.w3.org/TR/pronunciation-lexicon/pls.rng" For stability it is RECOMMENDED that you use the dated URI available at: The XML schema: "http://www.w3.org/TR/2008/PR-pronunciation-lexicon-20081014/pls.xsd" The RELAX NG schema: "http://www.w3.org/TR/2008/PR-pronunciation-lexicon-20081014/pls.rng"
+FILE references/REC-speech-grammar-20040316.html
+SECTIONS
+title		Speech Recognition Grammar Specification Version 1.0
+pub-date	title	W3C Recommendation 16 March 2004
+id1	title	 Abstract 
+id2	title	Status of this Document
+id-S0	title	 Table of Contents 
+id-S1	title	1. Introduction
+id-S1.1	id-S1	 1.1 Grammar Processors and User Agents 
+id-S1.2	id-S1	 1.2 Scope 
+id-S1.3	id-S1	 1.3 Grammar Conversions 
+id-S1.4	id-S1	 1.4 Semantic Interpretation 
+id-S1.5	id-S1	 1.5 Embedded Grammars 
+id-S1.6	id-S1	 1.6 Terminology 
+id-S2	title	 2. Rule Expansions 
+id-S2.1	id-S2	 2.1 Tokens 
+id-S2.1-abnf	id-S2.1	 ABNF Form 
+id-S2.1-xml	id-S2.1	 XML Form 
+id-S2.2	id-S2	 2.2 Rule Reference 
+id-S2.1.1	id-S2.2	 2.2.1 Local References 
+id-S2.1.1-abnf	id-S2.2	ABNF Form
+id-S2.1.1-xml	id-S2.2	XML Form
+id-S2.2.2	id-S2.2	 2.2.2 External Reference by URI 
+id-S2.2.2-abnf	id-S2.2	ABNF Form
+id-S2.2.2-xml	id-S2.2	XML Form
+id-S2.2.3	id-S2.2	 2.2.3 Special Rules 
+id-S2.2.4	id-S2.2	 2.2.4 Referencing N-gram Documents (Informative) 
+id-S2.2.4-abnf	id-S2.2	ABNF Form
+id-S2.2.4-xml	id-S2.2	XML Form
+id-S2.3	id-S2	 2.3 Sequences and Encapsulation 
+id-S2.3-abnf	id-S2.3	ABNF Form
+special-cases	id-S2.3-abnf	Special cases
+id-S2.3-xml	id-S2.3	XML Form
+special-cases	id-S2.3-xml	Special cases
+id-S2.4	id-S2	 2.4 Alternatives 
+id-S2.4.1	id-S2.4	 2.4.1 Weights 
+id-S2.4-abnf	id-S2.4	ABNF Form
+special-cases	id-S2.4-abnf	Special Cases
+id-S2.4-xml	id-S2.4	XML Form
+special-cases	id-S2.4-xml	Special cases
+id-S2.5	id-S2	 2.5 Repeats 
+common-repeats	id-S2.5	Common Repeats
+special-cases	id-S2.5	Special Cases
+id-S2.5.1	id-S2.5	 2.5.1 Repeat Probabilities 
+id-S2.5-abnf	id-S2.5	ABNF Form
+id-S2.5-xml	id-S2.5	XML Form
+id-S2.6	id-S2	 2.6 Tags 
+special-cases	id-S2.6	Special Cases
+id-S2.6-abnf	id-S2.6	ABNF Form
+id-S2.6-xml	id-S2.6	XML Form
+id-S2.7	id-S2	 2.7 Language 
+id-S2.7-abnf	id-S2.7	 ABNF Form 
+id-S2.7-xml	id-S2.7	 XML Form 
+id-S2.8	id-S2	 2.8 Precedence 
+id-S2.8-abnf	id-S2.8	ABNF Form
+id-S2.8-xml	id-S2.8	XML Form
+id-S3	title	 3. Rule Definitions 
+id-S3.1	id-S3	 3.1 Basic Rule Definition 
+id-S3.1-abnf	id-S3.1	ABNF Form
+special-cases	id-S3.1-abnf	Special Cases
+id-S3.1-xml	id-S3.1	XML Form
+command	id-S3.1-xml	Special Cases
+id-S3.2	id-S3	 3.2 Scoping of Rule Definitions 
+id-S3.2-abnf	id-S3.2	ABNF Form
+id-S3.2-xml	id-S3.2	XML Form
+id-S3.3	id-S3	 3.3 Example Phrases 
+id-S3.3-abnf	id-S3.3	ABNF Form
+id-S3.3-xml	id-S3.3	XML Form
+id-S4	title	 4. Grammar Documents 
+id-S4.1	id-S4	 4.1 Grammar Header Declarations 
+id-S4.1-abnf	id-S4.1	ABNF Form: Header Summary
+id-S4.1-xml	id-S4.1	XML Form: Header Summary
+id-S4.2	id-S4	 4.2 ABNF Self-Identifying Header 
+id-S4.3	id-S4	 4.3 XML Form Prolog and Root Element 
+id-S4.4	id-S4	 4.4 Character Encoding 
+id-S4.4-abnf	id-S4.4	ABNF Form
+id-S4.4-xml	id-S4.4	XML Form
+id-S4.5	id-S4	 4.5 Language 
+id-S4.5-abnf	id-S4.5	ABNF Form
+id-S4.5-xml	id-S4.5	XML Form
+id-S4.6	id-S4	 4.6 Grammar Mode 
+id-S4.6-abnf	id-S4.6	ABNF Form
+id-S4.6-xml	id-S4.6	XML Form
+id-S4.7	id-S4	 4.7 Root Rule 
+id-S4.7-abnf	id-S4.7	ABNF Form
+id-S4.7-xml	id-S4.7	XML Form
+id-S4.8	id-S4	 4.8 Tag Format 
+id-S4.8-abnf	id-S4.8	ABNF Form
+id-S4.8-xml	id-S4.8	XML Form
+id-S4.9	id-S4	 4.9 Base URI 
+id-S4.9-abnf	id-S4.9	ABNF Form
+id-S4.9-xml	id-S4.9	XML Form
+id-S4.9.1-abnf	id-S4.9	 4.9.1 Resolving Relative URIs 
+id-S4.10	id-S4	  4.10 Pronunciation Lexicon
+id-S4.10-abnf	id-S4.10	ABNF Form
+id-S4.10-xml	id-S4.10	XML Form
+id-S4.11	id-S4	 4.11 Meta Data 
+id-S4.11.1	id-S4.11	 4.11.1 Meta and HTTP-Equiv 
+id-S4.11.1-abnf	id-S4.11	ABNF Form
+id-S4.11.1-xml	id-S4.11	XML Form
+id-S4.11.2	id-S4.11	 4.11.2 XML Metadata (XML Only) 
+id-S4.11.2-xml	id-S4.11	XML Form
+id-S4.12	id-S4	  4.12 Tag  
+id-S4.12-abnf	id-S4.12	 ABNF Form 
+id-S4.12-xml	id-S4.12	 XML Form 
+id-S4.13	id-S4	  4.13  Comments 
+id-S4.13-abnf	id-S4.13	ABNF Form
+id-S4.13-xml	id-S4.13	XML Form
+id-S4.14	id-S4	  4.14  Grammar Fetching 
+id-S4.15	id-S4	  4.15  ABNF Keywords 
+id-S5	title	 5. Conformance 
+id-S5.1	id-S5	 5.1: Conforming XML Form Grammar Fragments 
+id-S5.2	id-S5	 5.2: Conforming Stand-Alone XML Form Grammar Document 
+id-S5.3	id-S5	 5.3 Using XML Form Grammars with other Namespaces 
+id-S5.4	id-S5	 5.4 Conforming XML Form Grammar Processors 
+id-S5.5	id-S5	 5.5: Conforming Stand-Alone ABNF Form Grammar Documents 
+id-S5.6	id-S5	 5.6: Conforming ABNF Form Grammar Processor 
+id-S5.7	id-S5	 5.7: Conforming ABNF/XML Form Grammar Processor 
+id-S5.8	id-S5	 5.8: Conforming User Agent 
+id-S6	title	 6. Acknowledgements 
+id-AppA	title	 Appendix A: References 
+id-AppA.1	id-AppA	 A.1: Normative References 
+id-AppA.2	id-AppA	 A.2: Informative References 
+id-AppB	title	 Appendix B:   DTD for XML Form Grammars 
+id-AppC	title	 Appendix C: XML Schema Definition For XML Form Grammars 
+id-AppD	title	 Appendix D: Formal Syntax for Augmented BNF Form Grammars 
+id-AppE	title	 Appendix E: DTMF Grammars 
+id-AppF	title	 Appendix F: XSLT Style Sheet to Convert XML Form Grammars to ABNF Form 
+id-AppG	title	 Appendix G. Media Types and File Suffix 
+id-AppH	title	 Appendix H. Logical Parse Structure 
+id-AppH.1	id-AppH	 H.1 Terminology and Notation 
+AppH.1-special	id-AppH.1	Special Cases
+AppH.1-amb	id-AppH.1	Ambiguity
+AppH.1-examples	id-AppH.1	Examples
+id-AppH.2	id-AppH	 H.2 Parsing Rule References 
+AppH.2.example	id-AppH.2	Examples
+id-AppH.3	id-AppH	 H.3 Recursion 
+AppH.3.examples	id-AppH.3	Examples
+id-AppI	title	 Appendix I. Features under Consideration for Future Versions 
+id-AppJ	title	 Appendix J: Example Grammars in ABNF Form and XML Form 
+id-AppJ.1	id-AppJ	 J.1: Simple Examples (English) 
+AppJ.1-abnf	id-AppJ.1	ABNF Form
+AppJ.1-xml	id-AppJ.1	XML Form
+id-AppJ.2	id-AppJ	 J.2: Cross-Reference Examples (English) 
+id-AppJ.3	id-AppJ	 J.3: Korean Examples 
+AppJ.3-abnf	id-AppJ.3	ABNF Form Grammar with Unicode Characters in UTF-8 Encoding
+AppJ.3-xml	id-AppJ.3	XML Form Grammar with Unicode Characters in UTF-8 Encoding
+AppJ.3-xml-esc	id-AppJ.3	XML Form Grammar with Character Escaping of Unicode Characters
+id-AppJ.4	id-AppJ	 J.4: Chinese Examples 
+AppJ.4-abnf	id-AppJ.4	ABNF Form Grammar with Unicode Characters in UTF-8 Encoding
+AppJ.4-xml	id-AppJ.4	XML Form Grammar with Unicode Characters in UTF-8 Encoding
+AppJ.4-xml-esc	id-AppJ.4	XML Form Grammar with Character Escaping of Unicode Characters
+id-AppJ.5	id-AppJ	 J.5: Swedish Examples 
+AppJ.5-abnf	id-AppJ.5	XML Form Grammar with ISO-8859-1
+PRODUCTIONS
+PROVISIONS
+id-S1.6	MUST	Requirements terms The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [RFC2119] .
+FILE references/REC-speech-synthesis-20040907.html
+SECTIONS
+h1		Speech Synthesis Markup Language (SSML) Version 1.0
+date	h1	W3C Recommendation 7 September 2004
+abstr	h1	 Abstract 
+status	h1	Status of this Document
+0-table-of-contents	h1	 0.  Table of Contents
+1-introduction	h1	 1.  Introduction
+1-1-design-concepts	1-introduction	 1.1  Design Concepts
+1-2-speech-synthesis-process-steps	1-introduction	 1.2  Speech Synthesis Process Steps
+text_normalization	1-introduction	 1.3  Document Generation, Applications and Contexts
+1-4-platform-dependent-output-behavior-of-ssml-content	1-introduction	 1.4  Platform-Dependent Output Behavior of SSML Content
+1-5-terminology	1-introduction	 1.5  Terminology
+g28	h1	 2.  SSML Documents
+g29	g28	 2.1  Document Form
+g34	h1	 2.2.  Conformance
+g35	g34	 2.2.1  Conforming Speech Synthesis Markup Language Fragments
+g36	g34	 2.2.2  Conforming Stand-Alone Speech Synthesis Markup Language Documents
+2-2-3-using-ssml-with-other-namespaces	g34	 2.2.3  Using SSML with other Namespaces
+g38	g34	 2.2.4  Conforming Speech Synthesis Markup Language Processors
+g388	g34	 2.2.5  Conforming User Agent
+g30	g34	 2.3  Integration With Other Markup Languages
+g31	g30	 2.3.1  SMIL
+g32	g30	 2.3.2  ACSS
+g2.3.3t	g30	 2.3.3  VoiceXML
+g33	g34	 2.4  Fetching SSML Documents
+3-elements-and-attributes	h1	 3.  Elements and Attributes
+3-1-document-structure-text-processing-and-pronunciation	h1	 3.1  Document Structure, Text Processing and Pronunciation
+3-1-1-speak-root-element	3-1-document-structure-text-processing-and-pronunciation	 3.1.1   speak  Root Element
+3-1-2-language-xml-lang-attribute	3-1-document-structure-text-processing-and-pronunciation	 3.1.2  Language:   xml:lang   Attribute
+s10	3-1-document-structure-text-processing-and-pronunciation	 3.1.3  base URI:   xml:base   Attribute
+id-S4.9-abnf	s10	  The  xml:base  attribute
+s25	s10	 3.1.3.1  Resolving Relative URIs
+s12	3-1-document-structure-text-processing-and-pronunciation	 3.1.4  Pronunciation Lexicon:  lexicon  Element
+the-lexicon-element	s12	The  lexicon  element
+lexicon_type	s12	Details of the type attribute
+S3.1.5t	3-1-document-structure-text-processing-and-pronunciation	 3.1.5   meta  Element
+S3.1.6t	3-1-document-structure-text-processing-and-pronunciation	 3.1.6   metadata  Element
+CreatorsAlphabeticalBySurname	3-1-document-structure-text-processing-and-pronunciation	 3.1.7  Text Structure:  p  and  s  Elements
+3-1-8-say-as-element	3-1-document-structure-text-processing-and-pronunciation	 3.1.8   say-as  Element
+g972	3-1-8-say-as-element	The  interpret-as  and  format  attributes
+g1000	3-1-8-say-as-element	The  detail  attribute
+g9	3-1-document-structure-text-processing-and-pronunciation	 3.1.9   phoneme  Element
+g11	3-1-document-structure-text-processing-and-pronunciation	 3.1.10   sub  Element
+g12	h1	 3.2  Prosody and Style
+g13	g12	 3.2.1   voice  Element
+g15	g12	 3.2.2   emphasis  Element
+g16	g12	 3.2.3   break  Element
+g18	g12	 3.2.4   prosody  Element
+g499	g18	 Number 
+g19	g18	 Relative values 
+g20	g18	 Pitch contour 
+g22	g18	Limitations
+g23	h1	 3.3  Other Elements
+g24	g23	 3.3.1   audio  Element
+g26	g23	 3.3.2   mark  Element
+g233	g23	 3.3.3   desc  Element
+g40	h1	 4.  References
+g41	g40	 4.1  Normative References
+g43	g40	 4.2  Informative References
+g44	h1	 5.  Acknowledgments
+g49	h1	 Appendix A : Audio File Formats
+g51	h1	 Appendix B : Internationalization
+g50	h1	 Appendix C : MIME Types and File Suffix
+g48	h1	 Appendix D : Schema for the Speech Synthesis Markup Language
+g47	h1	 Appendix E : DTD for the Speech Synthesis Markup Language
+g45	h1	 Appendix F : Example SSML
+g46	g45	SMIL Integration Example
+AppFVoiceXML	g45	VoiceXML Integration Example
+AppGt	h1	 Appendix G : Summary of changes since the Candidate Recommendation
+PRODUCTIONS
+PROVISIONS
+1-5-terminology	MUST	Requirements terms The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [ RFC2119 ].
+FILE references/REC-speech-synthesis11-20100907.html
+SECTIONS
+h1		Speech Synthesis Markup Language (SSML) Version 1.1
+date	h1	W3C Recommendation 7 September 2010
+abstr	h1	 Abstract 
+status	h1	Status of this Document
+toc	h1	Table of Contents
+1-introduction	h1	 1.  Introduction
+1-1-design-concepts	1-introduction	 1.1  Design Concepts
+1-2-speech-synthesis-process-steps	1-introduction	 1.2  Speech Synthesis Process Steps
+text_normalization	1-introduction	 1.3  Document Generation, Applications and Contexts
+1-4-platform-dependent-output-behavior-of-ssml-content	1-introduction	 1.4  Platform-Dependent Output Behavior of SSML Content
+1-5-terminology	1-introduction	 1.5  Terminology
+g28	h1	 2.  SSML Documents
+g29	g28	 2.1  Document Form
+g34	h1	 2.2.  Conformance
+g2.2.1	g34	 2.2.1  Conforming Speech Synthesis Markup Language Fragments
+g2.2.1.1	g34	 2.2.1.1  Conforming Core Speech Synthesis Markup Language Fragments
+g2.2.1.2	g34	 2.2.1.2  Conforming Extended Speech Synthesis Markup Language Fragments
+g36	g34	 2.2.2  Conforming Stand-Alone Speech Synthesis Markup Language Documents
+g2.2.2.1	g34	 2.2.2.1  Conforming Stand-Alone Core Speech Synthesis Markup Language Documents
+g2.2.2.2	g34	 2.2.2.2  Conforming Stand-Alone Extended Speech Synthesis Markup Language Documents
+2-2-3-using-ssml-with-other-namespaces	g34	 2.2.3  Using SSML with other Namespaces
+g38	g34	 2.2.4  Conforming Speech Synthesis Markup Language Processors
+g2.2.4.1	g34	 2.2.4.1  Conforming Core Speech Synthesis Markup Language Processors
+g2.2.4.2	g34	 2.2.4.2  Conforming Extended Speech Synthesis Markup Language Processors
+g2.2.5	g34	 2.2.5  Profiles 
+g2.2.6	g34	 2.2.6  Conforming User Agent
+g30	g34	 2.3  Integration With Other Markup Languages
+g31	g30	 2.3.1  SMIL
+g32	g30	 2.3.2  ACSS
+g2.3.3t	g30	 2.3.3  VoiceXML
+g33	g34	 2.4  Fetching SSML Documents
+3-elements-and-attributes	h1	 3.  Elements and Attributes
+g3.1	h1	 3.1  Document Structure, Text Processing and Pronunciation
+g3.1.1	g3.1	 3.1.1   speak  Root Element
+g3.1.1.1	g3.1	 3.1.1.1  Trimming Attributes
+g3.1.1.1.e	g3.1.1.1	Examples
+g3.1.2	g3.1	 3.1.2  Language:   xml:lang   Attribute
+s10	g3.1	 3.1.3  Base URI:   xml:base   Attribute
+id-S4.9-abnf	s10	 The  xml:base  attribute
+s25	s10	 3.1.3.1  Resolving Relative URIs
+g314	g3.1	 3.1.4  Identifier:   xml:id   Attribute
+s12	g3.1	 3.1.5   Lexicon Documents:  lexicon  and  lookup  Elements
+g3151	s12	 3.1.5.1   lexicon  Element
+lexicon_type	s12	Details of the type attribute
+g3152	s12	 3.1.5.2   lookup  Element
+g316	g3.1	 3.1.6   meta  Element
+g317	g3.1	 3.1.7   metadata  Element
+g318	g3.1	 3.1.8  Text Structure
+g3181	g3.1	 3.1.8.1   p  and  s  Elements
+g3182	g3.1	 3.1.8.2   token  and  w  Elements
+mylex	g3.1	 3.1.9   say-as  Element
+g972	mylex	The  interpret-as  and  format  attributes
+g1000	mylex	The  detail  attribute
+g9	g3.1	 3.1.10   phoneme  Element
+g10	g9	 3.1.10.1  Pronunciation   Alphabet Registry
+g11	g3.1	 3.1.11   sub  Element
+g3.1.1.12	g3.1	 3.1.12   lang  Element
+3-1-13-language-speaking-failure-onlangfailure-attribute	g3.1	 3.1.13  Language Speaking Failure:   onlangfailure   Attribute
+g12	h1	 3.2  Prosody and Style
+g13	g12	 3.2.1   voice  Element
+voice_descriptions	g13	Voice descriptions
+g15	g12	 3.2.2   emphasis  Element
+g16	g12	 3.2.3   break  Element
+g18	g12	 3.2.4   prosody  Element
+g499	g18	 Number 
+g4999	g18	 Non-negative percentage 
+g19	g18	 Relative values 
+g20	g18	 Pitch contour 
+g22	g18	Limitations
+g23	h1	 3.3  Other Elements
+g24	g23	 3.3.1   audio  Element
+g3311	g23	 3.3.1.1  Trimming attributes
+def_real_number	g3311	Real Numbers
+def_time_designation	g3311	Time Designation
+g3311.e	g3311	Examples
+g3.3.1.2	g23	 3.3.1.2   soundLevel  Attribute
+g3.3.1.3	g23	 3.3.1.3   speed  Attribute
+g26	g23	 3.3.2   mark  Element
+g233	g23	 3.3.3   desc  Element
+g40	h1	 4.  References
+g41	g40	 4.1  Normative References
+g43	g40	 4.2  Informative References
+g44	h1	 5.  Acknowledgments
+g49	h1	 Appendix A : Audio File Formats
+g51	h1	 Appendix B : Internationalization
+g50	h1	 Appendix C :  Media Types and File Suffix
+g48	h1	 Appendix D : Schema for the Speech Synthesis Markup Language
+g47	h1	 Appendix E : Example SSML 
+g46	g47	SMIL Integration Example
+AppFVoiceXML	g47	VoiceXML Integration Example
+SAppF	h1	 Appendix F : Changes since SSML 1.0
+SAppG	h1	 Appendix G : Changes since last draft
+PRODUCTIONS
+PROVISIONS
+1-2-speech-synthesis-process-steps	MUST	Non-markup behavior: In the absence of a phoneme element the synthesis processor MUST apply automated capabilities to determine pronunciations.
+text_normalization	SHOULD	Dialog language : It is a requirement that it SHOULD be possible to include documents marked with SSML into the dialog description document to be produced by the Voice Browser Working Group.
+1-5-terminology	MUST	Requirements terms The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [ RFC2119 ].
+1-5-terminology	MAY	At user option A conforming synthesis processor MAY or MUST (depending on the modal verb in the sentence) behave as described; if it does, it MUST provide users a means to enable or disable the behavior described.
+1-5-terminology	MAY	A conforming synthesis processor MAY detect and report an error and MAY recover from it.
+1-5-terminology	MUST	Any relative URI reference MUST be resolved according to the rules given in Section 3.1.3.1 .
+g29	MUST	A legal stand-alone Speech Synthesis Markup Language document MUST have a legal XML Prolog [ XML 1.0 or XML 1.1 , as appropriate, §2.8].
+g29	MUST	The speak element MUST designate the SSML namespace.
+g29	RECOMMENDED	It is RECOMMENDED that the speak element also indicate the location of the appropriate SSML schema (see Appendix D ) via the xsi:schemaLocation attribute from [ SCHEMA1 §2.6.3].
+g29	MUST	When this attribute is not given, the Core profile [ Section 2.2.5 ] MUST be assumed.
+g29	MUST	The following are two examples of legal SSML headers: <?xml version="1.0"?> <speak version="1.1" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/10/synthesis http://www.w3.org/TR/speech-synthesis11/synthesis.xsd" xml:lang="en-US"> <?xml version="1.0"?> <speak version="1.1" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="en-US"> The meta , metadata and lexicon elements MUST occur before all other elements and text contained within the root speak element.
+2-2-3-using-ssml-with-other-namespaces	MAY	The synthesis namespace MAY be used with other XML namespaces as per the appropriate Namespaces in XML Recommendation (1.0 [ XMLNS 1.0 ] or 1.1 [ XMLNS 1.1 ], depending on the version of XML being used).
+g38	MUST	In a Conforming Speech Synthesis Markup Language Processor , the XML parser MUST be able to parse and process all XML constructs defined by XML 1.0 [ XML 1.0 ] and XML 1.1 [ XML 1.1 ] and the corresponding versions of Namespaces in XML (1.0 [ XMLNS 1.0 ] and 1.1 [ XMLNS 1.1 ]).
+g38	OPTIONAL	This XML parser is not required to perform validation of an SSML document as per its schema or DTD; this implies that during processing of an SSML document it is OPTIONAL to apply or expand external entity references defined in an external DTD.
+g38	MUST	A Conforming Speech Synthesis Markup Language Processor MUST meet the following requirements for handling of natural (human) languages: A Conforming Speech Synthesis Markup Language Processor is REQUIRED to parse all legal natural language declarations successfully.
+g38	SHOULD	When a processor is able to support each natural language in the set but is unable to handle them concurrently it SHOULD inform the hosting environment.
+g38	SHOULD	When the set includes one or more natural languages that are not supported by the processor it SHOULD inform the hosting environment.
+g38	MAY	A Conforming Speech Synthesis Markup Language Processor MAY implement natural languages by approximate substitutions according to a documented, processor-specific behavior.
+g2.2.4.1	MUST	A Conforming Core Speech Synthesis Markup Language Processor MUST correctly understand and apply the semantics of the elements and attributes of the Core profile as described by this document.
+g2.2.4.1	MAY	When a Conforming Core Speech Synthesis Markup Language Processor encounters elements or attributes other than those included in the Core profile it MAY : ignore the non-standard elements and/or attributes or, process the non-standard elements and/or attributes or, reject the document containing those elements and/or attributes
+g2.2.4.2	MUST	A Conforming Extended Speech Synthesis Markup Language Processor MUST correctly understand and apply the semantics of the elements and attributes of the Extended profile as described by this document.
+g2.2.4.2	MAY	When a Conforming Extended Speech Synthesis Markup Language Processor encounters elements or attributes other than those included in the Extended profile it MAY : ignore the non-standard elements and/or attributes or, process the non-standard elements and/or attributes or, reject the document containing those elements and/or attributes
+g2.2.6	MUST	A Conforming User Agent MUST support at least one natural language.
+g2.2.6	MAY	A conformance test MAY , however, require some examples of correct synthesis of a reference document to determine conformance.
+g3.1.1	REQUIRED	xml:lang is a REQUIRED attribute specifying the language of the root document.
+g3.1.1	OPTIONAL	xml:base is an OPTIONAL attribute specifying the Base URI of the root document.
+g3.1.1	OPTIONAL	onlangfailure is an OPTIONAL attribute specifying the desired behavior upon language speaking failure.
+g3.1.1	REQUIRED	The version attribute is a REQUIRED attribute that indicates the version of the specification to be used for the document and MUST have the value "1.1".
+g3.1.1	MUST	Before the speak element is executed, the synthesis processor MUST select a default voice.
+g3.1.2	MAY	The xml:lang attribute, as defined by XML [ XML 1.0 or XML 1.1 , as appropriate, §2.12], MAY be used in SSML to indicate the natural language of the written content of the element on which it occurs.
+g3.1.2	SHOULD	The synthesis processor SHOULD use the value of the xml:lang attribute to assist it in determining the best way of rendering the content of the element on which it occurs.
+s10	OPTIONAL	The base URI declaration is permitted but OPTIONAL .
+s10	OPTIONAL	The two elements affected by it are audio The OPTIONAL src attribute can specify a relative URI.
+s25	MUST	User agents MUST calculate the base URI for resolving relative URIs according to [ RFC3986 ].
+s25	MUST	User agents MUST calculate the base URI according to the following precedences (highest priority to lowest): The base URI is set by the xml:base attribute on the speak element (see Section 3.1.3 ).
+g314	MAY	The xml:id attribute [ XML-ID ] MAY be used in SSML to give an element an identifier that is unique to the document, allowing the element to be referenced from other documents.
+s12	MAY	An SSML document MAY reference one or more lexicon documents.
+s12	OPTIONAL	A lexicon document is located by a URI with an OPTIONAL media type and is assigned a name that is unique in the SSML document.
+g3151	MAY	Any number of lexicon elements MAY occur as immediate children of the speak element.
+g3151	MUST	The lexicon element MUST have a uri attribute specifying a URI that identifies the location of the lexicon document.
+g3151	MUST	The lexicon element MUST have an xml:id attribute that assigns a name to the lexicon document.
+g3151	MUST	The name MUST be unique to the current SSML document.
+g3151	MAY	The lexicon element MAY have a type attribute that specifies the media type of the lexicon document.
+g3151	MAY	The lexicon element MAY have a fetchtimeout attribute that specifies the timeout for fetches.
+g3151	MAY	The lexicon element MAY have a maxage attribute that indicates that the document is willing to use content whose age is no greater than the specified time (cf.
+g3151	MAY	The lexicon element MAY have a maxstale attribute that indicates that the document is willing to use content that has exceeded its expiration time (cf.
+g3151	MUST	If an error occurs in fetching or parsing a lexicon document, the synthesis processor MUST notify the hosting environment that such an error has occurred.
+g3151	MAY	The processor MAY notify the hosting environment immediately with an asynchronous event, or the processor MAY make the error notification through its logging system.
+g3151	SHOULD	The processor SHOULD include information about the error where possible; for example, if the lexicon couldn't be fetched due to an http 404 error, that error code could be included with the notification.
+g3151	MUST	After notification, the processor MUST continue processing as if it had loaded an empty valid lexicon.
+lexicon_type	MAY	When the content represented by a URI is available in many data formats, a synthesis processor MAY use the preferred type to influence which of the multiple formats is used.
+lexicon_type	MUST	x-vnd.example.lexicon application/pls+xml Declared media type text/plain x-vnd.example.lexicon x-vnd.example.lexicon <none> Behavior for an actual media type of x-vnd.example.lexicon This MUST be processed as text/plain.
+g3152	MUST	The lookup element MUST have a ref attribute.
+g3152	MUST	For PLS lexicon documents, the information contained within the PLS document MUST be used by the synthesis processor when rendering tokens that appear within the context of a lookup element.
+g3152	SHOULD	For non-PLS lexicon documents, the information contained within the lexicon document SHOULD be used by the synthesis processor when rendering tokens that appear within the content of a lookup element, although the processor MAY choose not to use the information if it is deemed incompatible with the content of the SSML document.
+g3152	SHOULD	Vendors SHOULD document the expected behavior of the synthesis processor when SSML content refers to a non-PLS lexicon.
+g3152	MAY	A lookup element MAY contain other lookup elements.
+g316	REQUIRED	Either a name or http-equiv attribute is REQUIRED .
+g316	REQUIRED	A content attribute is REQUIRED .
+g316	MAY	Although the preferred method of providing HTTP header information is by using HTTP header fields, the "http-equiv" content MAY be used in situations where the SSML document author is unable to configure HTTP header fields associated with their document on the origin server, for example, cache control information.
+g317	RECOMMENDED	Although any metadata schema can be used with metadata , it is RECOMMENDED that the XML syntax of the Resource Description Framework (RDF) [ RDF-XMLSYNTAX ] be used in conjunction with the general metadata properties defined in the Dublin Core Metadata Initiative [ DC ].
+g3181	OPTIONAL	<?xml version="1.0"?> <speak version="1.1" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/10/synthesis http://www.w3.org/TR/speech-synthesis11/synthesis.xsd" xml:lang="en-US"> <p> <s>This is the first sentence of the paragraph.</s> <s>Here's another sentence.</s> </p> </speak> The use of p and s elements is OPTIONAL .
+g3181	SHOULD	Where text occurs without an enclosing p or s element the synthesis processor SHOULD attempt to determine the structure using language-specific knowledge of the format of plain text.
+g3182	REQUIRED	Synthesis processors are REQUIRED to parse these annotations and MAY render them as they are able.
+g3182	OPTIONAL	The use of token elements is OPTIONAL .
+g3182	SHOULD	Where text occurs without an enclosing token element the synthesis processor SHOULD attempt to determine the token segmentation using language-specific knowledge of the format of plain text.
+g3182	OPTIONAL	onlangfailure is an OPTIONAL attribute specifying the desired behavior upon language speaking failure.
+g3182	OPTIONAL	role is an OPTIONAL defined attribute on the token element.
+mylex	REQUIRED	The interpret-as attribute is always REQUIRED ; the other two attributes are OPTIONAL .
+g972	OPTIONAL	In addition, the OPTIONAL format attribute can give further hints on the precise formatting of the contained text for content types that may have ambiguous formats.
+g972	SHOULD	A synthesis processor SHOULD be able to support the common, orthographic forms of the specified language for every content type that it supports.
+g972	MUST	When the value for the interpret-as attribute is unknown or unsupported by a processor, it MUST render the contained text as if no interpret-as value were specified.
+g972	MUST	When the value for the format attribute is unknown or unsupported by a processor, it MUST render the contained text as if no format value were specified, and SHOULD render it using the interpret-as value that is specified.
+g972	MUST	When the content of the say-as element contains additional text next to the content that is in the indicated format and interpret-as type, then this additional text MUST be rendered.
+g972	MAY	The processor MAY make the rendering of the additional text dependent on the interpret-as type of the element in which it appears.
+g972	MUST	When the content of the say-as element contains no content in the indicated interpret-as type or format , the processor MUST render the content either as if the format attribute were not present, or as if the interpret-as attribute were not present, or as if neither the format nor interpret-as attributes were present.
+g972	SHOULD	The processor SHOULD also notify the environment of the mismatch.
+g972	SHOULD	A synthesis processor SHOULD pronounce the contained text in a manner in which such content is normally produced for the language.
+g1000	OPTIONAL	The detail attribute is an OPTIONAL attribute that indicates the level of detail to be read aloud or rendered.
+g1000	MUST	Every value of the detail attribute MUST render all of the informational content in the contained text; however, specific values for the detail attribute can be used to render content that is not usually informational in running text but may be important to render for specific purposes.
+g1000	MUST	When the value for the detail attribute is unknown or unsupported by a processor, it MUST render the contained text as if no value were specified for the detail attribute.
+g9	MAY	The phoneme element MAY be empty.
+g9	RECOMMENDED	However, it is RECOMMENDED that the element contain human-readable text that can be used for non-spoken rendering of the document.
+g9	REQUIRED	The ph attribute is a REQUIRED attribute that specifies the phoneme/phone string.
+g9	OPTIONAL	The alphabet attribute is an OPTIONAL attribute that specifies the phonemic/phonetic pronunciation alphabet.
+g9	SHOULD	Synthesis processors SHOULD support a value for alphabet of " ipa ", corresponding to Unicode representations of the phonetic characters developed by the International Phonetic Association [ IPA ].
+g9	MUST	For processors supporting this alphabet, The processor MUST syntactically accept all legal ph values.
+g9	SHOULD	The processor SHOULD produce output when given Unicode IPA codes that can reasonably be considered to belong to the current language.
+g11	REQUIRED	The REQUIRED alias attribute specifies the string to be spoken instead of the enclosed string.
+g11	SHOULD	The processor SHOULD apply text normalization to the alias value.
+g3.1.1.12	REQUIRED	xml:lang is a REQUIRED attribute specifying the language of the root document.
+g3.1.1.12	OPTIONAL	onlangfailure is an OPTIONAL attribute specifying the desired behavior upon language speaking failure.
+g3.1.1.12	MAY	This element MAY be used when there is a change in the natural language.
+g3.1.1.12	MAY	It MAY be used to specify the language of the content at a level other than a paragraph, sentence or word level.
+g3.1.1.12	RECOMMENDED	When language change is to be associated with text structure, it is RECOMMENDED to use the xml:lang attribute on the respective p , s , token , or w element.
+3-1-13-language-speaking-failure-onlangfailure-attribute	OPTIONAL	The onlangfailure attribute is an OPTIONAL attribute that contains one value from the following enumerated list describing the desired behavior of the synthesis processor upon language speaking failure.
+3-1-13-language-speaking-failure-onlangfailure-attribute	MUST	A conforming synthesis processor MUST report a language speaking failure in addition to taking the action(s) below.
+3-1-13-language-speaking-failure-onlangfailure-attribute	MUST	Other languages which embed fragments of SSML (without a speak element) MUST declare the top-level default value for this attribute.
+g13	OPTIONAL	The voice feature attributes are: gender : OPTIONAL attribute indicating the preferred gender of the voice to speak the contained text.
+g13	OPTIONAL	age : OPTIONAL attribute indicating the preferred age in years (since birth) of the voice to speak the contained text.
+g13	OPTIONAL	variant : OPTIONAL attribute indicating a preferred variant of the other voice characteristics to speak the contained text.
+g13	OPTIONAL	name : OPTIONAL attribute indicating a processor-specific voice name to speak the contained text.
+g13	MAY	The value MAY be a space-separated list of names ordered from top preference down or the empty string "".
+g13	MUST NOT	As a result a name MUST NOT contain any white space.
+g13	OPTIONAL	languages : OPTIONAL attribute indicating the list of languages the voice is desired to speak.
+g13	MUST	The value MUST be either the empty string "" or a space-separated list of languages, with OPTIONAL accent indication per language.
+g13	MUST	Each language/accent pair is of the form " language " or " language : accent ", where both language and accent MUST be an Extended Language Range [ BCP47, Matching of Language Tags §2.2], except that the values "und" and "zxx" are disallowed.
+g13	MUST	A voice satisfies the languages feature if, for each language/accent pair in the list, the voice is documented (see Voice descriptions ) as reading/speaking a language that matches the Extended Language Range given by language according to the Extended Filtering matching algorithm [ BCP47, Matching of Language Tags §3.3.2], and if an accent is given, the voice is documented (see Voice descriptions ) as reading/speaking the language above with an accent that matches the Extended Language Range given by accent according to the Extended Filtering matching algorithm [ BCP47, Matching of Language Tags §3.3.2], except that the script and extension subtags of the accent MUST be ignored by the synthesis processor .
+g13	OPTIONAL	The behavior control attributes of voice are: required : OPTIONAL attribute that specifies a set of features by their respective attribute names.
+g13	OPTIONAL	ordering : OPTIONAL attribute that specifies the priority ordering of features.
+g13	OPTIONAL	onvoicefailure : OPTIONAL attribute containing one value from the following enumerated list describing the desired behavior of the synthesis processor upon voice selection failure.
+g13	MUST	The following voice selection algorithm MUST be used: All available voices are identified for which the values of all voice feature attributes listed in the required attribute value are matched.
+g13	MUST	If a successful selection identifies only one voice, the synthesis processor MUST use that voice.
+g13	MUST	If there is voice selection failure, a conforming synthesis processor MUST report the voice selection failure in addition to taking the action(s) expressed by the value of the onvoicefailure attribute.
+g13	MUST	After examining all feature attributes on the ordering list, if multiple voices remain in the candidate set , the synthesis processor MUST use any one of them.
+voice_descriptions	MUST	However, a synthesis processor MUST document expected rendering behavior for every possible combination.
+voice_descriptions	SHOULD	--> </lang> </voice> </voice> </speak> Relative changes in prosodic parameters SHOULD be carried across voice changes.
+g15	OPTIONAL	The attributes are: level : the OPTIONAL level attribute indicates the strength of emphasis to be applied.
+g16	OPTIONAL	The use of the break element between any pair of tokens is OPTIONAL .
+g16	OPTIONAL	The attributes on this element are: strength : the strength attribute is an OPTIONAL attribute having one of the following values: "none" , "x-weak" , "weak" , "medium" (default value), "strong" , or "x-strong" .
+g16	OPTIONAL	time : the time attribute is an OPTIONAL attribute indicating the duration of a pause to be inserted in the output in seconds or milliseconds.
+g16	MAY	The synthesis processor MAY insert a pause as part of its implementation of the prosodic break.
+g18	OPTIONAL	The attributes, all OPTIONAL , are: pitch : the baseline pitch for the contained text.
+g18	SHOULD	The default rate for a voice SHOULD be such that it is experienced as a normal speaking rate for the voice when reading aloud text.
+g18	MAY	A child prosody element MAY use the label "default" to reset the current volume level.
+g22	MUST	If a synthesis processor is unable to accurately render a document as specified (e.g., trying to set the pitch to 1 MHz or the speaking rate to 1,000,000 words per minute), it MUST make a best effort to continue processing by imposing a limit or a substitute for the specified, unsupported value and MAY inform the host environment when such limits are exceeded.
+g22	MAY	In some cases, synthesis processors MAY elect to ignore a given prosodic markup if the processor determines, for example, that the indicated value is redundant, improper or in error.
+g22	MAY	In particular, concatenative-type synthetic speech systems that employ large acoustic units MAY reject prosody-modifying markup elements if they are redundant with the prosody of a given acoustic unit(s) or would otherwise result in degraded speech quality.
+g24	REQUIRED	The audio element supports the insertion of recorded audio files (see Appendix A for REQUIRED formats) and the insertion of other audio formats in conjunction with synthesized speech output.
+g24	MAY	The audio element MAY be empty.
+g24	MAY	The alternate content MAY include text, speech markup, desc elements, or other audio elements.
+g24	MAY	The alternate content MAY also be used when rendering the document to non-audible output and for accessibility (see the desc element).
+g24	OPTIONAL	In addition to the OPTIONAL attributes described in subsections below, audio has the following attributes: Name Required Type Default Value Description src false URI None The URI of a document with an appropriate media type.
+g24	MAY	</audio> </speak> An audio element is successfully rendered by: Playing the referenced audio source successfully If the referenced audio source fails to play, rendering the alternative content Additionally if the processor can detect that text-only output is required then it MAY render the alternative content When attempting to play the audio source a number of different issues may arise such as mismatched media types or bad header information about the media.
+g24	MUST	In general the synthesis processor makes a best effort to play the referenced media and, when unsuccessful, the processor MUST play the alternative content.
+g24	MUST NOT	Note the processor MUST NOT render both all or part of the referenced media and all or part of the referenced alternative content.
+g24	MUST	If an error occurs that causes the alternative content to be rendered instead of the referenced media the processor MUST notify the hosting environment that such an error has occurred.
+g24	MAY	The processor MAY notify the hosting environment immediately with an asynchronous event, or the processor MAY notify the hosting environment only at the end of playback when it signals to the hosting environment that it has completed rendering the request, or the processor MAY make the error notification through its logging system.
+g24	SHOULD	The processor SHOULD include information about the error where possible; for example, if the media resource couldn't be fetched due to an http 404 error, that error code could be included with the notification.
+g3311	REQUIRED	Synthesis processor support for these attributes is REQUIRED in the Extended profile .
+g3.3.1.2	REQUIRED	Synthesis processor support for this attribute is REQUIRED in the Extended profile .
+g3.3.1.3	REQUIRED	Synthesis processor support for this attribute is REQUIRED in the Extended profile .
+g26	REQUIRED	It has one REQUIRED attribute, name , which is of type xsd:token [ SCHEMA2 §3.3.2].
+g26	MUST	When processing a mark element, a synthesis processor MUST do one or both of the following: inform the hosting environment with the value of the name attribute and with information allowing the platform to retrieve the corresponding position in the rendered output.
+g26	REQUIRED	when audio output of the SSML document reaches the mark , issue an event that includes the REQUIRED name attribute of the element.
+g233	SHOULD	If text-only output is being produced by the synthesis processor , the content of the desc element(s) SHOULD be rendered instead of other alternative content in audio .
+g233	OPTIONAL	The OPTIONAL xml:lang attribute can be used to indicate that the content of the element is in a different language from that of the content surrounding the element.
+g233	OPTIONAL	The OPTIONAL onlangfailure attribute can be used to specify the desired behavior upon language speaking failure.
+g49	MUST	If this media type is specified for playing, the mu-law format MUST be used.
+g49	MUST	For playback with the 'audio/basic' media type, processors MUST support the mu-law format and MAY support the 'au' format.
+g48	MAY	Note: the synthesis schemas include no-namespace schemas for the Core and Extended profiles, located respectively at http://www.w3.org/TR/speech-synthesis11/synthesis-nonamespace.xsd and http://www.w3.org/TR/speech-synthesis11/synthesis-nonamespace-extended.xsd , which MAY be used as a basis for specifying Speech Synthesis Markup Language Fragments ( Sec.
+g48	RECOMMENDED	Also for stability it is RECOMMENDED that you use the following dated URIs for the above schema files: http://www.w3.org/TR/2010/REC-speech-synthesis11-20100907/synthesis.xsd (for http://www.w3.org/TR/speech-synthesis11/synthesis.xsd) http://www.w3.org/TR/2010/REC-speech-synthesis11-20100907/synthesis-extended.xsd (for http://www.w3.org/TR/speech-synthesis11/synthesis-extended.xsd) http://www.w3.org/TR/2010/REC-speech-synthesis11-20100907/synthesis-nonamespace.xsd (for http://www.w3.org/TR/speech-synthesis11/synthesis-nonamespace.xsd) http://www.w3.org/TR/2010/REC-speech-synthesis11-20100907/synthesis-nonamespace-extended.xsd (for http://www.w3.org/TR/speech-synthesis11/synthesis-nonamespace-extended.xsd)
+g47	OPTIONAL	It is worth noting that IPA alphabet support is an OPTIONAL feature and that phonemes for an external language may be rendered with some approximation (see Section 3.1.5 for details).
+FILE references/REC-voicexml20-20040316.html
+SECTIONS
+Voice		Voice Extensible Markup Language (VoiceXML) Version 2.0
+Working	Voice	W3C Recommendation 16 March 2004
+Abstract001	Voice	 Abstract 
+Status	Voice	Status of this Document
+Convention	Voice	Conventions of this Document
+Table	Voice	 Table of Contents 
+Abbreviate	Table	Abbreviated Contents
+Full	Table	Full Contents
+L852		 1. Overview 
+L904	L852	 1.1 Introduction 
+L960	L852	 1.2 Background 
+L965	L960	 1.2.1 Architectural Model 
+L1000	L960	 1.2.2 Goals of VoiceXML 
+L1029	L960	 1.2.3 Scope of VoiceXML 
+L1058	L960	 1.2.4 Principles of Design 
+L1106	L960	 1.2.5 Implementation Platform Requirements 
+L1170	L852	 1.3 Concepts 
+L1187	L1170	 1.3.1 Dialogs and Subdialogs 
+L1203	L1170	 1.3.2 Sessions 
+L1211	L1170	 1.3.3 Applications 
+L1234	L1170	 1.3.4 Grammars 
+L1257	L1170	 1.3.5 Events 
+L1264	L1170	 1.3.6 Links 
+L1276	L852	 1.4 VoiceXML Elements 
+L1767	L852	 1.5 Document Structure and Execution 
+L1781	L1767	 1.5.1 Execution within One Document 
+L1843	L1767	 1.5.2 Executing a Multi-Document Application 
+L1999	L1767	 1.5.3 Subdialogs 
+LXXXXq234523421341	L1767	 1.5.4 Final Processing 
+L2052		 2. Dialog Constructs 
+L2055	L2052	 2.1 Forms 
+L2116	L2055	 2.1.1 Form Interpretation 
+L2142	L2055	 2.1.2 Form Items 
+L2149	L2142	 2.1.2.1 Input Items 
+L2202	L2142	 2.1.2.2 Control Items 
+L2231	L2055	 2.1.3 Form Item Variables and Conditions 
+L2286	L2055	 2.1.4 Directed Forms 
+L2400	L2055	 2.1.5 Mixed Initiative Forms 
+L2501	L2400	 2.1.5.1 Controlling the order of field collection. 
+L2516	L2055	 2.1.6 Form Interpretation Algorithm 
+L2526	L2516	 2.1.6.1 Initialization Phase 
+L2533	L2516	 2.1.6.2 Main Loop 
+L2566	L2516	 2.1.6.2.1 Select phase 
+L2582	L2516	 2.1.6.2.2 Collect phase 
+L2610	L2516	 2.1.6.2.3 Process phase 
+L2652	L2052	 2.2 Menus 
+L221	L2652	 2.2.1 menu element 
+L222	L2652	 2.2.2 choice element 
+L223	L2652	 2.2.3 DTMF in Menus 
+L224	L2652	 2.2.4 enumerate element 
+L225	L2652	 2.2.5 Grammar Generation 
+L226	L2652	 2.2.6 Interpretation Model 
+L2931	L2052	 2.3 Form Items 
+L2999	L2931	 2.3.1 field element 
+L3180	L2999	 2.3.1.1. Fields Using Explicit Grammars 
+L3292	L2999	 2.3.1.2. Explicit Grammars with Platform-specific Builtins 
+L3193	L2999	 2.3.1.3. Fields Using Option Lists 
+L3429	L2931	 2.3.2 block element 
+L3475	L2931	 2.3.3. initial element 
+L3525	L2931	 2.3.4 subdialog element 
+Document	L3525	Document with form that calls a subdialog
+Document1	L3525	Document containing the subdialog  (generated by /cgi-bin/getlib) 
+L3697	L2931	 2.3.5. object element 
+L3844	L2931	 2.3.6. record element 
+L4002	L2931	 2.3.7. transfer element 
+L40021	L4002	 2.3.7.1 Blind Transfer 
+L40022	L4002	 2.3.7.2 Bridge Transfer 
+L400221	L40022	 2.3.7.2.1 Listening for user input during a transfer 
+L400222	L40022	 2.3.7.2.2 Handling caller, callee, or network disconnections 
+L400223	L40022	 2.3.7.2.3 Audio during bridge transfer attempt 
+L40023	L4002	 2.3.7.3 Transfer Errors and Events 
+L40024	L4002	 2.3.7.4 Example 
+L4272	L2052	 2.4 Filled 
+L4317	L2052	 2.5 Links 
+L4448		 3. User Input 
+L4451	L4448	 3.1 Grammars 
+L4454	L4451	 3.1.1 Speech Grammars 
+L400257965955	L4454	Elements of XML Form of SRGS
+L4615	L4454	 3.1.1.1 Inline Grammars 
+L4720	L4454	 3.1.1.2 External Grammars 
+L4754	L4454	 3.1.1.3 Grammar Weight 
+L4797	L4454	 3.1.1.4 Grammar Element 
+L4986	L4451	 3.1.2 DTMF  Grammars
+L5010	L4451	 3.1.3 Scope of Grammars 
+L5033	L4451	 3.1.4 Activation of Grammars 
+L5067	L4451	 3.1.5 Semantic Interpretation of Input 
+L5115	L4451	 3.1.6 Mapping Semantic Interpretation Results to VoiceXML forms 
+L5128	L5115	 3.1.6.1 Mapping form-level results 
+L5238	L5115	 3.1.6.2 Mapping a field-level result 
+L5273	L5115	 3.1.6.3 Additional examples 
+L5274	L5115	 3.1.6.4 Additional issues 
+L5302		 4. System Output 
+L5305	L5302	 4.1 Prompts 
+L5393	L5305	 4.1.1 Speech Markup 
+L5367	L5305	 4.1.2 Basic Prompts 
+L5820	L5305	 4.1.3 Audio Prompting 
+L5919	L5305	 4.1.4 <value> Element 
+L6037	L5305	 4.1.5 Bargein 
+L6056	L5305	 4.1.5.1 Bargein  type
+L6107	L5305	 4.1.6 Prompt Selection 
+L6183	L5305	 4.1.7 Timeout 
+L6199	L5305	 4.1.8 Prompt Queueing and Input Collection 
+L56544561	L6199	Case 1
+L56544562	L6199	Case 2
+L56544563	L6199	Case 3
+L6390		 5. Control flow and scripting 
+L6393	L6390	 5.1 Variables and Expressions 
+L6400	L6393	 5.1.1 Declaring Variables 
+L6421	L6393	 5.1.2 Variable Scopes
+L6494	L6393	 5.1.3 Referencing Variables 
+L6509	L6393	 5.1.4 Standard Session Variables 
+L6603	L6393	 5.1.5 Standard Application Variables 
+L6660	L6390	 5.2 Event Handling 
+L6692	L6660	 5.2.1 throw element 
+L6748	L6660	 5.2.2 catch element 
+L6808	L6660	 5.2.3 Shorthand Notation 
+L6855	L6660	 5.2.4 catch element selection 
+L6904	L6660	 5.2.5 Default catch elements 
+L7036	L6660	 5.2.6 Event Types 
+L7193	L6390	 5.3 Executable Content 
+L7212	L7193	 5.3.1 var element 
+L7255	L7193	 5.3.2 assign element 
+L7288	L7193	 5.3.3 clear element 
+L7320	L7193	 5.3.4 if, elseif, else elements 
+L7327	L7193	 5.3.5 prompts 
+L7340	L7193	 5.3.6 reprompt element 
+L7410	L7193	 5.3.7 goto element 
+L7544	L7193	 5.3.8 submit element 
+L7652	L7193	 5.3.9 exit element 
+L7691	L7193	 5.3.10 return element 
+L7732	L7193	 5.3.11 disconnect element 
+L7741	L7193	 5.3.12 script element 
+L7845	L7193	 5.3.13 log element 
+L7892		 6. Environment and Resources 
+L7895	L7892	 6.1 Resource Fetching 
+L7898	L7895	 6.1.1 Fetching 
+L7971	L7895	 6.1.2 Caching 
+L8044	L7971	 6.1.2.1 Controlling the Caching Policy 
+L8052	L7895	 6.1.3 Prefetching 
+L8059	L7895	 6.1.4 Protocols 
+L8064	L7892	 6.2 Metadata Information 
+L80641	L8064	 6.2.1 meta element 
+L806412	L8064	 6.2.2 metadata element 
+L8168	L7892	 6.3 property element 
+L8179	L8168	 6.3.1 Platform-Specific Properties 
+L8199	L8168	 6.3.2 Generic Speech Recognizer Properties 
+L8276	L8168	 6.3.3 Generic DTMF Recognizer Properties 
+L8321	L8168	 6.3.4 Prompt and Collect Properties 
+L8363	L8168	 6.3.5 Fetching Properties 
+L8511	L8168	 6.3.6 Miscellaneous Properties 
+L8551	L7892	 6.4 param element 
+Form1	L8551	Form with calling dialog
+Subdialog1	L8551	Subdialog in http://another.example.com
+L8619	L7892	 6.5 Value Designations 
+L86191	L8619	 6.5.1 Integers and Real Numbers 
+L86192	L8619	 6.5.2 Times 
+Appendices		 Appendices 
+Appendix	Appendices	 Appendix A &#8212; Glossary of Terms 
+Appendix1	Appendices	 Appendix B &#8212; VoiceXML Document Type Definition 
+Appendix2	Appendices	 Appendix C &#8212; Form Interpretation Algorithm 
+Appendix3	Appendices	 Appendix D &#8212; Timing Properties 
+L9212	Appendix3	 D.1. DTMF Grammars 
+L9217	L9212	timeout, No Input Provided
+L9226	L9212	interdigittimeout, Grammar is Not Ready to Terminate
+L9235	L9212	interdigittimeout, Grammar is Ready to Terminate
+termchar	L9212	termchar and interdigittimeout, Grammar Can Terminate
+termchar1	L9212	termchar Empty When Grammar Must Terminate
+termchar2	L9212	termchar Non-Empty and termtimeout When Grammar Must Terminate
+termchar3	L9212	termchar Non-Empty and termtimeout When Grammar Must Terminate
+invaliddtmf1	L9212	Invalid DTMF Input
+L9280	Appendix3	 D.2. Speech Grammars. 
+timeout	L9280	timeout When No Speech Provided
+completeti	L9280	completetimeout With Speech Grammar Recognized
+incomplete	L9280	incompletetimeout with Speech Grammar Unrecognized
+Appendix4	Appendices	 Appendix E &#8212; Audio File Formats 
+Appendix5	Appendices	 Appendix F &#8212;Conformance 
+Conforming	Appendix5	 F1. Conforming VoiceXML Document 
+ConformingNS	Appendix5	 F.2 Using VoiceXML with other namespaces 
+Conforming1	Appendix5	 F.3 Conforming VoiceXML Processors 
+Appendix6	Appendices	 Appendix G &#8212;Internationalization 
+Appendix7	Appendices	 Appendix H &#8212;Accessibility 
+Appendix8	Appendices	 Appendix I &#8212;Privacy 
+Appendix9	Appendices	 Appendix J &#8212;Changes from VoiceXML 1.0 
+Elements	Appendix9	 New Elements 
+Obsolete	Appendix9	 Obsolete Elements 
+Incompatib	Appendix9	 Incompatibly Modified Elements 
+Modified	Appendix9	 Modified Elements 
+Clarificat	Appendix9	 Clarifications 
+Miscellane	Appendix9	 Miscellaneous 
+Appendix10	Appendices	 Appendix K &#8212; Reusability 
+L10470	Appendix10	K.1 Reusable dialog components
+L10480	Appendix10	K.2 Templates and samples
+Appendix1l	Appendices	 Appendix L &#8212;Acknowledgements 
+Appendix1m	Appendices	 Appendix M &#8212;References 
+m-1-normative-references	Appendices	 M.1.  Normative References
+ref_XMLNAMES	Appendices	 M.2.  Informative References
+Appendix1n	Appendices	 Appendix N &#8212;Media Type and File Suffix 
+Appendix1schema1	Appendices	 Appendix O &#8212;VoiceXML XML Schema Definition 
+Appendixbuiltins	Appendices	 Appendix P &#8212; Builtin Grammar Types 
+PRODUCTIONS
+PROVISIONS
+FILE references/REC-voicexml21-20070619.html
+SECTIONS
+voice-extensible-markup-language-voicexml-2-1		  Voice Extensible Markup Language (VoiceXML) 2.1
+w3c-recommendation-19-june-2007	voice-extensible-markup-language-voicexml-2-1	  W3C Recommendation 19 June 2007
+abstract	voice-extensible-markup-language-voicexml-2-1	  Abstract
+status-of-this-document	voice-extensible-markup-language-voicexml-2-1	  Status of this Document
+table-of-contents	voice-extensible-markup-language-voicexml-2-1	  Table of Contents
+appendices	table-of-contents	  Appendices
+1-introduction	voice-extensible-markup-language-voicexml-2-1	  1 Introduction
+1-1-terminology	1-introduction	  1.1 Terminology
+1-2-elements-introduced-or-enhanced-in-voicexml-2-1	1-introduction	  1.2 Elements Introduced or Enhanced in VoiceXML 2.1
+2-referencing-grammars-dynamically	voice-extensible-markup-language-voicexml-2-1	  2 Referencing Grammars Dynamically
+get_address	voice-extensible-markup-language-voicexml-2-1	  3 Referencing Scripts Dynamically
+4-using-mark-to-detect-barge-in-during-prompt-playback	voice-extensible-markup-language-voicexml-2-1	  4 Using <mark> to Detect Barge-in During Prompt Playback
+5-using-data-to-fetch-xml-without-requiring-a-dialog-transition	voice-extensible-markup-language-voicexml-2-1	  5 Using <data> to Fetch XML Without Requiring a Dialog Transition
+play_quote	5-using-data-to-fetch-xml-without-requiring-a-dialog-transition	  5.1 <data> Fetching Properties
+6-using-foreach-to-concatenate-prompts-and-loop-through-executable-content	voice-extensible-markup-language-voicexml-2-1	  6     Using <foreach> to Concatenate Prompts and Loop through Executable Content    
+m0027	voice-extensible-markup-language-voicexml-2-1	  7 Recording User Utterances While Attempting Recognition
+7-1-specifying-the-media-format-of-utterance-recordings	m0027	  7.1 Specifying the Media Format of Utterance Recordings
+8-adding-namelist-to-disconnect	voice-extensible-markup-language-voicexml-2-1	  8 Adding namelist to <disconnect>
+9-adding-type-to-transfer	voice-extensible-markup-language-voicexml-2-1	  9 Adding type to <transfer>
+9-1-consultation-transfer	9-adding-type-to-transfer	  9.1 Consultation Transfer
+9-2-consultation-transfer-errors-and-events	9-adding-type-to-transfer	  9.2 Consultation Transfer Errors and Events
+9-3-example-of-a-consultation-transfer	9-adding-type-to-transfer	  9.3 Example of a Consultation Transfer
+consultation_xfer	voice-extensible-markup-language-voicexml-2-1	  A VoiceXML Document Type Definition
+b-voicexml-schema	voice-extensible-markup-language-voicexml-2-1	  B VoiceXML Schema
+c-conformance	voice-extensible-markup-language-voicexml-2-1	  C Conformance
+c-1-conforming-voicexml-2-1-document	c-conformance	  C.1 Conforming VoiceXML 2.1 Document
+c-2-using-voicexml-with-other-namespaces	c-conformance	  C.2 Using VoiceXML with other namespaces
+c-3-conforming-voicexml-2-1-processors	c-conformance	  C.3 Conforming VoiceXML 2.1 Processors
+d-ecmascript-language-binding-for-dom	voice-extensible-markup-language-voicexml-2-1	  D ECMAScript Language Binding for DOM
+e-voicexml-media-type	voice-extensible-markup-language-voicexml-2-1	  E VoiceXML Media Type
+f-references	voice-extensible-markup-language-voicexml-2-1	  F References
+f-1-normative-references	f-references	  F.1 Normative References
+ref_XMLNAMES	f-references	  F.2 Informative References
+ref_SIP_EX	f-references	  F.3 Acknowledgements
+g-change-summary	voice-extensible-markup-language-voicexml-2-1	  G Change Summary
+g-1-summary-of-changes-since-the-last-call-working-draft	g-change-summary	  G.1 Summary of changes since the Last Call Working Draft
+g-2-summary-of-changes-since-the-candidate-recommendation	g-change-summary	  G.2 Summary of changes since the Candidate Recommendation
+g-3-summary-of-changes-since-the-second-last-call-working-draft	g-change-summary	  G.3 Summary of changes since the second Last Call Working Draft
+PRODUCTIONS
+PROVISIONS
+FILE references/rfc4267.txt
+SECTIONS
+1		Introduction
+2		Registration of application/voicexml+xml, application/ssml+xml,
+2.1	2	Encoding Considerations
+2.2	2	Interoperability Considerations
+2.3	2	Published Specifications
+2.4	2	Applications that Use These Media Types
+2.5	2	Security Considerations
+2.6	2	Additional Information
+2.6.1	2.6	Magic Numbers
+2.6.2	2.6	File Extensions
+2.6.3	2.6	Fragment Identifiers
+2.6.4	2.6	Macintosh File Type Code
+2.6.5	2.6	Person and Email Address to Contact for Further Information
+2.6.6	2.6	Intended Usage
+2.6.7	2.6	Change Controller
+3		Registration of application/srgs
+3.1	3	Encoding Considerations
+3.2	3	Interoperability Considerations
+3.3	3	Published Specifications
+3.4	3	Applications That Use This Media Type
+3.5	3	Security Considerations
+3.6	3	Additional Information
+3.6.1	3.6	Magic Numbers
+3.6.2	3.6	File Extensions
+3.6.3	3.6	Macintosh File Type Code
+3.6.4	3.6	Person and Email Address to Contact for Further Information
+3.6.5	3.6	Intended Usage
+3.6.6	3.6	Change Controller
+4		IANA Considerations
+5		Normative References
+PRODUCTIONS
+PROVISIONS
