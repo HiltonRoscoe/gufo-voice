@@ -1,0 +1,13 @@
+context VoiceFiaCollect /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* An item is being visited, or process may run. */
+
+constants
+  collecting
+  processing
+
+axioms
+  @phases partition(Phase,{collecting},{processing}) /* An item is being visited, or process may run. */
+
+end

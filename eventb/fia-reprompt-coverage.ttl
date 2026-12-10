@@ -1,0 +1,64 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#fia-reprompt-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "fia-reprompt"@en ;
+    rdfs:comment "A reprompt executed during the process phase sets the flag the next iteration uses when it chooses prompts, and the algorithm does not terminate."@en .
+
+voice:EventB-fia-reprompt-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceFiaReprompt.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is clear or marked."@en ;
+    rdfs:label "fia-reprompt phase"@en .
+
+voice:EventB-fia-reprompt-markReprompt a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "MarkReprompt.bum" ;
+    ebcov:rodinElement "markReprompt" ;
+    ebcov:guard "phase=clear" ;
+    ebcov:action "phase ≔ marked" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=clear, then phase ≔ marked. A reprompt executed during the process phase sets the flag the next iteration uses when it chooses prompts, and the algorithm does not terminate."@en ;
+    rdfs:label "fia-reprompt markReprompt"@en .
+
+voice:EventB-fia-reprompt-markReprompt-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "MarkReprompt_flag.bum" ;
+    ebcov:rodinElement "markReprompt" ;
+    ebcov:guard "phase=clear" ;
+    ebcov:action "phase ≔ marked" ;
+    ebcov:action "noted ≔ TRUE" ;
+    ebcov:refines "markReprompt" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=clear, then phase ≔ marked and noted ≔ TRUE."@en ;
+    rdfs:label "fia-reprompt markReprompt refinement"@en .
+
+voice:EventB-fia-reprompt-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "MarkReprompt_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=marked exactly when noted is TRUE."@en ;
+    rdfs:label "fia-reprompt gluing invariant"@en .
+
+voice:EventB-fia-reprompt-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "MarkReprompt_flag.bum" ;
+    ebcov:rodinElement "noted" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: noted records the later phase. It is not a second situation class."@en ;
+    rdfs:label "fia-reprompt flag"@en .

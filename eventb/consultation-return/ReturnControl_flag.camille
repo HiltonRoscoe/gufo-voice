@@ -1,0 +1,32 @@
+machine ReturnControl_flag /* The same guard. restored records the later phase. */
+
+refines ReturnControl
+
+sees VoiceConsultReturn
+
+variables
+  phase /* Retained from the abstract machine. */
+  restored /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag restored∈BOOL /* The flag is Boolean. */
+  @glue phase=returned⇔restored=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ monitoring
+  @init_flag restored ≔ FALSE
+  end
+
+  event returnControl /* The same guard, and record the later phase. */
+  refines returnControl
+  where
+  @grd_phase phase=monitoring
+  then
+  @act_phase phase ≔ returned
+  @act_flag restored ≔ TRUE
+  end
+
+end

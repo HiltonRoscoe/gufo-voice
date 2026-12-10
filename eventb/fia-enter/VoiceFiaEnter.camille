@@ -1,0 +1,13 @@
+context VoiceFiaEnter /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* The form is not yet entered, or select may run. */
+
+constants
+  unentered
+  selecting
+
+axioms
+  @phases partition(Phase,{unentered},{selecting}) /* The form is not yet entered, or select may run. */
+
+end

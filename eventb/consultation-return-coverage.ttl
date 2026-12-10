@@ -1,0 +1,59 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#consultation-return-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "consultation-return"@en ;
+    rdfs:comment "A consultation connection cannot be established, so the session stays active and control returns to the application."@en .
+
+voice:EventB-consultation-return-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceConsultReturn.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is monitoring or returned."@en ;
+    rdfs:label "consultation-return phase"@en .
+
+voice:EventB-consultation-return-returnControl a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "ReturnControl.bum" ;
+    ebcov:rodinElement "returnControl" ;
+    ebcov:guard "phase=monitoring" ;
+    ebcov:action "phase ≔ returned" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=monitoring, then phase ≔ returned. A consultation connection cannot be established, so the session stays active and control returns to the application."@en ;
+    rdfs:label "consultation-return returnControl"@en .
+
+voice:EventB-consultation-return-returnControl-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ReturnControl_flag.bum" ;
+    ebcov:rodinElement "returnControl" ;
+    ebcov:guard "phase=monitoring" ;
+    ebcov:action "phase ≔ returned" ;
+    ebcov:action "restored ≔ TRUE" ;
+    ebcov:refines "returnControl" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=monitoring, then phase ≔ returned and restored ≔ TRUE."@en ;
+    rdfs:label "consultation-return returnControl refinement"@en .
+
+voice:EventB-consultation-return-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ReturnControl_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=returned exactly when restored is TRUE."@en ;
+    rdfs:label "consultation-return gluing invariant"@en .
+
+voice:EventB-consultation-return-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ReturnControl_flag.bum" ;
+    ebcov:rodinElement "restored" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: restored records the later phase. It is not a second situation class."@en ;
+    rdfs:label "consultation-return flag"@en .

@@ -1,0 +1,32 @@
+machine MarkReprompt_flag /* The same guard. noted records the later phase. */
+
+refines MarkReprompt
+
+sees VoiceFiaReprompt
+
+variables
+  phase /* Retained from the abstract machine. */
+  noted /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag noted∈BOOL /* The flag is Boolean. */
+  @glue phase=marked⇔noted=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ clear
+  @init_flag noted ≔ FALSE
+  end
+
+  event markReprompt /* The same guard, and record the later phase. */
+  refines markReprompt
+  where
+  @grd_phase phase=clear
+  then
+  @act_phase phase ≔ marked
+  @act_flag noted ≔ TRUE
+  end
+
+end

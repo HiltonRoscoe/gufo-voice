@@ -1,0 +1,64 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#event-throw-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "event-throw"@en ;
+    rdfs:comment "The platform or the interpreter throws an event, and a catch may then handle it."@en .
+
+voice:EventB-event-throw-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1257" ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceEventThrow.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is quiet or thrown."@en ;
+    rdfs:label "event-throw phase"@en .
+
+voice:EventB-event-throw-throwEvent a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1257" ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "ThrowEvent.bum" ;
+    ebcov:rodinElement "throwEvent" ;
+    ebcov:guard "phase=quiet" ;
+    ebcov:action "phase ≔ thrown" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#VoiceXmlEvent; carrier: none; class: Transition; claim: phase=quiet, then phase ≔ thrown. The platform or the interpreter throws an event, and a catch may then handle it. noinput, nomatch, help, a semantic error, error.badfetch, connection.disconnect.hangup, and connection.disconnect.transfer enable this same event. The names are not a closed set and they are not the subject."@en ;
+    rdfs:label "event-throw throwEvent"@en .
+
+voice:EventB-event-throw-throwEvent-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1257" ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ThrowEvent_flag.bum" ;
+    ebcov:rodinElement "throwEvent" ;
+    ebcov:guard "phase=quiet" ;
+    ebcov:action "phase ≔ thrown" ;
+    ebcov:action "raised ≔ TRUE" ;
+    ebcov:refines "throwEvent" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#VoiceXmlEvent; carrier: none; class: Transition; claim: phase=quiet, then phase ≔ thrown and raised ≔ TRUE."@en ;
+    rdfs:label "event-throw throwEvent refinement"@en .
+
+voice:EventB-event-throw-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1257" ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ThrowEvent_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#VoiceXmlEvent; carrier: none; class: Transition; claim: phase=thrown exactly when raised is TRUE."@en ;
+    rdfs:label "event-throw gluing invariant"@en .
+
+voice:EventB-event-throw-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1257" ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ThrowEvent_flag.bum" ;
+    ebcov:rodinElement "raised" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: raised records the later phase. It is not a second situation class."@en ;
+    rdfs:label "event-throw flag"@en .

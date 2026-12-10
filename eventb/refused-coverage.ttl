@@ -1,0 +1,111 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Sentences with no Camille development. Not part of the reasoned ontology.
+
+<https://hiltonroscoe.com/ns/gufo/voice#refused-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "Voice Browser sentences left out of Camille"@en ;
+    rdfs:comment "Passages the Event-B reading records or leaves in OWL. No machine is invented for them."@en .
+
+voice:EventB-init-value a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2526" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Not imported; claim: not-imported. Initialization sets a form variable or a form item variable to the value of expr, or to undefined when expr is absent. That value is an ECMAScript value. The closure of https://hiltonroscoe.com/ns/gufo/voice#voicexml is that document, https://hiltonroscoe.com/ns/gufo/voice#, http://purl.org/nemo/gufo#, and https://hiltonroscoe.com/ns/gufo/markup#. None of those documents declares the value."@en ;
+    rdfs:label "initialization value"@en .
+
+voice:EventB-block-value a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Not imported; claim: not-imported. A visited block sets its form item variable to a defined value. That value is an ECMAScript value. The closure of https://hiltonroscoe.com/ns/gufo/voice#voicexml does not declare it."@en ;
+    rdfs:label "block variable value"@en .
+
+voice:EventB-subdialog-value a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Not imported; claim: not-imported. An object or a subdialog sets its form item variable to the returned ECMAScript value. The closure of https://hiltonroscoe.com/ns/gufo/voice#voicexml does not declare that value."@en ;
+    rdfs:label "subdialog return value"@en .
+
+voice:EventB-collect-kind a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2533" ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Undetermined; claim: unresolved. The collect phase waits for an utterance or for an event, and clause 2.1.6.2 does not choose which one arrives."@en ;
+    rdfs:label "utterance or event"@en .
+
+voice:EventB-prompt-counter a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2526" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: each input item and initial starts its prompt counter at 1, and a later queue increments it. The formula is rejected: counter ≔ counter+1 is not Event-B text. This row does not replace that step with a Boolean. The prompt-queue machine does not step the counter."@en ;
+    rdfs:label "prompt counter"@en .
+
+voice:EventB-init-order a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2526" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:rationale "event: none; carrier: none; class: Shape; claim: order voice:VarElement, voice:ScriptElement, voice:FormItem. Initialization visits variables, scripts, and form items in document order. Those elements are present together. The order is not a phase."@en ;
+    rdfs:label "initialization order"@en .
+
+voice:EventB-select-order a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2566" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:rationale "event: none; carrier: none; class: Shape; claim: order voice:FormItem. The select phase chooses the first form item in document order whose guard is unsatisfied. The items are present together. The order is not a phase."@en ;
+    rdfs:label "select order"@en .
+
+voice:EventB-catch-order a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1257" ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:rationale "event: none; carrier: none; class: Shape; claim: order voice:CatchElement. Catch selection starts at the current form item and proceeds outward through enclosing catches, which are inherited as if copied. The catches are present together. The order is not a phase."@en ;
+    rdfs:label "catch scope order"@en .
+
+voice:EventB-filled-order a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:rationale "event: none; carrier: none; class: Shape; claim: order voice:FilledElement. Filled actions identified for one input run in document order. They are present together. The order is not a phase."@en ;
+    rdfs:label "filled order"@en .
+
+voice:EventB-menu-reading a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/voice#Menu; class: Classification; claim: disjoint https://hiltonroscoe.com/ns/gufo/voice#Form. Appendix C reads a menu as a form with one field built from its choices. voice:Menu and voice:Form stay disjoint."@en ;
+    rdfs:label "menu reading"@en .
+
+voice:EventB-grammar-document a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/voice#srgs. The grammars activated for a form item are SRGS grammar documents. voice:SrgsGrammarDocument is declared in https://hiltonroscoe.com/ns/gufo/voice#srgs, which https://hiltonroscoe.com/ns/gufo/voice#voicexml does not import. voice:GrammarElement stays the VoiceXML element and is not that document."@en ;
+    rdfs:label "active grammar document"@en .
+
+voice:EventB-prompt-document a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/voice#ssml. Queued prompt content is an SSML document. voice:SsmlDocument is declared in https://hiltonroscoe.com/ns/gufo/voice#ssml, which https://hiltonroscoe.com/ns/gufo/voice#voicexml does not import."@en ;
+    rdfs:label "queued prompt document"@en .
+
+voice:EventB-blind-status a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L40021" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#TransferAttempt; carrier: none; class: Undetermined; claim: unresolved. After a blind transfer begins, the connection status is not available, and any error the platform reports is platform-specific. Clause 2.3.7.1 does not choose one status."@en ;
+    rdfs:label "blind transfer status"@en .
+
+voice:EventB-unknown-cause a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Undetermined; claim: unresolved. Clause 9.1 sets the form item variable to unknown when a consultation transfer ends and the reason is not known. The reason itself has no single after-state. The variable token is the consultation-unknown machine."@en ;
+    rdfs:label "unknown consultation cause"@en .
+
+voice:EventB-synthesis-steps a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "1-2-speech-synthesis-process-steps" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Undetermined; claim: unresolved. The leaf has no cov:addressedBy, and no class declares cov:clauseNumber 1-2-speech-synthesis-process-steps, so the section has no closure document. Text normalization offers several spoken forms and does not choose. Prosody interaction and waveform production are processor-specific. No machine is written for that section."@en ;
+    rdfs:label "synthesis process steps"@en .

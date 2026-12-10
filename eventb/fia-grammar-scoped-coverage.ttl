@@ -1,0 +1,64 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#fia-grammar-scoped-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "fia-grammar-scoped"@en ;
+    rdfs:comment "A form item that is not modal is visited, and the grammars listened for add those of the form, the current document, and the application root."@en .
+
+voice:EventB-fia-grammar-scoped-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceFiaScoped.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is listening or scoped."@en ;
+    rdfs:label "fia-grammar-scoped phase"@en .
+
+voice:EventB-fia-grammar-scoped-activateScoped a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "ActivateScoped.bum" ;
+    ebcov:rodinElement "activateScoped" ;
+    ebcov:guard "phase=listening" ;
+    ebcov:action "phase ≔ scoped" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=listening, then phase ≔ scoped. A form item that is not modal is visited, and the grammars listened for add those of the form, the current document, and the application root."@en ;
+    rdfs:label "fia-grammar-scoped activateScoped"@en .
+
+voice:EventB-fia-grammar-scoped-activateScoped-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ActivateScoped_flag.bum" ;
+    ebcov:rodinElement "activateScoped" ;
+    ebcov:guard "phase=listening" ;
+    ebcov:action "phase ≔ scoped" ;
+    ebcov:action "widened ≔ TRUE" ;
+    ebcov:refines "activateScoped" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=listening, then phase ≔ scoped and widened ≔ TRUE."@en ;
+    rdfs:label "fia-grammar-scoped activateScoped refinement"@en .
+
+voice:EventB-fia-grammar-scoped-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ActivateScoped_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=scoped exactly when widened is TRUE."@en ;
+    rdfs:label "fia-grammar-scoped gluing invariant"@en .
+
+voice:EventB-fia-grammar-scoped-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ActivateScoped_flag.bum" ;
+    ebcov:rodinElement "widened" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: widened records the later phase. It is not a second situation class."@en ;
+    rdfs:label "fia-grammar-scoped flag"@en .

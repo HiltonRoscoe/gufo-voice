@@ -1,0 +1,13 @@
+context VoiceFiaQueueSkip /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* Prompt queueing has not been decided, or it is skipped. */
+
+constants
+  pending
+  skipped
+
+axioms
+  @phases partition(Phase,{pending},{skipped}) /* Prompt queueing has not been decided, or it is skipped. */
+
+end

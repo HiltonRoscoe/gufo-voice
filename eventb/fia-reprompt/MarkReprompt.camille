@@ -1,0 +1,24 @@
+machine MarkReprompt /* markReprompt is enabled only in the earlier phase. */
+
+sees VoiceFiaReprompt
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ clear
+  end
+
+  event markReprompt /* Reprompt sets the prompt flag and does not end the algorithm. Clause 2.1.6.2.3. */
+  where
+  @grd_phase phase=clear
+  then
+  @act_phase phase ≔ marked
+  end
+
+end

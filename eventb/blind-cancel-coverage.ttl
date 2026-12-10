@@ -1,0 +1,59 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#blind-cancel-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "blind-cancel"@en ;
+    rdfs:comment "The caller barges in during queued audio before the outgoing call of a blind transfer begins, so the attempt does not start."@en .
+
+voice:EventB-blind-cancel-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L40021" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceBlindCancel.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is queued or cancelled."@en ;
+    rdfs:label "blind-cancel phase"@en .
+
+voice:EventB-blind-cancel-cancelBlind a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L40021" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "CancelBlind.bum" ;
+    ebcov:rodinElement "cancelBlind" ;
+    ebcov:guard "phase=queued" ;
+    ebcov:action "phase ≔ cancelled" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#TransferAttempt; carrier: none; class: Transition; claim: phase=queued, then phase ≔ cancelled. The caller barges in during queued audio before the outgoing call of a blind transfer begins, so the attempt does not start."@en ;
+    rdfs:label "blind-cancel cancelBlind"@en .
+
+voice:EventB-blind-cancel-cancelBlind-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L40021" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "CancelBlind_flag.bum" ;
+    ebcov:rodinElement "cancelBlind" ;
+    ebcov:guard "phase=queued" ;
+    ebcov:action "phase ≔ cancelled" ;
+    ebcov:action "barged ≔ TRUE" ;
+    ebcov:refines "cancelBlind" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#TransferAttempt; carrier: none; class: Transition; claim: phase=queued, then phase ≔ cancelled and barged ≔ TRUE."@en ;
+    rdfs:label "blind-cancel cancelBlind refinement"@en .
+
+voice:EventB-blind-cancel-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L40021" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "CancelBlind_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#TransferAttempt; carrier: none; class: Transition; claim: phase=cancelled exactly when barged is TRUE."@en ;
+    rdfs:label "blind-cancel gluing invariant"@en .
+
+voice:EventB-blind-cancel-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L40021" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "CancelBlind_flag.bum" ;
+    ebcov:rodinElement "barged" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: barged records the later phase. It is not a second situation class."@en ;
+    rdfs:label "blind-cancel flag"@en .

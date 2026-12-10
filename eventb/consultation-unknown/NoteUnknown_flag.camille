@@ -1,0 +1,32 @@
+machine NoteUnknown_flag /* The same guard. unnamed records the later phase. */
+
+refines NoteUnknown
+
+sees VoiceConsultUnknown
+
+variables
+  phase /* Retained from the abstract machine. */
+  unnamed /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag unnamed∈BOOL /* The flag is Boolean. */
+  @glue phase=unknown⇔unnamed=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ monitoring
+  @init_flag unnamed ≔ FALSE
+  end
+
+  event noteUnknown /* The same guard, and record the later phase. */
+  refines noteUnknown
+  where
+  @grd_phase phase=monitoring
+  then
+  @act_phase phase ≔ unknown
+  @act_flag unnamed ≔ TRUE
+  end
+
+end

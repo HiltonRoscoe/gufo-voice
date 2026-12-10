@@ -1,0 +1,24 @@
+machine EndSession /* endSession is enabled only in the earlier phase. */
+
+sees VoiceSessionEnd
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ active
+  end
+
+  event endSession /* A request from the user, a document, or the context ends the session. Clause 1.3.2. */
+  where
+  @grd_phase phase=active
+  then
+  @act_phase phase ≔ ended
+  end
+
+end

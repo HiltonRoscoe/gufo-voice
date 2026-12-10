@@ -1,0 +1,69 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#fia-exit-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "fia-exit"@en ;
+    rdfs:comment "While the select phase runs, when no next item was named and no guard is unsatisfied, the algorithm performs an implicit exit."@en .
+
+voice:EventB-fia-exit-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2116" ;
+    ebcov:clauseNumber "L2566" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceFiaExit.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is selecting or exited."@en ;
+    rdfs:label "fia-exit phase"@en .
+
+voice:EventB-fia-exit-exitForm a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2116" ;
+    ebcov:clauseNumber "L2566" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "ExitForm.bum" ;
+    ebcov:rodinElement "exitForm" ;
+    ebcov:guard "phase=selecting" ;
+    ebcov:action "phase ≔ exited" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=selecting, then phase ≔ exited. While the select phase runs, when no next item was named and no guard is unsatisfied, the algorithm performs an implicit exit."@en ;
+    rdfs:label "fia-exit exitForm"@en .
+
+voice:EventB-fia-exit-exitForm-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2116" ;
+    ebcov:clauseNumber "L2566" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ExitForm_flag.bum" ;
+    ebcov:rodinElement "exitForm" ;
+    ebcov:guard "phase=selecting" ;
+    ebcov:action "phase ≔ exited" ;
+    ebcov:action "finished ≔ TRUE" ;
+    ebcov:refines "exitForm" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=selecting, then phase ≔ exited and finished ≔ TRUE."@en ;
+    rdfs:label "fia-exit exitForm refinement"@en .
+
+voice:EventB-fia-exit-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2116" ;
+    ebcov:clauseNumber "L2566" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ExitForm_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=exited exactly when finished is TRUE."@en ;
+    rdfs:label "fia-exit gluing invariant"@en .
+
+voice:EventB-fia-exit-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2116" ;
+    ebcov:clauseNumber "L2566" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ExitForm_flag.bum" ;
+    ebcov:rodinElement "finished" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: finished records the later phase. It is not a second situation class."@en ;
+    rdfs:label "fia-exit flag"@en .

@@ -1,0 +1,13 @@
+context VoiceConsultReturn /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* The consultation attempt is being monitored, or control has returned. */
+
+constants
+  monitoring
+  returned
+
+axioms
+  @phases partition(Phase,{monitoring},{returned}) /* The consultation attempt is being monitored, or control has returned. */
+
+end

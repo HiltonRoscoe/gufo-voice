@@ -1,0 +1,64 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#fia-block-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "fia-block"@en ;
+    rdfs:comment "A visited block bypasses the process phase, and the next iteration of the main loop selects again."@en .
+
+voice:EventB-fia-block-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceFiaBlock.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is collecting or selecting."@en ;
+    rdfs:label "fia-block phase"@en .
+
+voice:EventB-fia-block-visitBlock a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "VisitBlock.bum" ;
+    ebcov:rodinElement "visitBlock" ;
+    ebcov:guard "phase=collecting" ;
+    ebcov:action "phase ≔ selecting" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=collecting, then phase ≔ selecting. A visited block bypasses the process phase, and the next iteration of the main loop selects again."@en ;
+    rdfs:label "fia-block visitBlock"@en .
+
+voice:EventB-fia-block-visitBlock-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "VisitBlock_flag.bum" ;
+    ebcov:rodinElement "visitBlock" ;
+    ebcov:guard "phase=collecting" ;
+    ebcov:action "phase ≔ selecting" ;
+    ebcov:action "bypassed ≔ TRUE" ;
+    ebcov:refines "visitBlock" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=collecting, then phase ≔ selecting and bypassed ≔ TRUE."@en ;
+    rdfs:label "fia-block visitBlock refinement"@en .
+
+voice:EventB-fia-block-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "VisitBlock_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=selecting exactly when bypassed is TRUE."@en ;
+    rdfs:label "fia-block gluing invariant"@en .
+
+voice:EventB-fia-block-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "VisitBlock_flag.bum" ;
+    ebcov:rodinElement "bypassed" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: bypassed records the later phase. It is not a second situation class."@en ;
+    rdfs:label "fia-block flag"@en .

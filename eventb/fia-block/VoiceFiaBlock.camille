@@ -1,0 +1,13 @@
+context VoiceFiaBlock /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* A block is being visited, or select may run again. */
+
+constants
+  collecting
+  selecting
+
+axioms
+  @phases partition(Phase,{collecting},{selecting}) /* A block is being visited, or select may run again. */
+
+end

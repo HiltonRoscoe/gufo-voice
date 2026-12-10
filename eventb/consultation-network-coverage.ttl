@@ -1,0 +1,59 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#consultation-network-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "consultation-network"@en ;
+    rdfs:comment "An intermediate network refuses the consultation call, so the form item variable is network busy and control returns to the application."@en .
+
+voice:EventB-consultation-network-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceConsultNetwork.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is monitoring or networkBusy."@en ;
+    rdfs:label "consultation-network phase"@en .
+
+voice:EventB-consultation-network-noteNetworkBusy a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "NoteNetworkBusy.bum" ;
+    ebcov:rodinElement "noteNetworkBusy" ;
+    ebcov:guard "phase=monitoring" ;
+    ebcov:action "phase ≔ networkBusy" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=monitoring, then phase ≔ networkBusy. An intermediate network refuses the consultation call, so the form item variable is network busy and control returns to the application."@en ;
+    rdfs:label "consultation-network noteNetworkBusy"@en .
+
+voice:EventB-consultation-network-noteNetworkBusy-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "NoteNetworkBusy_flag.bum" ;
+    ebcov:rodinElement "noteNetworkBusy" ;
+    ebcov:guard "phase=monitoring" ;
+    ebcov:action "phase ≔ networkBusy" ;
+    ebcov:action "refused ≔ TRUE" ;
+    ebcov:refines "noteNetworkBusy" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=monitoring, then phase ≔ networkBusy and refused ≔ TRUE."@en ;
+    rdfs:label "consultation-network noteNetworkBusy refinement"@en .
+
+voice:EventB-consultation-network-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "NoteNetworkBusy_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=networkBusy exactly when refused is TRUE."@en ;
+    rdfs:label "consultation-network gluing invariant"@en .
+
+voice:EventB-consultation-network-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "NoteNetworkBusy_flag.bum" ;
+    ebcov:rodinElement "refused" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: refused records the later phase. It is not a second situation class."@en ;
+    rdfs:label "consultation-network flag"@en .

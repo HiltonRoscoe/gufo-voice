@@ -1,0 +1,32 @@
+machine NoteBusy_flag /* The same guard. occupied records the later phase. */
+
+refines NoteBusy
+
+sees VoiceConsultBusy
+
+variables
+  phase /* Retained from the abstract machine. */
+  occupied /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag occupied∈BOOL /* The flag is Boolean. */
+  @glue phase=busy⇔occupied=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ monitoring
+  @init_flag occupied ≔ FALSE
+  end
+
+  event noteBusy /* The same guard, and record the later phase. */
+  refines noteBusy
+  where
+  @grd_phase phase=monitoring
+  then
+  @act_phase phase ≔ busy
+  @act_flag occupied ≔ TRUE
+  end
+
+end

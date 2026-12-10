@@ -1,0 +1,13 @@
+context VoiceSessionBegin /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* No session has begun, or one is active. */
+
+constants
+  idle
+  active
+
+axioms
+  @phases partition(Phase,{idle},{active}) /* No session has begun, or one is active. */
+
+end

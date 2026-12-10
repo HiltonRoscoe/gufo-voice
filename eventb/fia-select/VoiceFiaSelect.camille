@@ -1,0 +1,13 @@
+context VoiceFiaSelect /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* Select is running, or an item has been chosen. */
+
+constants
+  selecting
+  collecting
+
+axioms
+  @phases partition(Phase,{selecting},{collecting}) /* Select is running, or an item has been chosen. */
+
+end

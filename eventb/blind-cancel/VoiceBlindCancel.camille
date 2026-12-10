@@ -1,0 +1,13 @@
+context VoiceBlindCancel /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* Queued audio is playing, or the caller has cancelled the attempt. */
+
+constants
+  queued
+  cancelled
+
+axioms
+  @phases partition(Phase,{queued},{cancelled}) /* Queued audio is playing, or the caller has cancelled the attempt. */
+
+end

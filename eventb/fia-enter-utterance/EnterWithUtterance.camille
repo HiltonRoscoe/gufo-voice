@@ -1,0 +1,24 @@
+machine EnterWithUtterance /* enterWithUtterance is enabled only in the earlier phase. */
+
+sees VoiceFiaUtterance
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ unentered
+  end
+
+  event enterWithUtterance /* A form entered with a carried utterance starts in process. Clauses 2.1.1 and 2.1.6.2. */
+  where
+  @grd_phase phase=unentered
+  then
+  @act_phase phase ≔ processing
+  end
+
+end

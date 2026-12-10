@@ -1,0 +1,24 @@
+machine NoteUnknown /* noteUnknown is enabled only in the earlier phase. */
+
+sees VoiceConsultUnknown
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ monitoring
+  end
+
+  event noteUnknown /* An ended consultation whose reason is not named sets the variable to unknown. Clause 9.1. */
+  where
+  @grd_phase phase=monitoring
+  then
+  @act_phase phase ≔ unknown
+  end
+
+end

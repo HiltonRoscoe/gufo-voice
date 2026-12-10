@@ -1,0 +1,24 @@
+machine ActivateModal /* activateModal is enabled only in the earlier phase. */
+
+sees VoiceFiaModal
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ listening
+  end
+
+  event activateModal /* A modal item listens only for its own grammars. Clause 2.1.6.2.2. */
+  where
+  @grd_phase phase=listening
+  then
+  @act_phase phase ≔ itemOnly
+  end
+
+end

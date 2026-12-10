@@ -1,0 +1,24 @@
+machine ActivateScoped /* activateScoped is enabled only in the earlier phase. */
+
+sees VoiceFiaScoped
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ listening
+  end
+
+  event activateScoped /* A non-modal item also listens for form, document, and root grammars. Clause 2.1.6.2.2. */
+  where
+  @grd_phase phase=listening
+  then
+  @act_phase phase ≔ scoped
+  end
+
+end

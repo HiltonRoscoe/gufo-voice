@@ -1,0 +1,32 @@
+machine BeginBlind_flag /* The same guard. gone records the later phase. */
+
+refines BeginBlind
+
+sees VoiceBlindGo
+
+variables
+  phase /* Retained from the abstract machine. */
+  gone /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag gone∈BOOL /* The flag is Boolean. */
+  @glue phase=disconnected⇔gone=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ queued
+  @init_flag gone ≔ FALSE
+  end
+
+  event beginBlind /* The same guard, and record the later phase. */
+  refines beginBlind
+  where
+  @grd_phase phase=queued
+  then
+  @act_phase phase ≔ disconnected
+  @act_flag gone ≔ TRUE
+  end
+
+end

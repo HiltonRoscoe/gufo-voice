@@ -1,0 +1,13 @@
+context VoiceConsultBridge /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* The consultation attempt is being monitored, or the interpreter has disconnected. */
+
+constants
+  monitoring
+  disconnected
+
+axioms
+  @phases partition(Phase,{monitoring},{disconnected}) /* The consultation attempt is being monitored, or the interpreter has disconnected. */
+
+end

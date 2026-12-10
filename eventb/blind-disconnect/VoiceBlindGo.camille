@@ -1,0 +1,13 @@
+context VoiceBlindGo /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* The blind transfer has not begun, or the interpreter has disconnected. */
+
+constants
+  queued
+  disconnected
+
+axioms
+  @phases partition(Phase,{queued},{disconnected}) /* The blind transfer has not begun, or the interpreter has disconnected. */
+
+end

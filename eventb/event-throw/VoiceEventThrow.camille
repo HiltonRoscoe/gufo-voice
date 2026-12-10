@@ -1,0 +1,13 @@
+context VoiceEventThrow /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* No event is waiting, or one has been thrown. */
+
+constants
+  quiet
+  thrown
+
+axioms
+  @phases partition(Phase,{quiet},{thrown}) /* No event is waiting, or one has been thrown. */
+
+end

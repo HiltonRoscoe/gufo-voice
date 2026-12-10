@@ -1,0 +1,32 @@
+machine ActivateModal_flag /* The same guard. modal records the later phase. */
+
+refines ActivateModal
+
+sees VoiceFiaModal
+
+variables
+  phase /* Retained from the abstract machine. */
+  modal /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag modal∈BOOL /* The flag is Boolean. */
+  @glue phase=itemOnly⇔modal=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ listening
+  @init_flag modal ≔ FALSE
+  end
+
+  event activateModal /* The same guard, and record the later phase. */
+  refines activateModal
+  where
+  @grd_phase phase=listening
+  then
+  @act_phase phase ≔ itemOnly
+  @act_flag modal ≔ TRUE
+  end
+
+end

@@ -1,0 +1,13 @@
+context VoiceConsultNoanswer /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* The consultation attempt is being monitored, or the variable is no answer. */
+
+constants
+  monitoring
+  noanswer
+
+axioms
+  @phases partition(Phase,{monitoring},{noanswer}) /* The consultation attempt is being monitored, or the variable is no answer. */
+
+end

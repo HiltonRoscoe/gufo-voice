@@ -1,0 +1,24 @@
+machine CancelBlind /* cancelBlind is enabled only in the earlier phase. */
+
+sees VoiceBlindCancel
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ queued
+  end
+
+  event cancelBlind /* A barge-in before the outgoing call cancels a blind transfer. Clause 2.3.7.1. */
+  where
+  @grd_phase phase=queued
+  then
+  @act_phase phase ≔ cancelled
+  end
+
+end

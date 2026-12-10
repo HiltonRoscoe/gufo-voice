@@ -1,0 +1,13 @@
+context VoiceConsultCancel /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* Queued audio is playing, or the caller has cancelled the consultation. */
+
+constants
+  monitoring
+  nearEndDisconnect
+
+axioms
+  @phases partition(Phase,{monitoring},{nearEndDisconnect}) /* Queued audio is playing, or the caller has cancelled the consultation. */
+
+end

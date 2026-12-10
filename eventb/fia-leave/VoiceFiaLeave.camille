@@ -1,0 +1,13 @@
+context VoiceFiaLeave /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* Process is running, or the algorithm has terminated. */
+
+constants
+  processing
+  exited
+
+axioms
+  @phases partition(Phase,{processing},{exited}) /* Process is running, or the algorithm has terminated. */
+
+end

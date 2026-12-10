@@ -1,0 +1,59 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#session-begin-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "session-begin"@en ;
+    rdfs:comment "A session begins when the user starts to interact with a VoiceXML interpreter context."@en .
+
+voice:EventB-session-begin-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1203" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceSessionBegin.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is idle or active."@en ;
+    rdfs:label "session-begin phase"@en .
+
+voice:EventB-session-begin-beginSession a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1203" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "BeginSession.bum" ;
+    ebcov:rodinElement "beginSession" ;
+    ebcov:guard "phase=idle" ;
+    ebcov:action "phase ≔ active" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#Session; carrier: none; class: Transition; claim: phase=idle, then phase ≔ active. A session begins when the user starts to interact with a VoiceXML interpreter context."@en ;
+    rdfs:label "session-begin beginSession"@en .
+
+voice:EventB-session-begin-beginSession-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1203" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "BeginSession_flag.bum" ;
+    ebcov:rodinElement "beginSession" ;
+    ebcov:guard "phase=idle" ;
+    ebcov:action "phase ≔ active" ;
+    ebcov:action "started ≔ TRUE" ;
+    ebcov:refines "beginSession" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#Session; carrier: none; class: Transition; claim: phase=idle, then phase ≔ active and started ≔ TRUE."@en ;
+    rdfs:label "session-begin beginSession refinement"@en .
+
+voice:EventB-session-begin-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1203" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "BeginSession_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#Session; carrier: none; class: Transition; claim: phase=active exactly when started is TRUE."@en ;
+    rdfs:label "session-begin gluing invariant"@en .
+
+voice:EventB-session-begin-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1203" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "BeginSession_flag.bum" ;
+    ebcov:rodinElement "started" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: started records the later phase. It is not a second situation class."@en ;
+    rdfs:label "session-begin flag"@en .

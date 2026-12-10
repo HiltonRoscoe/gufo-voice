@@ -1,0 +1,59 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#consultation-cancel-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "consultation-cancel"@en ;
+    rdfs:comment "The caller cancels a consultation transfer during queued audio before the outgoing call begins, so the form item variable is a near-end disconnect."@en .
+
+voice:EventB-consultation-cancel-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceConsultCancel.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is monitoring or nearEndDisconnect."@en ;
+    rdfs:label "consultation-cancel phase"@en .
+
+voice:EventB-consultation-cancel-noteCallerCancel a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "NoteCallerCancel.bum" ;
+    ebcov:rodinElement "noteCallerCancel" ;
+    ebcov:guard "phase=monitoring" ;
+    ebcov:action "phase ≔ nearEndDisconnect" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=monitoring, then phase ≔ nearEndDisconnect. The caller cancels a consultation transfer during queued audio before the outgoing call begins, so the form item variable is a near-end disconnect."@en ;
+    rdfs:label "consultation-cancel noteCallerCancel"@en .
+
+voice:EventB-consultation-cancel-noteCallerCancel-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "NoteCallerCancel_flag.bum" ;
+    ebcov:rodinElement "noteCallerCancel" ;
+    ebcov:guard "phase=monitoring" ;
+    ebcov:action "phase ≔ nearEndDisconnect" ;
+    ebcov:action "withdrawn ≔ TRUE" ;
+    ebcov:refines "noteCallerCancel" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=monitoring, then phase ≔ nearEndDisconnect and withdrawn ≔ TRUE."@en ;
+    rdfs:label "consultation-cancel noteCallerCancel refinement"@en .
+
+voice:EventB-consultation-cancel-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "NoteCallerCancel_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=nearEndDisconnect exactly when withdrawn is TRUE."@en ;
+    rdfs:label "consultation-cancel gluing invariant"@en .
+
+voice:EventB-consultation-cancel-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "NoteCallerCancel_flag.bum" ;
+    ebcov:rodinElement "withdrawn" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: withdrawn records the later phase. It is not a second situation class."@en ;
+    rdfs:label "consultation-cancel flag"@en .

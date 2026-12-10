@@ -1,0 +1,24 @@
+machine SkipPrompts /* skipPrompts is enabled only in the earlier phase. */
+
+sees VoiceFiaQueueSkip
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ pending
+  end
+
+  event skipPrompts /* A catch without reprompt skips a fresh prompt queue. Appendix C. */
+  where
+  @grd_phase phase=pending
+  then
+  @act_phase phase ≔ skipped
+  end
+
+end
