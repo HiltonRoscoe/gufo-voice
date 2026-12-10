@@ -1,0 +1,64 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#fia-process-return-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "fia-process-return"@en ;
+    rdfs:comment "The process phase completes without a transfer of control, and interpretation returns to the select phase."@en .
+
+voice:EventB-fia-process-return-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceFiaReturn.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is processing or selecting."@en ;
+    rdfs:label "fia-process-return phase"@en .
+
+voice:EventB-fia-process-return-finishProcess a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "FinishProcess.bum" ;
+    ebcov:rodinElement "finishProcess" ;
+    ebcov:guard "phase=processing" ;
+    ebcov:action "phase ≔ selecting" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=processing, then phase ≔ selecting. The process phase completes without a transfer of control, and interpretation returns to the select phase."@en ;
+    rdfs:label "fia-process-return finishProcess"@en .
+
+voice:EventB-fia-process-return-finishProcess-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "FinishProcess_flag.bum" ;
+    ebcov:rodinElement "finishProcess" ;
+    ebcov:guard "phase=processing" ;
+    ebcov:action "phase ≔ selecting" ;
+    ebcov:action "continued ≔ TRUE" ;
+    ebcov:refines "finishProcess" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=processing, then phase ≔ selecting and continued ≔ TRUE."@en ;
+    rdfs:label "fia-process-return finishProcess refinement"@en .
+
+voice:EventB-fia-process-return-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "FinishProcess_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=selecting exactly when continued is TRUE."@en ;
+    rdfs:label "fia-process-return gluing invariant"@en .
+
+voice:EventB-fia-process-return-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2610" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "FinishProcess_flag.bum" ;
+    ebcov:rodinElement "continued" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: continued records the later phase. It is not a second situation class."@en ;
+    rdfs:label "fia-process-return flag"@en .

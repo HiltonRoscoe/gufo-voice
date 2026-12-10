@@ -1,0 +1,32 @@
+machine VisitBlock_flag /* The same guard. bypassed records the later phase. */
+
+refines VisitBlock
+
+sees VoiceFiaBlock
+
+variables
+  phase /* Retained from the abstract machine. */
+  bypassed /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag bypassed∈BOOL /* The flag is Boolean. */
+  @glue phase=selecting⇔bypassed=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ collecting
+  @init_flag bypassed ≔ FALSE
+  end
+
+  event visitBlock /* The same guard, and record the later phase. */
+  refines visitBlock
+  where
+  @grd_phase phase=collecting
+  then
+  @act_phase phase ≔ selecting
+  @act_flag bypassed ≔ TRUE
+  end
+
+end

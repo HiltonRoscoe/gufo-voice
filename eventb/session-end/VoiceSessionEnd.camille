@@ -1,0 +1,13 @@
+context VoiceSessionEnd /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* A session is active, or it has ended. */
+
+constants
+  active
+  ended
+
+axioms
+  @phases partition(Phase,{active},{ended}) /* A session is active, or it has ended. */
+
+end

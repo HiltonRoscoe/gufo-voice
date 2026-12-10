@@ -1,0 +1,64 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#fia-queue-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "fia-queue"@en ;
+    rdfs:comment "Prompts of the visited input item or initial are selected and queued before the next collection, when the previous iteration did not end in a catch that omitted reprompt."@en .
+
+voice:EventB-fia-queue-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceFiaQueue.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is pending or queued."@en ;
+    rdfs:label "fia-queue phase"@en .
+
+voice:EventB-fia-queue-queuePrompts a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "QueuePrompts.bum" ;
+    ebcov:rodinElement "queuePrompts" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:action "phase ≔ queued" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=pending, then phase ≔ queued. Prompts of the visited input item or initial are selected and queued before the next collection, when the previous iteration did not end in a catch that omitted reprompt."@en ;
+    rdfs:label "fia-queue queuePrompts"@en .
+
+voice:EventB-fia-queue-queuePrompts-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "QueuePrompts_flag.bum" ;
+    ebcov:rodinElement "queuePrompts" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:action "phase ≔ queued" ;
+    ebcov:action "played ≔ TRUE" ;
+    ebcov:refines "queuePrompts" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=pending, then phase ≔ queued and played ≔ TRUE."@en ;
+    rdfs:label "fia-queue queuePrompts refinement"@en .
+
+voice:EventB-fia-queue-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "QueuePrompts_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=queued exactly when played is TRUE."@en ;
+    rdfs:label "fia-queue gluing invariant"@en .
+
+voice:EventB-fia-queue-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "QueuePrompts_flag.bum" ;
+    ebcov:rodinElement "played" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: played records the later phase. It is not a second situation class."@en ;
+    rdfs:label "fia-queue flag"@en .

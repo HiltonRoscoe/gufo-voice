@@ -1,0 +1,59 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#consultation-busy-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "consultation-busy"@en ;
+    rdfs:comment "The callee is busy, so the consultation form item variable is busy and control returns to the application."@en .
+
+voice:EventB-consultation-busy-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceConsultBusy.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is monitoring or busy."@en ;
+    rdfs:label "consultation-busy phase"@en .
+
+voice:EventB-consultation-busy-noteBusy a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "NoteBusy.bum" ;
+    ebcov:rodinElement "noteBusy" ;
+    ebcov:guard "phase=monitoring" ;
+    ebcov:action "phase ≔ busy" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=monitoring, then phase ≔ busy. The callee is busy, so the consultation form item variable is busy and control returns to the application."@en ;
+    rdfs:label "consultation-busy noteBusy"@en .
+
+voice:EventB-consultation-busy-noteBusy-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "NoteBusy_flag.bum" ;
+    ebcov:rodinElement "noteBusy" ;
+    ebcov:guard "phase=monitoring" ;
+    ebcov:action "phase ≔ busy" ;
+    ebcov:action "occupied ≔ TRUE" ;
+    ebcov:refines "noteBusy" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=monitoring, then phase ≔ busy and occupied ≔ TRUE."@en ;
+    rdfs:label "consultation-busy noteBusy refinement"@en .
+
+voice:EventB-consultation-busy-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "NoteBusy_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=busy exactly when occupied is TRUE."@en ;
+    rdfs:label "consultation-busy gluing invariant"@en .
+
+voice:EventB-consultation-busy-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "NoteBusy_flag.bum" ;
+    ebcov:rodinElement "occupied" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: occupied records the later phase. It is not a second situation class."@en ;
+    rdfs:label "consultation-busy flag"@en .

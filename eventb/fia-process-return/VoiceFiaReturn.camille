@@ -1,0 +1,13 @@
+context VoiceFiaReturn /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* Process is running, or select may run again. */
+
+constants
+  processing
+  selecting
+
+axioms
+  @phases partition(Phase,{processing},{selecting}) /* Process is running, or select may run again. */
+
+end

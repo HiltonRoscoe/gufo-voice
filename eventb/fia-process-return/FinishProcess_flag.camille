@@ -1,0 +1,32 @@
+machine FinishProcess_flag /* The same guard. continued records the later phase. */
+
+refines FinishProcess
+
+sees VoiceFiaReturn
+
+variables
+  phase /* Retained from the abstract machine. */
+  continued /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag continued∈BOOL /* The flag is Boolean. */
+  @glue phase=selecting⇔continued=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ processing
+  @init_flag continued ≔ FALSE
+  end
+
+  event finishProcess /* The same guard, and record the later phase. */
+  refines finishProcess
+  where
+  @grd_phase phase=processing
+  then
+  @act_phase phase ≔ selecting
+  @act_flag continued ≔ TRUE
+  end
+
+end

@@ -1,0 +1,32 @@
+machine LeaveForm_flag /* The same guard. left records the later phase. */
+
+refines LeaveForm
+
+sees VoiceFiaLeave
+
+variables
+  phase /* Retained from the abstract machine. */
+  left /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag left∈BOOL /* The flag is Boolean. */
+  @glue phase=exited⇔left=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ processing
+  @init_flag left ≔ FALSE
+  end
+
+  event leaveForm /* The same guard, and record the later phase. */
+  refines leaveForm
+  where
+  @grd_phase phase=processing
+  then
+  @act_phase phase ≔ exited
+  @act_flag left ≔ TRUE
+  end
+
+end

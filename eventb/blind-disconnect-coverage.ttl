@@ -1,0 +1,59 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#blind-disconnect-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "blind-disconnect"@en ;
+    rdfs:comment "Queued prompts of a blind transfer have been played and the attempt begins, so the interpreter disconnects and the platform leaves the audio connection."@en .
+
+voice:EventB-blind-disconnect-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L40021" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceBlindGo.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is queued or disconnected."@en ;
+    rdfs:label "blind-disconnect phase"@en .
+
+voice:EventB-blind-disconnect-beginBlind a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L40021" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "BeginBlind.bum" ;
+    ebcov:rodinElement "beginBlind" ;
+    ebcov:guard "phase=queued" ;
+    ebcov:action "phase ≔ disconnected" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#TransferAttempt; carrier: none; class: Transition; claim: phase=queued, then phase ≔ disconnected. Queued prompts of a blind transfer have been played and the attempt begins, so the interpreter disconnects and the platform leaves the audio connection."@en ;
+    rdfs:label "blind-disconnect beginBlind"@en .
+
+voice:EventB-blind-disconnect-beginBlind-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L40021" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "BeginBlind_flag.bum" ;
+    ebcov:rodinElement "beginBlind" ;
+    ebcov:guard "phase=queued" ;
+    ebcov:action "phase ≔ disconnected" ;
+    ebcov:action "gone ≔ TRUE" ;
+    ebcov:refines "beginBlind" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#TransferAttempt; carrier: none; class: Transition; claim: phase=queued, then phase ≔ disconnected and gone ≔ TRUE."@en ;
+    rdfs:label "blind-disconnect beginBlind refinement"@en .
+
+voice:EventB-blind-disconnect-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L40021" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "BeginBlind_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#TransferAttempt; carrier: none; class: Transition; claim: phase=disconnected exactly when gone is TRUE."@en ;
+    rdfs:label "blind-disconnect gluing invariant"@en .
+
+voice:EventB-blind-disconnect-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L40021" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "BeginBlind_flag.bum" ;
+    ebcov:rodinElement "gone" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: gone records the later phase. It is not a second situation class."@en ;
+    rdfs:label "blind-disconnect flag"@en .

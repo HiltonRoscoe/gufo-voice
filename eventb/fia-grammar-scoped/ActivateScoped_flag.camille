@@ -1,0 +1,32 @@
+machine ActivateScoped_flag /* The same guard. widened records the later phase. */
+
+refines ActivateScoped
+
+sees VoiceFiaScoped
+
+variables
+  phase /* Retained from the abstract machine. */
+  widened /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag widened∈BOOL /* The flag is Boolean. */
+  @glue phase=scoped⇔widened=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ listening
+  @init_flag widened ≔ FALSE
+  end
+
+  event activateScoped /* The same guard, and record the later phase. */
+  refines activateScoped
+  where
+  @grd_phase phase=listening
+  then
+  @act_phase phase ≔ scoped
+  @act_flag widened ≔ TRUE
+  end
+
+end

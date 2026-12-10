@@ -1,0 +1,13 @@
+context VoiceConsultUnknown /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* The consultation attempt is being monitored, or the variable is unknown. */
+
+constants
+  monitoring
+  unknown
+
+axioms
+  @phases partition(Phase,{monitoring},{unknown}) /* The consultation attempt is being monitored, or the variable is unknown. */
+
+end

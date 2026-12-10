@@ -1,0 +1,69 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#fia-select-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "fia-select"@en ;
+    rdfs:comment "While the select phase runs, an item named by the previous goto nextitem, or an item whose guard is unsatisfied, is chosen and the collect phase is enabled."@en .
+
+voice:EventB-fia-select-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2116" ;
+    ebcov:clauseNumber "L2566" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceFiaSelect.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is selecting or collecting."@en ;
+    rdfs:label "fia-select phase"@en .
+
+voice:EventB-fia-select-selectItem a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2116" ;
+    ebcov:clauseNumber "L2566" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "SelectItem.bum" ;
+    ebcov:rodinElement "selectItem" ;
+    ebcov:guard "phase=selecting" ;
+    ebcov:action "phase ≔ collecting" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=selecting, then phase ≔ collecting. While the select phase runs, an item named by the previous goto nextitem, or an item whose guard is unsatisfied, is chosen and the collect phase is enabled."@en ;
+    rdfs:label "fia-select selectItem"@en .
+
+voice:EventB-fia-select-selectItem-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2116" ;
+    ebcov:clauseNumber "L2566" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "SelectItem_flag.bum" ;
+    ebcov:rodinElement "selectItem" ;
+    ebcov:guard "phase=selecting" ;
+    ebcov:action "phase ≔ collecting" ;
+    ebcov:action "chosen ≔ TRUE" ;
+    ebcov:refines "selectItem" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=selecting, then phase ≔ collecting and chosen ≔ TRUE."@en ;
+    rdfs:label "fia-select selectItem refinement"@en .
+
+voice:EventB-fia-select-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2116" ;
+    ebcov:clauseNumber "L2566" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "SelectItem_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=collecting exactly when chosen is TRUE."@en ;
+    rdfs:label "fia-select gluing invariant"@en .
+
+voice:EventB-fia-select-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2116" ;
+    ebcov:clauseNumber "L2566" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "SelectItem_flag.bum" ;
+    ebcov:rodinElement "chosen" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: chosen records the later phase. It is not a second situation class."@en ;
+    rdfs:label "fia-select flag"@en .

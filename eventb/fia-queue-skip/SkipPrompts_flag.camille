@@ -1,0 +1,32 @@
+machine SkipPrompts_flag /* The same guard. held records the later phase. */
+
+refines SkipPrompts
+
+sees VoiceFiaQueueSkip
+
+variables
+  phase /* Retained from the abstract machine. */
+  held /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag held∈BOOL /* The flag is Boolean. */
+  @glue phase=skipped⇔held=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ pending
+  @init_flag held ≔ FALSE
+  end
+
+  event skipPrompts /* The same guard, and record the later phase. */
+  refines skipPrompts
+  where
+  @grd_phase phase=pending
+  then
+  @act_phase phase ≔ skipped
+  @act_flag held ≔ TRUE
+  end
+
+end

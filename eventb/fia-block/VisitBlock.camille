@@ -1,0 +1,24 @@
+machine VisitBlock /* visitBlock is enabled only in the earlier phase. */
+
+sees VoiceFiaBlock
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ collecting
+  end
+
+  event visitBlock /* A block visit skips process and returns to select. Clause 2.1.6.2.2. */
+  where
+  @grd_phase phase=collecting
+  then
+  @act_phase phase ≔ selecting
+  end
+
+end

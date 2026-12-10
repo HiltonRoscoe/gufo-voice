@@ -1,0 +1,59 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#consultation-unknown-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "consultation-unknown"@en ;
+    rdfs:comment "A consultation transfer ends for a reason the edition does not name, and the form item variable is unknown."@en .
+
+voice:EventB-consultation-unknown-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceConsultUnknown.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is monitoring or unknown."@en ;
+    rdfs:label "consultation-unknown phase"@en .
+
+voice:EventB-consultation-unknown-noteUnknown a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "NoteUnknown.bum" ;
+    ebcov:rodinElement "noteUnknown" ;
+    ebcov:guard "phase=monitoring" ;
+    ebcov:action "phase ≔ unknown" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=monitoring, then phase ≔ unknown. A consultation transfer ends for a reason the edition does not name, and the form item variable is unknown."@en ;
+    rdfs:label "consultation-unknown noteUnknown"@en .
+
+voice:EventB-consultation-unknown-noteUnknown-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "NoteUnknown_flag.bum" ;
+    ebcov:rodinElement "noteUnknown" ;
+    ebcov:guard "phase=monitoring" ;
+    ebcov:action "phase ≔ unknown" ;
+    ebcov:action "unnamed ≔ TRUE" ;
+    ebcov:refines "noteUnknown" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=monitoring, then phase ≔ unknown and unnamed ≔ TRUE."@en ;
+    rdfs:label "consultation-unknown noteUnknown refinement"@en .
+
+voice:EventB-consultation-unknown-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "NoteUnknown_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=unknown exactly when unnamed is TRUE."@en ;
+    rdfs:label "consultation-unknown gluing invariant"@en .
+
+voice:EventB-consultation-unknown-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "NoteUnknown_flag.bum" ;
+    ebcov:rodinElement "unnamed" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: unnamed records the later phase. It is not a second situation class."@en ;
+    rdfs:label "consultation-unknown flag"@en .

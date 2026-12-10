@@ -1,0 +1,24 @@
+machine LeaveForm /* leaveForm is enabled only in the earlier phase. */
+
+sees VoiceFiaLeave
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ processing
+  end
+
+  event leaveForm /* A transfer of control terminates the algorithm. Clauses 2.1.1 and 2.1.6.2.3. */
+  where
+  @grd_phase phase=processing
+  then
+  @act_phase phase ≔ exited
+  end
+
+end

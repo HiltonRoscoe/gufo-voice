@@ -1,0 +1,13 @@
+context VoiceFiaModal /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* Grammars are not yet set for this visit, or only the item grammars are listened for. */
+
+constants
+  listening
+  itemOnly
+
+axioms
+  @phases partition(Phase,{listening},{itemOnly}) /* Grammars are not yet set for this visit, or only the item grammars are listened for. */
+
+end

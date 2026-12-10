@@ -1,0 +1,24 @@
+machine SelectItem /* selectItem is enabled only in the earlier phase. */
+
+sees VoiceFiaSelect
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ selecting
+  end
+
+  event selectItem /* An eligible form item is chosen and collect may run. Clause 2.1.6.2.1. */
+  where
+  @grd_phase phase=selecting
+  then
+  @act_phase phase ≔ collecting
+  end
+
+end

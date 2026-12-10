@@ -1,0 +1,32 @@
+machine ThrowEvent_flag /* The same guard. raised records the later phase. */
+
+refines ThrowEvent
+
+sees VoiceEventThrow
+
+variables
+  phase /* Retained from the abstract machine. */
+  raised /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag raised∈BOOL /* The flag is Boolean. */
+  @glue phase=thrown⇔raised=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ quiet
+  @init_flag raised ≔ FALSE
+  end
+
+  event throwEvent /* The same guard, and record the later phase. */
+  refines throwEvent
+  where
+  @grd_phase phase=quiet
+  then
+  @act_phase phase ≔ thrown
+  @act_flag raised ≔ TRUE
+  end
+
+end

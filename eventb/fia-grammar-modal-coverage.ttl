@@ -1,0 +1,64 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#fia-grammar-modal-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "fia-grammar-modal"@en ;
+    rdfs:comment "A modal form item is visited, and the grammars listened for are that item's grammars."@en .
+
+voice:EventB-fia-grammar-modal-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceFiaModal.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is listening or itemOnly."@en ;
+    rdfs:label "fia-grammar-modal phase"@en .
+
+voice:EventB-fia-grammar-modal-activateModal a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "ActivateModal.bum" ;
+    ebcov:rodinElement "activateModal" ;
+    ebcov:guard "phase=listening" ;
+    ebcov:action "phase ≔ itemOnly" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=listening, then phase ≔ itemOnly. A modal form item is visited, and the grammars listened for are that item's grammars."@en ;
+    rdfs:label "fia-grammar-modal activateModal"@en .
+
+voice:EventB-fia-grammar-modal-activateModal-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ActivateModal_flag.bum" ;
+    ebcov:rodinElement "activateModal" ;
+    ebcov:guard "phase=listening" ;
+    ebcov:action "phase ≔ itemOnly" ;
+    ebcov:action "modal ≔ TRUE" ;
+    ebcov:refines "activateModal" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=listening, then phase ≔ itemOnly and modal ≔ TRUE."@en ;
+    rdfs:label "fia-grammar-modal activateModal refinement"@en .
+
+voice:EventB-fia-grammar-modal-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ActivateModal_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=itemOnly exactly when modal is TRUE."@en ;
+    rdfs:label "fia-grammar-modal gluing invariant"@en .
+
+voice:EventB-fia-grammar-modal-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2582" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ActivateModal_flag.bum" ;
+    ebcov:rodinElement "modal" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: modal records the later phase. It is not a second situation class."@en ;
+    rdfs:label "fia-grammar-modal flag"@en .

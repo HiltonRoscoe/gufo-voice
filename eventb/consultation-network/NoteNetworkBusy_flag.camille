@@ -1,0 +1,32 @@
+machine NoteNetworkBusy_flag /* The same guard. refused records the later phase. */
+
+refines NoteNetworkBusy
+
+sees VoiceConsultNetwork
+
+variables
+  phase /* Retained from the abstract machine. */
+  refused /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag refused∈BOOL /* The flag is Boolean. */
+  @glue phase=networkBusy⇔refused=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ monitoring
+  @init_flag refused ≔ FALSE
+  end
+
+  event noteNetworkBusy /* The same guard, and record the later phase. */
+  refines noteNetworkBusy
+  where
+  @grd_phase phase=monitoring
+  then
+  @act_phase phase ≔ networkBusy
+  @act_flag refused ≔ TRUE
+  end
+
+end

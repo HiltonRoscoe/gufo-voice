@@ -1,0 +1,24 @@
+machine BridgeCall /* bridgeCall is enabled only in the earlier phase. */
+
+sees VoiceConsultBridge
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ monitoring
+  end
+
+  event bridgeCall /* An established consultation connection disconnects the interpreter. Clause 9.1. */
+  where
+  @grd_phase phase=monitoring
+  then
+  @act_phase phase ≔ disconnected
+  end
+
+end

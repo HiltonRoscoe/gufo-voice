@@ -1,0 +1,24 @@
+machine QueuePrompts /* queuePrompts is enabled only in the earlier phase. */
+
+sees VoiceFiaQueue
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ pending
+  end
+
+  event queuePrompts /* Prompts are queued before the next collection. Clause 2.1.6.2.2. */
+  where
+  @grd_phase phase=pending
+  then
+  @act_phase phase ≔ queued
+  end
+
+end

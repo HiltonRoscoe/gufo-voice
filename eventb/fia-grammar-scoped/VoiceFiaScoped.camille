@@ -1,0 +1,13 @@
+context VoiceFiaScoped /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* Grammars are not yet set for this visit, or scoped grammars are listened for. */
+
+constants
+  listening
+  scoped
+
+axioms
+  @phases partition(Phase,{listening},{scoped}) /* Grammars are not yet set for this visit, or scoped grammars are listened for. */
+
+end

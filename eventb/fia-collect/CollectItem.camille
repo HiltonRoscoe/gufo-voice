@@ -1,0 +1,24 @@
+machine CollectItem /* collectItem is enabled only in the earlier phase. */
+
+sees VoiceFiaCollect
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ collecting
+  end
+
+  event collectItem /* A non-block visit ends and process may run. Clause 2.1.6.2.2. */
+  where
+  @grd_phase phase=collecting
+  then
+  @act_phase phase ≔ processing
+  end
+
+end

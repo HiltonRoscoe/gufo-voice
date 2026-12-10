@@ -1,0 +1,13 @@
+context VoiceFiaExit /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* Select is running, or the form has exited. */
+
+constants
+  selecting
+  exited
+
+axioms
+  @phases partition(Phase,{selecting},{exited}) /* Select is running, or the form has exited. */
+
+end

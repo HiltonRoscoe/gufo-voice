@@ -1,0 +1,32 @@
+machine EndSession_flag /* The same guard. closed records the later phase. */
+
+refines EndSession
+
+sees VoiceSessionEnd
+
+variables
+  phase /* Retained from the abstract machine. */
+  closed /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag closed∈BOOL /* The flag is Boolean. */
+  @glue phase=ended⇔closed=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ active
+  @init_flag closed ≔ FALSE
+  end
+
+  event endSession /* The same guard, and record the later phase. */
+  refines endSession
+  where
+  @grd_phase phase=active
+  then
+  @act_phase phase ≔ ended
+  @act_flag closed ≔ TRUE
+  end
+
+end

@@ -1,0 +1,13 @@
+context VoiceFiaUtterance /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* The form is not yet entered, or process may run on a carried utterance. */
+
+constants
+  unentered
+  processing
+
+axioms
+  @phases partition(Phase,{unentered},{processing}) /* The form is not yet entered, or process may run on a carried utterance. */
+
+end

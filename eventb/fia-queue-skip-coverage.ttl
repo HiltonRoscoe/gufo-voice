@@ -1,0 +1,59 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#fia-queue-skip-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "fia-queue-skip"@en ;
+    rdfs:comment "The previous iteration ended in a catch that had no reprompt and the active dialog did not change, so prompts are not queued again."@en .
+
+voice:EventB-fia-queue-skip-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceFiaQueueSkip.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is pending or skipped."@en ;
+    rdfs:label "fia-queue-skip phase"@en .
+
+voice:EventB-fia-queue-skip-skipPrompts a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "SkipPrompts.bum" ;
+    ebcov:rodinElement "skipPrompts" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:action "phase ≔ skipped" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=pending, then phase ≔ skipped. The previous iteration ended in a catch that had no reprompt and the active dialog did not change, so prompts are not queued again."@en ;
+    rdfs:label "fia-queue-skip skipPrompts"@en .
+
+voice:EventB-fia-queue-skip-skipPrompts-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "SkipPrompts_flag.bum" ;
+    ebcov:rodinElement "skipPrompts" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:action "phase ≔ skipped" ;
+    ebcov:action "held ≔ TRUE" ;
+    ebcov:refines "skipPrompts" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=pending, then phase ≔ skipped and held ≔ TRUE."@en ;
+    rdfs:label "fia-queue-skip skipPrompts refinement"@en .
+
+voice:EventB-fia-queue-skip-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "SkipPrompts_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=skipped exactly when held is TRUE."@en ;
+    rdfs:label "fia-queue-skip gluing invariant"@en .
+
+voice:EventB-fia-queue-skip-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "SkipPrompts_flag.bum" ;
+    ebcov:rodinElement "held" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: held records the later phase. It is not a second situation class."@en ;
+    rdfs:label "fia-queue-skip flag"@en .

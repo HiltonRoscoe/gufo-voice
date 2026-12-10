@@ -1,0 +1,24 @@
+machine BeginSession /* beginSession is enabled only in the earlier phase. */
+
+sees VoiceSessionBegin
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ idle
+  end
+
+  event beginSession /* The user starting to interact begins a session. Clause 1.3.2. */
+  where
+  @grd_phase phase=idle
+  then
+  @act_phase phase ≔ active
+  end
+
+end

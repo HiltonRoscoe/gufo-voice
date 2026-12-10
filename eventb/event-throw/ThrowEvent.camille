@@ -1,0 +1,24 @@
+machine ThrowEvent /* throwEvent is enabled only in the earlier phase. */
+
+sees VoiceEventThrow
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ quiet
+  end
+
+  event throwEvent /* A thrown event enables a catch. The throw element and the catch element are not this event. noinput, nomatch, help, a semantic error, error.badfetch, connection.disconnect.hangup, and connection.disconnect.transfer enable this same event and are not its subject. Clause 1.3.5. */
+  where
+  @grd_phase phase=quiet
+  then
+  @act_phase phase ≔ thrown
+  end
+
+end

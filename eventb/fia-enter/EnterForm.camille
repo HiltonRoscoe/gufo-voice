@@ -1,0 +1,24 @@
+machine EnterForm /* enterForm is enabled only in the earlier phase. */
+
+sees VoiceFiaEnter
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ unentered
+  end
+
+  event enterForm /* A form entered without a carried utterance enables select. Clauses 2.1.1 and 2.1.6.1. */
+  where
+  @grd_phase phase=unentered
+  then
+  @act_phase phase ≔ selecting
+  end
+
+end

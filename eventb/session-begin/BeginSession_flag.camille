@@ -1,0 +1,32 @@
+machine BeginSession_flag /* The same guard. started records the later phase. */
+
+refines BeginSession
+
+sees VoiceSessionBegin
+
+variables
+  phase /* Retained from the abstract machine. */
+  started /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag started∈BOOL /* The flag is Boolean. */
+  @glue phase=active⇔started=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ idle
+  @init_flag started ≔ FALSE
+  end
+
+  event beginSession /* The same guard, and record the later phase. */
+  refines beginSession
+  where
+  @grd_phase phase=idle
+  then
+  @act_phase phase ≔ active
+  @act_flag started ≔ TRUE
+  end
+
+end

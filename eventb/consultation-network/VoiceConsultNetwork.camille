@@ -1,0 +1,13 @@
+context VoiceConsultNetwork /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* The consultation attempt is being monitored, or the variable is network busy. */
+
+constants
+  monitoring
+  networkBusy
+
+axioms
+  @phases partition(Phase,{monitoring},{networkBusy}) /* The consultation attempt is being monitored, or the variable is network busy. */
+
+end

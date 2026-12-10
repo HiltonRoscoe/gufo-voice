@@ -1,0 +1,32 @@
+machine EnterForm_flag /* The same guard. entered records the later phase. */
+
+refines EnterForm
+
+sees VoiceFiaEnter
+
+variables
+  phase /* Retained from the abstract machine. */
+  entered /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag entered∈BOOL /* The flag is Boolean. */
+  @glue phase=selecting⇔entered=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ unentered
+  @init_flag entered ≔ FALSE
+  end
+
+  event enterForm /* The same guard, and record the later phase. */
+  refines enterForm
+  where
+  @grd_phase phase=unentered
+  then
+  @act_phase phase ≔ selecting
+  @act_flag entered ≔ TRUE
+  end
+
+end

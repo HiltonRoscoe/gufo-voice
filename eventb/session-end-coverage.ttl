@@ -1,0 +1,59 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#session-end-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "session-end"@en ;
+    rdfs:comment "A session ends when the user, a document, or the interpreter context requests the end."@en .
+
+voice:EventB-session-end-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1203" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceSessionEnd.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is active or ended."@en ;
+    rdfs:label "session-end phase"@en .
+
+voice:EventB-session-end-endSession a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1203" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "EndSession.bum" ;
+    ebcov:rodinElement "endSession" ;
+    ebcov:guard "phase=active" ;
+    ebcov:action "phase ≔ ended" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#Session; carrier: none; class: Transition; claim: phase=active, then phase ≔ ended. A session ends when the user, a document, or the interpreter context requests the end."@en ;
+    rdfs:label "session-end endSession"@en .
+
+voice:EventB-session-end-endSession-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1203" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "EndSession_flag.bum" ;
+    ebcov:rodinElement "endSession" ;
+    ebcov:guard "phase=active" ;
+    ebcov:action "phase ≔ ended" ;
+    ebcov:action "closed ≔ TRUE" ;
+    ebcov:refines "endSession" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#Session; carrier: none; class: Transition; claim: phase=active, then phase ≔ ended and closed ≔ TRUE."@en ;
+    rdfs:label "session-end endSession refinement"@en .
+
+voice:EventB-session-end-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1203" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "EndSession_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#Session; carrier: none; class: Transition; claim: phase=ended exactly when closed is TRUE."@en ;
+    rdfs:label "session-end gluing invariant"@en .
+
+voice:EventB-session-end-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L1203" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "EndSession_flag.bum" ;
+    ebcov:rodinElement "closed" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: closed records the later phase. It is not a second situation class."@en ;
+    rdfs:label "session-end flag"@en .

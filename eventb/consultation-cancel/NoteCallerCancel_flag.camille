@@ -1,0 +1,32 @@
+machine NoteCallerCancel_flag /* The same guard. withdrawn records the later phase. */
+
+refines NoteCallerCancel
+
+sees VoiceConsultCancel
+
+variables
+  phase /* Retained from the abstract machine. */
+  withdrawn /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag withdrawn∈BOOL /* The flag is Boolean. */
+  @glue phase=nearEndDisconnect⇔withdrawn=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ monitoring
+  @init_flag withdrawn ≔ FALSE
+  end
+
+  event noteCallerCancel /* The same guard, and record the later phase. */
+  refines noteCallerCancel
+  where
+  @grd_phase phase=monitoring
+  then
+  @act_phase phase ≔ nearEndDisconnect
+  @act_flag withdrawn ≔ TRUE
+  end
+
+end

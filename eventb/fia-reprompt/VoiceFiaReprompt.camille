@@ -1,0 +1,13 @@
+context VoiceFiaReprompt /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* Reprompt has not been requested, or it has. */
+
+constants
+  clear
+  marked
+
+axioms
+  @phases partition(Phase,{clear},{marked}) /* Reprompt has not been requested, or it has. */
+
+end

@@ -1,0 +1,13 @@
+context VoiceFiaQueue /* Phase is machine state, not a gUFO class. */
+
+sets
+  Phase /* Prompts are not yet queued for this visit, or they are. */
+
+constants
+  pending
+  queued
+
+axioms
+  @phases partition(Phase,{pending},{queued}) /* Prompts are not yet queued for this visit, or they are. */
+
+end

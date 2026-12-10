@@ -1,0 +1,24 @@
+machine NoteNetworkBusy /* noteNetworkBusy is enabled only in the earlier phase. */
+
+sees VoiceConsultNetwork
+
+variables
+  phase /* The phase of this one transition. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is one of the phase constants. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ monitoring
+  end
+
+  event noteNetworkBusy /* A network refusal ends the consultation attempt with that result. Clause 9.1. */
+  where
+  @grd_phase phase=monitoring
+  then
+  @act_phase phase ≔ networkBusy
+  end
+
+end

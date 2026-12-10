@@ -1,0 +1,32 @@
+machine BridgeCall_flag /* The same guard. bridged records the later phase. */
+
+refines BridgeCall
+
+sees VoiceConsultBridge
+
+variables
+  phase /* Retained from the abstract machine. */
+  bridged /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag bridged∈BOOL /* The flag is Boolean. */
+  @glue phase=disconnected⇔bridged=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ monitoring
+  @init_flag bridged ≔ FALSE
+  end
+
+  event bridgeCall /* The same guard, and record the later phase. */
+  refines bridgeCall
+  where
+  @grd_phase phase=monitoring
+  then
+  @act_phase phase ≔ disconnected
+  @act_flag bridged ≔ TRUE
+  end
+
+end

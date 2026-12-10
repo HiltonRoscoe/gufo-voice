@@ -1,0 +1,59 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#consultation-bridge-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "consultation-bridge"@en ;
+    rdfs:comment "The callee answers and the consultation connection is established, so the interpreter disconnects from the session and the platform leaves the audio path."@en .
+
+voice:EventB-consultation-bridge-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceConsultBridge.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is monitoring or disconnected."@en ;
+    rdfs:label "consultation-bridge phase"@en .
+
+voice:EventB-consultation-bridge-bridgeCall a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "BridgeCall.bum" ;
+    ebcov:rodinElement "bridgeCall" ;
+    ebcov:guard "phase=monitoring" ;
+    ebcov:action "phase ≔ disconnected" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=monitoring, then phase ≔ disconnected. The callee answers and the consultation connection is established, so the interpreter disconnects from the session and the platform leaves the audio path."@en ;
+    rdfs:label "consultation-bridge bridgeCall"@en .
+
+voice:EventB-consultation-bridge-bridgeCall-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "BridgeCall_flag.bum" ;
+    ebcov:rodinElement "bridgeCall" ;
+    ebcov:guard "phase=monitoring" ;
+    ebcov:action "phase ≔ disconnected" ;
+    ebcov:action "bridged ≔ TRUE" ;
+    ebcov:refines "bridgeCall" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=monitoring, then phase ≔ disconnected and bridged ≔ TRUE."@en ;
+    rdfs:label "consultation-bridge bridgeCall refinement"@en .
+
+voice:EventB-consultation-bridge-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "BridgeCall_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#ConsultationTransfer; carrier: none; class: Transition; claim: phase=disconnected exactly when bridged is TRUE."@en ;
+    rdfs:label "consultation-bridge gluing invariant"@en .
+
+voice:EventB-consultation-bridge-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "9-1-consultation-transfer" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "BridgeCall_flag.bum" ;
+    ebcov:rodinElement "bridged" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: bridged records the later phase. It is not a second situation class."@en ;
+    rdfs:label "consultation-bridge flag"@en .

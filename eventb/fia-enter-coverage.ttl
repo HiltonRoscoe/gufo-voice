@@ -1,0 +1,74 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+
+# Not part of the reasoned ontology. ontology/voicexml.ttl does not import this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/voice#fia-enter-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "fia-enter"@en ;
+    rdfs:comment "A form entered without an utterance carried from another form is initialized, and the select phase of the main loop is enabled."@en .
+
+voice:EventB-fia-enter-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2116" ;
+    ebcov:clauseNumber "L2526" ;
+    ebcov:clauseNumber "L2533" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "VoiceFiaEnter.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is unentered or selecting."@en ;
+    rdfs:label "fia-enter phase"@en .
+
+voice:EventB-fia-enter-enterForm a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2116" ;
+    ebcov:clauseNumber "L2526" ;
+    ebcov:clauseNumber "L2533" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "EnterForm.bum" ;
+    ebcov:rodinElement "enterForm" ;
+    ebcov:guard "phase=unentered" ;
+    ebcov:action "phase ≔ selecting" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=unentered, then phase ≔ selecting. A form entered without an utterance carried from another form is initialized, and the select phase of the main loop is enabled."@en ;
+    rdfs:label "fia-enter enterForm"@en .
+
+voice:EventB-fia-enter-enterForm-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2116" ;
+    ebcov:clauseNumber "L2526" ;
+    ebcov:clauseNumber "L2533" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "EnterForm_flag.bum" ;
+    ebcov:rodinElement "enterForm" ;
+    ebcov:guard "phase=unentered" ;
+    ebcov:action "phase ≔ selecting" ;
+    ebcov:action "entered ≔ TRUE" ;
+    ebcov:refines "enterForm" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=unentered, then phase ≔ selecting and entered ≔ TRUE."@en ;
+    rdfs:label "fia-enter enterForm refinement"@en .
+
+voice:EventB-fia-enter-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2116" ;
+    ebcov:clauseNumber "L2526" ;
+    ebcov:clauseNumber "L2533" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "EnterForm_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/voice#FormInterpretation; carrier: none; class: Transition; claim: phase=selecting exactly when entered is TRUE."@en ;
+    rdfs:label "fia-enter gluing invariant"@en .
+
+voice:EventB-fia-enter-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "L2116" ;
+    ebcov:clauseNumber "L2526" ;
+    ebcov:clauseNumber "L2533" ;
+    ebcov:clauseNumber "Appendix2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "EnterForm_flag.bum" ;
+    ebcov:rodinElement "entered" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: entered records the later phase. It is not a second situation class."@en ;
+    rdfs:label "fia-enter flag"@en .

@@ -1,0 +1,32 @@
+machine NoteNoanswer_flag /* The same guard. timedOut records the later phase. */
+
+refines NoteNoanswer
+
+sees VoiceConsultNoanswer
+
+variables
+  phase /* Retained from the abstract machine. */
+  timedOut /* The later phase is in force. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Phase /* phase is retained from the abstract machine. */
+  @typing_flag timedOut∈BOOL /* The flag is Boolean. */
+  @glue phase=noanswer⇔timedOut=TRUE /* Gluing invariant. The later phase is exactly the flag. */
+
+events
+  event INITIALISATION /* The machine has not yet taken this step. */
+  then
+  @init_phase phase ≔ monitoring
+  @init_flag timedOut ≔ FALSE
+  end
+
+  event noteNoanswer /* The same guard, and record the later phase. */
+  refines noteNoanswer
+  where
+  @grd_phase phase=monitoring
+  then
+  @act_phase phase ≔ noanswer
+  @act_flag timedOut ≔ TRUE
+  end
+
+end
