@@ -1,0 +1,73 @@
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://hiltonroscoe.com/ns/gufo/voice#> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> , <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-Voice Browser Suite spine"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment """
+        Phase 1 spine for the W3C Voice Browser suite.
+        Tracked edition: VoiceXML 2.1, W3C Recommendation, 19 June 2007.
+        This module imports gUFO and markup only. No domain class is declared.
+        Reference rows are fixed here, before any axiom in a later module.
+        The same rows are in docs/clause-map.md.
+
+        VoiceXML 2.0, 16 March 2004, is the base that VoiceXML 2.1 incorporates.
+        Both are axiomatized in this namespace. 2.1 adds constructs. It does
+        not falsify a 2.0 axiom encoded here. There is no second ontology.
+
+        SSML 1.0, 7 September 2004, is the synthesis edition VoiceXML 2.1 cites.
+        SSML 1.1, 7 September 2010, is the later recommendation of this suite.
+        Elements defined in 1.0 are voice:Ssml10Element. Elements that only
+        1.1 adds are disjoint with that class, so a VoiceXML prompt is not
+        inferred to contain them. The Candidate Recommendation of 18 December
+        2003 is a citation. Its anchors repeat the Recommendation, so that
+        draft is not a second extract.
+
+        SRGS 1.0, 16 March 2004, is the grammar edition VoiceXML 2.1 cites.
+        The grammar element is not the grammar document. The Proposed
+        Recommendation of 18 December 2003 is a citation, not a second extract.
+
+        PLS 1.0, 14 October 2008, and EMMA, 10 February 2009, are languages
+        of this suite. RFC 4267 is the media-type registry axiomatized here.
+
+        XML. VoiceXML 2.1 cites XML 1.0, February 2004. VoiceXML 2.0 cites
+        XML 1.0, 6 October 2000. gUFO-XML models XML 1.0 Fifth Edition,
+        26 November 2008. T2. Not an import. Not a subclass.
+        ontology/alignment.ttl states markup:alignsWith.
+
+        Namespaces. VoiceXML 2.1 cites Namespaces in XML 1.0 (Second Edition),
+        16 August 2006, and points at the undated latest version. VoiceXML 2.0
+        cites Namespaces in XML, January 1999. gUFO-XMLNS models the Third
+        Edition, 8 December 2009. T2. Not an import. Not a subclass.
+
+        DOM Level 2, November 2000. gUFO-DOM models the DOM Standard Review
+        Draft of 15 June 2020. T2. Not an import. No DOM class is declared here.
+
+        ECMA-262, December 1999, is a citation. No ECMAScript class is declared
+        here. The script element is a VoiceXML element.
+
+        RFC 2119, RFC 2388, RFC 2616, RFC 3023, RFC 3987, and XML Base of
+        June 2001 are citations. This ontology does not declare their classes.
+        XDM, the function library, serialization, and the grove are not
+        incorporated, and this spine does not import them.
+
+        Element, attribute, document, and the form-interpretation run stay
+        in this namespace. Publication, formal language, constraint, violation,
+        amends, and alignsWith stay in markup.
+        voice:specQuote is declared for local fidelity checks and must stay unused.
+        The ontology is licensed under CC BY 4.0.
+    """@en .
+
+voice:specQuote a owl:AnnotationProperty ;
+    rdfs:label "specification quotation"@en ;
+    rdfs:comment "Local fidelity annotation. Committed files contain zero triples of this property."@en .
+
+# Shared coverage vocabulary. Declared here so this module is OWL 2 DL.
+# This module does not import https://hiltonroscoe.com/ns/gufo/coverage#.
+cov:clauseNumber a owl:AnnotationProperty .
+dct:license a owl:AnnotationProperty .

@@ -1,0 +1,5229 @@
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://hiltonroscoe.com/ns/gufo/voice#clauses> a owl:Ontology ;
+    dc:title "Voice Browser clause manifest"@en ;
+    rdfs:comment "Leaf-clause enumeration. Clause numbers are the extractor section ids. A shared anchor across two pinned editions is one leaf. Not part of the reasoned ontology."@en .
+
+voice:Clause-s0-1 a cov:Clause ;
+    cov:clauseNumber "s0" ;
+    cov:clauseTitle "EMMA: Extensible MultiModal Annotation" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-w3c-recommendation-10-february-2009-2 a cov:Clause ;
+    cov:clauseNumber "w3c-recommendation-10-february-2009" ;
+    cov:clauseTitle "W3C Recommendation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-abstract-3 a cov:Clause ;
+    cov:clauseNumber "abstract" ;
+    cov:clauseTitle "Abstract" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-status-4 a cov:Clause ;
+    cov:clauseNumber "status" ;
+    cov:clauseTitle "Status of this Document" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-conv-5 a cov:Clause ;
+    cov:clauseNumber "conv" ;
+    cov:clauseTitle "Conventions of this Document" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-toc-6 a cov:Clause ;
+    cov:clauseNumber "toc" ;
+    cov:clauseTitle "Table of Contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s1-7 a cov:Clause ;
+    cov:clauseNumber "s1" ;
+    cov:clauseTitle "1. Introduction" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s1-1-8 a cov:Clause ;
+    cov:clauseNumber "s1.1" ;
+    cov:clauseTitle "1.1 Uses of EMMA" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s1-2-9 a cov:Clause ;
+    cov:clauseNumber "s1.2" ;
+    cov:clauseTitle "1.2 Terminology" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s2-10 a cov:Clause ;
+    cov:clauseNumber "s2" ;
+    cov:clauseTitle "2. Structure of EMMA documents" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s2-1-11 a cov:Clause ;
+    cov:clauseNumber "s2.1" ;
+    cov:clauseTitle "2. 1 Data model" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s2-2-12 a cov:Clause ;
+    cov:clauseNumber "s2.2" ;
+    cov:clauseTitle "2. 2 EMMA namespace prefixes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s3-13 a cov:Clause ;
+    cov:clauseNumber "s3" ;
+    cov:clauseTitle "3. EMMA structural elements" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s3-1-14 a cov:Clause ;
+    cov:clauseNumber "s3.1" ;
+    cov:clauseTitle "3.1 Root element: emma:emma" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s3-2-15 a cov:Clause ;
+    cov:clauseNumber "s3.2" ;
+    cov:clauseTitle "3.2 Interpretation element:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s3-3-16 a cov:Clause ;
+    cov:clauseNumber "s3.3" ;
+    cov:clauseTitle "3.3 Container elements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s3-3-1-17 a cov:Clause ;
+    cov:clauseNumber "s3.3.1" ;
+    cov:clauseTitle "3.3.1 emma:one-of element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s3-3-2-18 a cov:Clause ;
+    cov:clauseNumber "s3.3.2" ;
+    cov:clauseTitle "3.3.2 emma:group element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s3-3-2-1-19 a cov:Clause ;
+    cov:clauseNumber "s3.3.2.1" ;
+    cov:clauseTitle "3.3.2.1 Indirect grouping criteria:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s3.3.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s3-3-3-20 a cov:Clause ;
+    cov:clauseNumber "s3.3.3" ;
+    cov:clauseTitle "3.3.3 emma:sequence element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s3-4-21 a cov:Clause ;
+    cov:clauseNumber "s3.4" ;
+    cov:clauseTitle "3.4 Lattice element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s3-4-1-22 a cov:Clause ;
+    cov:clauseNumber "s3.4.1" ;
+    cov:clauseTitle "3.4.1 Lattice markup: emma:lattice ," ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s3.4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s3-4-2-23 a cov:Clause ;
+    cov:clauseNumber "s3.4.2" ;
+    cov:clauseTitle "3.4.2 Annotations on lattices" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s3.4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s3-4-3-24 a cov:Clause ;
+    cov:clauseNumber "s3.4.3" ;
+    cov:clauseTitle "3.4.3 Relative timestamps on lattices" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s3.4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s3-5-25 a cov:Clause ;
+    cov:clauseNumber "s3.5" ;
+    cov:clauseTitle "3.5 Literal semantics: emma:literal" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-26 a cov:Clause ;
+    cov:clauseNumber "s4" ;
+    cov:clauseTitle "4. EMMA annotations" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-1-27 a cov:Clause ;
+    cov:clauseNumber "s4.1" ;
+    cov:clauseTitle "4.1 EMMA annotation elements" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-1-1-28 a cov:Clause ;
+    cov:clauseNumber "s4.1.1" ;
+    cov:clauseTitle "4.1.1 Data model: emma:model" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-1-2-29 a cov:Clause ;
+    cov:clauseNumber "s4.1.2" ;
+    cov:clauseTitle "4.1.2 Interpretation derivation:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-1-3-30 a cov:Clause ;
+    cov:clauseNumber "s4.1.3" ;
+    cov:clauseTitle "4.1.3 Reference to grammar used:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-1-4-31 a cov:Clause ;
+    cov:clauseNumber "s4.1.4" ;
+    cov:clauseTitle "4.1.4 Extensibility to application/vendor specific" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-1-5-32 a cov:Clause ;
+    cov:clauseNumber "s4.1.5" ;
+    cov:clauseTitle "4.1.5 Endpoint reference:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-33 a cov:Clause ;
+    cov:clauseNumber "s4.2" ;
+    cov:clauseTitle "4.2 EMMA annotation attributes" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-1-34 a cov:Clause ;
+    cov:clauseNumber "s4.2.1" ;
+    cov:clauseTitle "4.2.1 Tokens of input: emma:tokens" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-2-35 a cov:Clause ;
+    cov:clauseNumber "s4.2.2" ;
+    cov:clauseTitle "4.2.2 Reference to processing:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-3-36 a cov:Clause ;
+    cov:clauseNumber "s4.2.3" ;
+    cov:clauseTitle "4.2.3 Lack of input: emma:no-input" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-4-37 a cov:Clause ;
+    cov:clauseNumber "s4.2.4" ;
+    cov:clauseTitle "4.2.4 Uninterpreted input:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-5-38 a cov:Clause ;
+    cov:clauseNumber "s4.2.5" ;
+    cov:clauseTitle "4.2.5 Human language of input:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-6-39 a cov:Clause ;
+    cov:clauseNumber "s4.2.6" ;
+    cov:clauseTitle "4.2.6 Reference to signal: emma:signal" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-7-40 a cov:Clause ;
+    cov:clauseNumber "s4.2.7" ;
+    cov:clauseTitle "4.2.7 Media type: emma:media-type" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-8-41 a cov:Clause ;
+    cov:clauseNumber "s4.2.8" ;
+    cov:clauseTitle "4.2.8 Confidence scores:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-9-42 a cov:Clause ;
+    cov:clauseNumber "s4.2.9" ;
+    cov:clauseTitle "4.2.9 Input source: emma:source" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-10-43 a cov:Clause ;
+    cov:clauseNumber "s4.2.10" ;
+    cov:clauseTitle "4.2.10 Timestamps" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-10-1-44 a cov:Clause ;
+    cov:clauseNumber "s4.2.10.1" ;
+    cov:clauseTitle "4.2.10.1 Absolute timestamps:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2.10" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-10-2-45 a cov:Clause ;
+    cov:clauseNumber "s4.2.10.2" ;
+    cov:clauseTitle "4.2.10.2 Relative timestamps:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2.10" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-10-3-46 a cov:Clause ;
+    cov:clauseNumber "s4.2.10.3" ;
+    cov:clauseTitle "4.2.10.3 Duration of input:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2.10" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-10-4-47 a cov:Clause ;
+    cov:clauseNumber "s4.2.10.4" ;
+    cov:clauseTitle "4.2.10.4 Composite Input and Relative" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2.10" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-11-48 a cov:Clause ;
+    cov:clauseNumber "s4.2.11" ;
+    cov:clauseTitle "4.2.11 Medium, mode, and function of user inputs:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-12-49 a cov:Clause ;
+    cov:clauseNumber "s4.2.12" ;
+    cov:clauseTitle "4.2.12 Composite multimodality:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-13-50 a cov:Clause ;
+    cov:clauseNumber "s4.2.13" ;
+    cov:clauseTitle "4.2.13 Cost: emma:cost attribute" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-14-51 a cov:Clause ;
+    cov:clauseNumber "s4.2.14" ;
+    cov:clauseTitle "4.2.14 Endpoint properties:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-15-52 a cov:Clause ;
+    cov:clauseNumber "s4.2.15" ;
+    cov:clauseTitle "4.2.15 Reference to emma:grammar" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-16-53 a cov:Clause ;
+    cov:clauseNumber "s4.2.16" ;
+    cov:clauseTitle "4.2.16 Reference to emma:model" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-2-17-54 a cov:Clause ;
+    cov:clauseNumber "s4.2.17" ;
+    cov:clauseTitle "4.2.17 Dialog turns: emma:dialog-turn" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s4-3-55 a cov:Clause ;
+    cov:clauseNumber "s4.3" ;
+    cov:clauseTitle "4.3 Scope of EMMA annotations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s5-56 a cov:Clause ;
+    cov:clauseNumber "s5" ;
+    cov:clauseTitle "5. Conformance" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s5-1-57 a cov:Clause ;
+    cov:clauseNumber "s5.1" ;
+    cov:clauseTitle "5.1 Conforming EMMA Documents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s5-2-58 a cov:Clause ;
+    cov:clauseNumber "s5.2" ;
+    cov:clauseTitle "5.2 Using EMMA with other Namespaces" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s5-3-59 a cov:Clause ;
+    cov:clauseNumber "s5.3" ;
+    cov:clauseTitle "5.3 Conforming EMMA Processors" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-appendices-60 a cov:Clause ;
+    cov:clauseNumber "appendices" ;
+    cov:clauseTitle "Appendices" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-appA-61 a cov:Clause ;
+    cov:clauseNumber "appA" ;
+    cov:clauseTitle "Appendix A. XML and RELAX NG" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-appB-62 a cov:Clause ;
+    cov:clauseNumber "appB" ;
+    cov:clauseTitle "Appendix B. MIME type" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-media-type-registration-63 a cov:Clause ;
+    cov:clauseNumber "media-type-registration" ;
+    cov:clauseTitle "B.1 Registration of MIME media" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent appB" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-appC-64 a cov:Clause ;
+    cov:clauseNumber "appC" ;
+    cov:clauseTitle "Appendix C. emma:hook and SRGS" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-appD-65 a cov:Clause ;
+    cov:clauseNumber "appD" ;
+    cov:clauseTitle "Appendix D. EMMA event interface" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-appE-66 a cov:Clause ;
+    cov:clauseNumber "appE" ;
+    cov:clauseTitle "Appendix E. References" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-appE1-67 a cov:Clause ;
+    cov:clauseNumber "appE1" ;
+    cov:clauseTitle "E.1 Normative references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent appE" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-appE2-68 a cov:Clause ;
+    cov:clauseNumber "appE2" ;
+    cov:clauseTitle "E.2 Informative references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent appE" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-appF-69 a cov:Clause ;
+    cov:clauseNumber "appF" ;
+    cov:clauseTitle "Appendix F. Changes since last draft" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-appG-70 a cov:Clause ;
+    cov:clauseNumber "appG" ;
+    cov:clauseTitle "Appendix G. Acknowledgements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P6" ;
+    rdfs:comment "parent s0" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-name-71 a cov:Clause ;
+    cov:clauseNumber "name" ;
+    cov:clauseTitle "Pronunciation Lexicon Specification (PLS) Version 1.0" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-date-72 a cov:Clause ;
+    cov:clauseNumber "date" ;
+    cov:clauseTitle "W3C Recommendation 14 October 2008" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Status-73 a cov:Clause ;
+    cov:clauseNumber "Status" ;
+    cov:clauseTitle "Status of this Document" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-contents-74 a cov:Clause ;
+    cov:clauseNumber "contents" ;
+    cov:clauseTitle "Table of Contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S1-75 a cov:Clause ;
+    cov:clauseNumber "S1" ;
+    cov:clauseTitle "1. Introduction to Pronunciation Lexicon Specification" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S1-1-76 a cov:Clause ;
+    cov:clauseNumber "S1.1" ;
+    cov:clauseTitle "1.1. How TTS Uses PLS" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S1-1-0-77 a cov:Clause ;
+    cov:clauseNumber "S1.1.0" ;
+    cov:clauseTitle "Informative Note:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S1.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S1-2-78 a cov:Clause ;
+    cov:clauseNumber "S1.2" ;
+    cov:clauseTitle "1.2. How ASR Uses PLS" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S1-3-79 a cov:Clause ;
+    cov:clauseNumber "S1.3" ;
+    cov:clauseTitle "1.3. How VoiceXML Applications Use PLS" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S1-4-80 a cov:Clause ;
+    cov:clauseNumber "S1.4" ;
+    cov:clauseTitle "1.4. What PLS does not Support" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S1-5-81 a cov:Clause ;
+    cov:clauseNumber "S1.5" ;
+    cov:clauseTitle "1.5. Glossary of Terms" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-term-uri-82 a cov:Clause ;
+    cov:clauseNumber "term-uri" ;
+    cov:clauseTitle "2. Pronunciation Alphabets" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S2-0-83 a cov:Clause ;
+    cov:clauseNumber "S2.0" ;
+    cov:clauseTitle "Informative Note:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent term-uri" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S2-1-84 a cov:Clause ;
+    cov:clauseNumber "S2.1" ;
+    cov:clauseTitle "Informative Note:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent term-uri" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S2-2-85 a cov:Clause ;
+    cov:clauseNumber "S2.2" ;
+    cov:clauseTitle "Informative Note:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent term-uri" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S3-86 a cov:Clause ;
+    cov:clauseNumber "S3" ;
+    cov:clauseTitle "3. PLS Documents" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S3-1-87 a cov:Clause ;
+    cov:clauseNumber "S3.1" ;
+    cov:clauseTitle "3.1 Document Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S3-2-88 a cov:Clause ;
+    cov:clauseNumber "S3.2" ;
+    cov:clauseTitle "3.2 Conformance" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S3-2-1-89 a cov:Clause ;
+    cov:clauseNumber "S3.2.1" ;
+    cov:clauseTitle "3.2.1 Conforming Pronunciation Lexicon Specification Documents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S3-2-2-90 a cov:Clause ;
+    cov:clauseNumber "S3.2.2" ;
+    cov:clauseTitle "3.2.2 Using PLS with other Namespaces" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S3-2-3-91 a cov:Clause ;
+    cov:clauseNumber "S3.2.3" ;
+    cov:clauseTitle "3.2.3 Conforming Pronunciation Lexicon Specification Processors" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-92 a cov:Clause ;
+    cov:clauseNumber "S4" ;
+    cov:clauseTitle "4. Pronunciation Lexicon Markup Language Definition" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-1-93 a cov:Clause ;
+    cov:clauseNumber "S4.1" ;
+    cov:clauseTitle "4.1 <lexicon> Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-1-0-0-94 a cov:Clause ;
+    cov:clauseNumber "S4.1.0.0" ;
+    cov:clauseTitle "Informative Note:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-1-1-95 a cov:Clause ;
+    cov:clauseNumber "S4.1.1" ;
+    cov:clauseTitle "Example:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-2-96 a cov:Clause ;
+    cov:clauseNumber "S4.2" ;
+    cov:clauseTitle "4.2 <meta> Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-2-0-97 a cov:Clause ;
+    cov:clauseNumber "S4.2.0" ;
+    cov:clauseTitle "Informative Note:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-2-1-98 a cov:Clause ;
+    cov:clauseNumber "S4.2.1" ;
+    cov:clauseTitle "Example:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-3-99 a cov:Clause ;
+    cov:clauseNumber "S4.3" ;
+    cov:clauseTitle "4.3 <metadata> Element" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-3-1-100 a cov:Clause ;
+    cov:clauseNumber "S4.3.1" ;
+    cov:clauseTitle "Example:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-4-101 a cov:Clause ;
+    cov:clauseNumber "S4.4" ;
+    cov:clauseTitle "4.4 <lexeme> Element" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-4-1-102 a cov:Clause ;
+    cov:clauseNumber "S4.4.1" ;
+    cov:clauseTitle "Example:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-4-2-103 a cov:Clause ;
+    cov:clauseNumber "S4.4.2" ;
+    cov:clauseTitle "Informative Note:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-5-104 a cov:Clause ;
+    cov:clauseNumber "S4.5" ;
+    cov:clauseTitle "4.5 <grapheme> Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-5-1-105 a cov:Clause ;
+    cov:clauseNumber "S4.5.1" ;
+    cov:clauseTitle "Examples:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-6-106 a cov:Clause ;
+    cov:clauseNumber "S4.6" ;
+    cov:clauseTitle "4.6 <phoneme> Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-6-1-107 a cov:Clause ;
+    cov:clauseNumber "S4.6.1" ;
+    cov:clauseTitle "Examples:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-7-108 a cov:Clause ;
+    cov:clauseNumber "S4.7" ;
+    cov:clauseTitle "4.7 <alias> Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-7-1-109 a cov:Clause ;
+    cov:clauseNumber "S4.7.1" ;
+    cov:clauseTitle "Examples:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.7" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-8-110 a cov:Clause ;
+    cov:clauseNumber "S4.8" ;
+    cov:clauseTitle "4.8 <example> Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-8-1-111 a cov:Clause ;
+    cov:clauseNumber "S4.8.1" ;
+    cov:clauseTitle "Example:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.8" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-9-112 a cov:Clause ;
+    cov:clauseNumber "S4.9" ;
+    cov:clauseTitle "4.9 Multiple Pronunciations for ASR and TTS" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-9-1-113 a cov:Clause ;
+    cov:clauseNumber "S4.9.1" ;
+    cov:clauseTitle "4.9.1 Multiple Pronunciations for ASR" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-9-2-114 a cov:Clause ;
+    cov:clauseNumber "S4.9.2" ;
+    cov:clauseTitle "4.9.2 Multiple Pronunciations for TTS" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-9-3-115 a cov:Clause ;
+    cov:clauseNumber "S4.9.3" ;
+    cov:clauseTitle "4.9.3 Examples of Multiple Pronunciations" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-9-3ex1-116 a cov:Clause ;
+    cov:clauseNumber "S4.9.3ex1" ;
+    cov:clauseTitle "Example 1:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.9.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-9-3ex2-117 a cov:Clause ;
+    cov:clauseNumber "S4.9.3ex2" ;
+    cov:clauseTitle "Example 2:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.9.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-9-3ex3-118 a cov:Clause ;
+    cov:clauseNumber "S4.9.3ex3" ;
+    cov:clauseTitle "Example 3:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.9.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-9-3ex4-119 a cov:Clause ;
+    cov:clauseNumber "S4.9.3ex4" ;
+    cov:clauseTitle "Example 4:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.9.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-9-3ex5-120 a cov:Clause ;
+    cov:clauseNumber "S4.9.3ex5" ;
+    cov:clauseTitle "Example 5:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.9.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-9-3ex6-121 a cov:Clause ;
+    cov:clauseNumber "S4.9.3ex6" ;
+    cov:clauseTitle "Example 6:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.9.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-9-3ex7-122 a cov:Clause ;
+    cov:clauseNumber "S4.9.3ex7" ;
+    cov:clauseTitle "Example 7:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.9.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-9-3ex8-123 a cov:Clause ;
+    cov:clauseNumber "S4.9.3ex8" ;
+    cov:clauseTitle "Example 8:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.9.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S4-9-3ex9-124 a cov:Clause ;
+    cov:clauseNumber "S4.9.3ex9" ;
+    cov:clauseTitle "Example 9:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S4.9.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S5-125 a cov:Clause ;
+    cov:clauseNumber "S5" ;
+    cov:clauseTitle "5. Examples" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S5-1-126 a cov:Clause ;
+    cov:clauseNumber "S5.1" ;
+    cov:clauseTitle "5.1 Simple Case" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S5-2-127 a cov:Clause ;
+    cov:clauseNumber "S5.2" ;
+    cov:clauseTitle "5.2 Multiple pronunciations for the same orthography" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S5-3-128 a cov:Clause ;
+    cov:clauseNumber "S5.3" ;
+    cov:clauseTitle "5.3 Multiple orthographies" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S5-4-129 a cov:Clause ;
+    cov:clauseNumber "S5.4" ;
+    cov:clauseTitle "5.4 Homophones" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S5-5-130 a cov:Clause ;
+    cov:clauseNumber "S5.5" ;
+    cov:clauseTitle "5.5 Homographs" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S5-6-131 a cov:Clause ;
+    cov:clauseNumber "S5.6" ;
+    cov:clauseTitle "5.6 Pronunciation by Orthography (Acronyms, Abbreviations, etc.)" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S6-132 a cov:Clause ;
+    cov:clauseNumber "S6" ;
+    cov:clauseTitle "6. References" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S6-1-133 a cov:Clause ;
+    cov:clauseNumber "S6.1" ;
+    cov:clauseTitle "6.1 Normative References" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S6-2-134 a cov:Clause ;
+    cov:clauseNumber "S6.2" ;
+    cov:clauseTitle "6.2 Informative References" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent S6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S7-135 a cov:Clause ;
+    cov:clauseNumber "S7" ;
+    cov:clauseTitle "7. Contributors and Acknowledgements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppA-136 a cov:Clause ;
+    cov:clauseNumber "AppA" ;
+    cov:clauseTitle "Appendix A - Schema for Pronunciation Lexicon Specification" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppB-137 a cov:Clause ;
+    cov:clauseNumber "AppB" ;
+    cov:clauseTitle "Appendix B - MIME Type and File Suffix" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppC-138 a cov:Clause ;
+    cov:clauseNumber "AppC" ;
+    cov:clauseTitle "Appendix C - Issues in Retrieving Lexical Content" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppC-1-139 a cov:Clause ;
+    cov:clauseNumber "AppC.1" ;
+    cov:clauseTitle "Example:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent AppC" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppD-140 a cov:Clause ;
+    cov:clauseNumber "AppD" ;
+    cov:clauseTitle "Appendix D - Changes" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent name" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppD-5-141 a cov:Clause ;
+    cov:clauseNumber "AppD.5" ;
+    cov:clauseTitle "Changes in this document:" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent AppD" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppD-4-142 a cov:Clause ;
+    cov:clauseNumber "AppD.4" ;
+    cov:clauseTitle "Changes in the Proposed Recommendation (18 August 2008):" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent AppD" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppD-3-143 a cov:Clause ;
+    cov:clauseNumber "AppD.3" ;
+    cov:clauseTitle "Changes in the Candidate Recommendation (12 December 2007):" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent AppD" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppD-2-144 a cov:Clause ;
+    cov:clauseNumber "AppD.2" ;
+    cov:clauseTitle "Changes in the second Last Call Working Draft (26 October 2006):" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent AppD" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppD-1-145 a cov:Clause ;
+    cov:clauseNumber "AppD.1" ;
+    cov:clauseTitle "Changes in the first Last Call Working Draft (31 January 2006):" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:comment "parent AppD" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-title-146 a cov:Clause ;
+    cov:clauseNumber "title" ;
+    cov:clauseTitle "Speech Recognition Grammar Specification Version 1.0" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-pub-date-147 a cov:Clause ;
+    cov:clauseNumber "pub-date" ;
+    cov:clauseTitle "W3C Recommendation 16 March 2004" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id1-148 a cov:Clause ;
+    cov:clauseNumber "id1" ;
+    cov:clauseTitle "Abstract" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id2-149 a cov:Clause ;
+    cov:clauseNumber "id2" ;
+    cov:clauseTitle "Status of this Document" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S0-150 a cov:Clause ;
+    cov:clauseNumber "id-S0" ;
+    cov:clauseTitle "Table of Contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S1-151 a cov:Clause ;
+    cov:clauseNumber "id-S1" ;
+    cov:clauseTitle "1. Introduction" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S1-1-152 a cov:Clause ;
+    cov:clauseNumber "id-S1.1" ;
+    cov:clauseTitle "1.1 Grammar Processors and User Agents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S1-2-153 a cov:Clause ;
+    cov:clauseNumber "id-S1.2" ;
+    cov:clauseTitle "1.2 Scope" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S1-3-154 a cov:Clause ;
+    cov:clauseNumber "id-S1.3" ;
+    cov:clauseTitle "1.3 Grammar Conversions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S1-4-155 a cov:Clause ;
+    cov:clauseNumber "id-S1.4" ;
+    cov:clauseTitle "1.4 Semantic Interpretation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S1-5-156 a cov:Clause ;
+    cov:clauseNumber "id-S1.5" ;
+    cov:clauseTitle "1.5 Embedded Grammars" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S1-6-157 a cov:Clause ;
+    cov:clauseNumber "id-S1.6" ;
+    cov:clauseTitle "1.6 Terminology" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-158 a cov:Clause ;
+    cov:clauseNumber "id-S2" ;
+    cov:clauseTitle "2. Rule Expansions" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-1-159 a cov:Clause ;
+    cov:clauseNumber "id-S2.1" ;
+    cov:clauseTitle "2.1 Tokens" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-1-abnf-160 a cov:Clause ;
+    cov:clauseNumber "id-S2.1-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-1-xml-161 a cov:Clause ;
+    cov:clauseNumber "id-S2.1-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-2-162 a cov:Clause ;
+    cov:clauseNumber "id-S2.2" ;
+    cov:clauseTitle "2.2 Rule Reference" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-1-1-163 a cov:Clause ;
+    cov:clauseNumber "id-S2.1.1" ;
+    cov:clauseTitle "2.2.1 Local References" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-1-1-abnf-164 a cov:Clause ;
+    cov:clauseNumber "id-S2.1.1-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-1-1-xml-165 a cov:Clause ;
+    cov:clauseNumber "id-S2.1.1-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-2-2-166 a cov:Clause ;
+    cov:clauseNumber "id-S2.2.2" ;
+    cov:clauseTitle "2.2.2 External Reference by URI" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-2-2-abnf-167 a cov:Clause ;
+    cov:clauseNumber "id-S2.2.2-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-2-2-xml-168 a cov:Clause ;
+    cov:clauseNumber "id-S2.2.2-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-2-3-169 a cov:Clause ;
+    cov:clauseNumber "id-S2.2.3" ;
+    cov:clauseTitle "2.2.3 Special Rules" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-2-4-170 a cov:Clause ;
+    cov:clauseNumber "id-S2.2.4" ;
+    cov:clauseTitle "2.2.4 Referencing N-gram Documents (Informative)" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-2-4-abnf-171 a cov:Clause ;
+    cov:clauseNumber "id-S2.2.4-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-2-4-xml-172 a cov:Clause ;
+    cov:clauseNumber "id-S2.2.4-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-3-173 a cov:Clause ;
+    cov:clauseNumber "id-S2.3" ;
+    cov:clauseTitle "2.3 Sequences and Encapsulation" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-3-abnf-174 a cov:Clause ;
+    cov:clauseNumber "id-S2.3-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-special-cases-175 a cov:Clause ;
+    cov:clauseNumber "special-cases" ;
+    cov:clauseTitle "Special cases" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.3-abnf" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-3-xml-176 a cov:Clause ;
+    cov:clauseNumber "id-S2.3-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-4-177 a cov:Clause ;
+    cov:clauseNumber "id-S2.4" ;
+    cov:clauseTitle "2.4 Alternatives" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-4-1-178 a cov:Clause ;
+    cov:clauseNumber "id-S2.4.1" ;
+    cov:clauseTitle "2.4.1 Weights" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-4-abnf-179 a cov:Clause ;
+    cov:clauseNumber "id-S2.4-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-4-xml-180 a cov:Clause ;
+    cov:clauseNumber "id-S2.4-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-5-181 a cov:Clause ;
+    cov:clauseNumber "id-S2.5" ;
+    cov:clauseTitle "2.5 Repeats" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-common-repeats-182 a cov:Clause ;
+    cov:clauseNumber "common-repeats" ;
+    cov:clauseTitle "Common Repeats" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-5-1-183 a cov:Clause ;
+    cov:clauseNumber "id-S2.5.1" ;
+    cov:clauseTitle "2.5.1 Repeat Probabilities" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-5-abnf-184 a cov:Clause ;
+    cov:clauseNumber "id-S2.5-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-5-xml-185 a cov:Clause ;
+    cov:clauseNumber "id-S2.5-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-6-186 a cov:Clause ;
+    cov:clauseNumber "id-S2.6" ;
+    cov:clauseTitle "2.6 Tags" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-6-abnf-187 a cov:Clause ;
+    cov:clauseNumber "id-S2.6-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-6-xml-188 a cov:Clause ;
+    cov:clauseNumber "id-S2.6-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-7-189 a cov:Clause ;
+    cov:clauseNumber "id-S2.7" ;
+    cov:clauseTitle "2.7 Language" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-7-abnf-190 a cov:Clause ;
+    cov:clauseNumber "id-S2.7-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.7" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-7-xml-191 a cov:Clause ;
+    cov:clauseNumber "id-S2.7-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.7" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-8-192 a cov:Clause ;
+    cov:clauseNumber "id-S2.8" ;
+    cov:clauseTitle "2.8 Precedence" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-8-abnf-193 a cov:Clause ;
+    cov:clauseNumber "id-S2.8-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.8" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S2-8-xml-194 a cov:Clause ;
+    cov:clauseNumber "id-S2.8-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S2.8" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S3-195 a cov:Clause ;
+    cov:clauseNumber "id-S3" ;
+    cov:clauseTitle "3. Rule Definitions" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S3-1-196 a cov:Clause ;
+    cov:clauseNumber "id-S3.1" ;
+    cov:clauseTitle "3.1 Basic Rule Definition" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S3-1-abnf-197 a cov:Clause ;
+    cov:clauseNumber "id-S3.1-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S3-1-xml-198 a cov:Clause ;
+    cov:clauseNumber "id-S3.1-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-command-199 a cov:Clause ;
+    cov:clauseNumber "command" ;
+    cov:clauseTitle "Special Cases" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S3.1-xml" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S3-2-200 a cov:Clause ;
+    cov:clauseNumber "id-S3.2" ;
+    cov:clauseTitle "3.2 Scoping of Rule Definitions" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S3-2-abnf-201 a cov:Clause ;
+    cov:clauseNumber "id-S3.2-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S3.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S3-2-xml-202 a cov:Clause ;
+    cov:clauseNumber "id-S3.2-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S3.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S3-3-203 a cov:Clause ;
+    cov:clauseNumber "id-S3.3" ;
+    cov:clauseTitle "3.3 Example Phrases" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S3-3-abnf-204 a cov:Clause ;
+    cov:clauseNumber "id-S3.3-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S3.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S3-3-xml-205 a cov:Clause ;
+    cov:clauseNumber "id-S3.3-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S3.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-206 a cov:Clause ;
+    cov:clauseNumber "id-S4" ;
+    cov:clauseTitle "4. Grammar Documents" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-1-207 a cov:Clause ;
+    cov:clauseNumber "id-S4.1" ;
+    cov:clauseTitle "4.1 Grammar Header Declarations" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-1-abnf-208 a cov:Clause ;
+    cov:clauseNumber "id-S4.1-abnf" ;
+    cov:clauseTitle "ABNF Form: Header Summary" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-1-xml-209 a cov:Clause ;
+    cov:clauseNumber "id-S4.1-xml" ;
+    cov:clauseTitle "XML Form: Header Summary" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-2-210 a cov:Clause ;
+    cov:clauseNumber "id-S4.2" ;
+    cov:clauseTitle "4.2 ABNF Self-Identifying Header" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-3-211 a cov:Clause ;
+    cov:clauseNumber "id-S4.3" ;
+    cov:clauseTitle "4.3 XML Form Prolog and Root Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-4-212 a cov:Clause ;
+    cov:clauseNumber "id-S4.4" ;
+    cov:clauseTitle "4.4 Character Encoding" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-4-abnf-213 a cov:Clause ;
+    cov:clauseNumber "id-S4.4-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-4-xml-214 a cov:Clause ;
+    cov:clauseNumber "id-S4.4-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-5-215 a cov:Clause ;
+    cov:clauseNumber "id-S4.5" ;
+    cov:clauseTitle "4.5 Language" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-5-abnf-216 a cov:Clause ;
+    cov:clauseNumber "id-S4.5-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-5-xml-217 a cov:Clause ;
+    cov:clauseNumber "id-S4.5-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-6-218 a cov:Clause ;
+    cov:clauseNumber "id-S4.6" ;
+    cov:clauseTitle "4.6 Grammar Mode" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-6-abnf-219 a cov:Clause ;
+    cov:clauseNumber "id-S4.6-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-6-xml-220 a cov:Clause ;
+    cov:clauseNumber "id-S4.6-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-7-221 a cov:Clause ;
+    cov:clauseNumber "id-S4.7" ;
+    cov:clauseTitle "4.7 Root Rule" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-7-abnf-222 a cov:Clause ;
+    cov:clauseNumber "id-S4.7-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.7" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-7-xml-223 a cov:Clause ;
+    cov:clauseNumber "id-S4.7-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.7" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-8-224 a cov:Clause ;
+    cov:clauseNumber "id-S4.8" ;
+    cov:clauseTitle "4.8 Tag Format" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-8-abnf-225 a cov:Clause ;
+    cov:clauseNumber "id-S4.8-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.8" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-8-xml-226 a cov:Clause ;
+    cov:clauseNumber "id-S4.8-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.8" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-9-227 a cov:Clause ;
+    cov:clauseNumber "id-S4.9" ;
+    cov:clauseTitle "4.9 Base URI" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-9-abnf-228 a cov:Clause ;
+    cov:clauseNumber "id-S4.9-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent id-S4.9" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-9-xml-229 a cov:Clause ;
+    cov:clauseNumber "id-S4.9-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.9" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-9-1-abnf-230 a cov:Clause ;
+    cov:clauseNumber "id-S4.9.1-abnf" ;
+    cov:clauseTitle "4.9.1 Resolving Relative URIs" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.9" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-10-231 a cov:Clause ;
+    cov:clauseNumber "id-S4.10" ;
+    cov:clauseTitle "4.10 Pronunciation Lexicon" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-10-abnf-232 a cov:Clause ;
+    cov:clauseNumber "id-S4.10-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.10" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-10-xml-233 a cov:Clause ;
+    cov:clauseNumber "id-S4.10-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.10" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-11-234 a cov:Clause ;
+    cov:clauseNumber "id-S4.11" ;
+    cov:clauseTitle "4.11 Meta Data" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-11-1-235 a cov:Clause ;
+    cov:clauseNumber "id-S4.11.1" ;
+    cov:clauseTitle "4.11.1 Meta and HTTP-Equiv" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.11" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-11-1-abnf-236 a cov:Clause ;
+    cov:clauseNumber "id-S4.11.1-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.11" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-11-1-xml-237 a cov:Clause ;
+    cov:clauseNumber "id-S4.11.1-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.11" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-11-2-238 a cov:Clause ;
+    cov:clauseNumber "id-S4.11.2" ;
+    cov:clauseTitle "4.11.2 XML Metadata (XML Only)" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.11" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-11-2-xml-239 a cov:Clause ;
+    cov:clauseNumber "id-S4.11.2-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.11" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-12-240 a cov:Clause ;
+    cov:clauseNumber "id-S4.12" ;
+    cov:clauseTitle "4.12 Tag" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-12-abnf-241 a cov:Clause ;
+    cov:clauseNumber "id-S4.12-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.12" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-12-xml-242 a cov:Clause ;
+    cov:clauseNumber "id-S4.12-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.12" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-13-243 a cov:Clause ;
+    cov:clauseNumber "id-S4.13" ;
+    cov:clauseTitle "4.13 Comments" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-13-abnf-244 a cov:Clause ;
+    cov:clauseNumber "id-S4.13-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.13" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-13-xml-245 a cov:Clause ;
+    cov:clauseNumber "id-S4.13-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4.13" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-14-246 a cov:Clause ;
+    cov:clauseNumber "id-S4.14" ;
+    cov:clauseTitle "4.14 Grammar Fetching" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S4-15-247 a cov:Clause ;
+    cov:clauseNumber "id-S4.15" ;
+    cov:clauseTitle "4.15 ABNF Keywords" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S5-248 a cov:Clause ;
+    cov:clauseNumber "id-S5" ;
+    cov:clauseTitle "5. Conformance" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S5-1-249 a cov:Clause ;
+    cov:clauseNumber "id-S5.1" ;
+    cov:clauseTitle "5.1: Conforming XML Form Grammar Fragments" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S5-2-250 a cov:Clause ;
+    cov:clauseNumber "id-S5.2" ;
+    cov:clauseTitle "5.2: Conforming Stand-Alone XML Form Grammar Document" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S5-3-251 a cov:Clause ;
+    cov:clauseNumber "id-S5.3" ;
+    cov:clauseTitle "5.3 Using XML Form Grammars with other Namespaces" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S5-4-252 a cov:Clause ;
+    cov:clauseNumber "id-S5.4" ;
+    cov:clauseTitle "5.4 Conforming XML Form Grammar Processors" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S5-5-253 a cov:Clause ;
+    cov:clauseNumber "id-S5.5" ;
+    cov:clauseTitle "5.5: Conforming Stand-Alone ABNF Form Grammar Documents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S5-6-254 a cov:Clause ;
+    cov:clauseNumber "id-S5.6" ;
+    cov:clauseTitle "5.6: Conforming ABNF Form Grammar Processor" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S5-7-255 a cov:Clause ;
+    cov:clauseNumber "id-S5.7" ;
+    cov:clauseTitle "5.7: Conforming ABNF/XML Form Grammar Processor" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S5-8-256 a cov:Clause ;
+    cov:clauseNumber "id-S5.8" ;
+    cov:clauseTitle "5.8: Conforming User Agent" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-S5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-S6-257 a cov:Clause ;
+    cov:clauseNumber "id-S6" ;
+    cov:clauseTitle "6. Acknowledgements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppA-258 a cov:Clause ;
+    cov:clauseNumber "id-AppA" ;
+    cov:clauseTitle "Appendix A: References" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppA-1-259 a cov:Clause ;
+    cov:clauseNumber "id-AppA.1" ;
+    cov:clauseTitle "A.1: Normative References" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppA" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppA-2-260 a cov:Clause ;
+    cov:clauseNumber "id-AppA.2" ;
+    cov:clauseTitle "A.2: Informative References" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppA" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppB-261 a cov:Clause ;
+    cov:clauseNumber "id-AppB" ;
+    cov:clauseTitle "Appendix B: DTD for XML Form Grammars" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppC-262 a cov:Clause ;
+    cov:clauseNumber "id-AppC" ;
+    cov:clauseTitle "Appendix C: XML Schema Definition For XML Form Grammars" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppD-263 a cov:Clause ;
+    cov:clauseNumber "id-AppD" ;
+    cov:clauseTitle "Appendix D: Formal Syntax for Augmented BNF Form Grammars" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppE-264 a cov:Clause ;
+    cov:clauseNumber "id-AppE" ;
+    cov:clauseTitle "Appendix E: DTMF Grammars" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppF-265 a cov:Clause ;
+    cov:clauseNumber "id-AppF" ;
+    cov:clauseTitle "Appendix F: XSLT Style Sheet to Convert XML Form Grammars to ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppG-266 a cov:Clause ;
+    cov:clauseNumber "id-AppG" ;
+    cov:clauseTitle "Appendix G. Media Types and File Suffix" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppH-267 a cov:Clause ;
+    cov:clauseNumber "id-AppH" ;
+    cov:clauseTitle "Appendix H. Logical Parse Structure" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppH-1-268 a cov:Clause ;
+    cov:clauseNumber "id-AppH.1" ;
+    cov:clauseTitle "H.1 Terminology and Notation" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppH" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppH-1-special-269 a cov:Clause ;
+    cov:clauseNumber "AppH.1-special" ;
+    cov:clauseTitle "Special Cases" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppH.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppH-1-amb-270 a cov:Clause ;
+    cov:clauseNumber "AppH.1-amb" ;
+    cov:clauseTitle "Ambiguity" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppH.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppH-1-examples-271 a cov:Clause ;
+    cov:clauseNumber "AppH.1-examples" ;
+    cov:clauseTitle "Examples" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppH.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppH-2-272 a cov:Clause ;
+    cov:clauseNumber "id-AppH.2" ;
+    cov:clauseTitle "H.2 Parsing Rule References" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppH" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppH-2-example-273 a cov:Clause ;
+    cov:clauseNumber "AppH.2.example" ;
+    cov:clauseTitle "Examples" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppH.2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppH-3-274 a cov:Clause ;
+    cov:clauseNumber "id-AppH.3" ;
+    cov:clauseTitle "H.3 Recursion" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppH" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppH-3-examples-275 a cov:Clause ;
+    cov:clauseNumber "AppH.3.examples" ;
+    cov:clauseTitle "Examples" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppH.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppI-276 a cov:Clause ;
+    cov:clauseNumber "id-AppI" ;
+    cov:clauseTitle "Appendix I. Features under Consideration for Future Versions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppJ-277 a cov:Clause ;
+    cov:clauseNumber "id-AppJ" ;
+    cov:clauseTitle "Appendix J: Example Grammars in ABNF Form and XML Form" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent title" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppJ-1-278 a cov:Clause ;
+    cov:clauseNumber "id-AppJ.1" ;
+    cov:clauseTitle "J.1: Simple Examples (English)" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppJ" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppJ-1-abnf-279 a cov:Clause ;
+    cov:clauseNumber "AppJ.1-abnf" ;
+    cov:clauseTitle "ABNF Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppJ.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppJ-1-xml-280 a cov:Clause ;
+    cov:clauseNumber "AppJ.1-xml" ;
+    cov:clauseTitle "XML Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppJ.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppJ-2-281 a cov:Clause ;
+    cov:clauseNumber "id-AppJ.2" ;
+    cov:clauseTitle "J.2: Cross-Reference Examples (English)" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppJ" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppJ-3-282 a cov:Clause ;
+    cov:clauseNumber "id-AppJ.3" ;
+    cov:clauseTitle "J.3: Korean Examples" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppJ" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppJ-3-abnf-283 a cov:Clause ;
+    cov:clauseNumber "AppJ.3-abnf" ;
+    cov:clauseTitle "ABNF Form Grammar with Unicode Characters in UTF-8 Encoding" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppJ.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppJ-3-xml-284 a cov:Clause ;
+    cov:clauseNumber "AppJ.3-xml" ;
+    cov:clauseTitle "XML Form Grammar with Unicode Characters in UTF-8 Encoding" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppJ.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppJ-3-xml-esc-285 a cov:Clause ;
+    cov:clauseNumber "AppJ.3-xml-esc" ;
+    cov:clauseTitle "XML Form Grammar with Character Escaping of Unicode Characters" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppJ.3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppJ-4-286 a cov:Clause ;
+    cov:clauseNumber "id-AppJ.4" ;
+    cov:clauseTitle "J.4: Chinese Examples" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppJ" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppJ-4-abnf-287 a cov:Clause ;
+    cov:clauseNumber "AppJ.4-abnf" ;
+    cov:clauseTitle "ABNF Form Grammar with Unicode Characters in UTF-8 Encoding" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppJ.4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppJ-4-xml-288 a cov:Clause ;
+    cov:clauseNumber "AppJ.4-xml" ;
+    cov:clauseTitle "XML Form Grammar with Unicode Characters in UTF-8 Encoding" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppJ.4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppJ-4-xml-esc-289 a cov:Clause ;
+    cov:clauseNumber "AppJ.4-xml-esc" ;
+    cov:clauseTitle "XML Form Grammar with Character Escaping of Unicode Characters" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppJ.4" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-id-AppJ-5-290 a cov:Clause ;
+    cov:clauseNumber "id-AppJ.5" ;
+    cov:clauseTitle "J.5: Swedish Examples" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppJ" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppJ-5-abnf-291 a cov:Clause ;
+    cov:clauseNumber "AppJ.5-abnf" ;
+    cov:clauseTitle "XML Form Grammar with ISO-8859-1" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:comment "parent id-AppJ.5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-h1-292 a cov:Clause ;
+    cov:clauseNumber "h1" ;
+    cov:clauseTitle "Speech Synthesis Markup Language (SSML) Version 1.1" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-abstr-293 a cov:Clause ;
+    cov:clauseNumber "abstr" ;
+    cov:clauseTitle "Abstract" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-1-introduction-294 a cov:Clause ;
+    cov:clauseNumber "1-introduction" ;
+    cov:clauseTitle "1. Introduction" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-1-1-design-concepts-295 a cov:Clause ;
+    cov:clauseNumber "1-1-design-concepts" ;
+    cov:clauseTitle "1.1 Design Concepts" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent 1-introduction" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-1-2-speech-synthesis-process-steps-296 a cov:Clause ;
+    cov:clauseNumber "1-2-speech-synthesis-process-steps" ;
+    cov:clauseTitle "1.2 Speech Synthesis Process Steps" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent 1-introduction" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-text-normalization-297 a cov:Clause ;
+    cov:clauseNumber "text_normalization" ;
+    cov:clauseTitle "1.3 Document Generation, Applications and Contexts" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent 1-introduction" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-1-4-platform-dependent-output-behavior-of-ssml-content-298 a cov:Clause ;
+    cov:clauseNumber "1-4-platform-dependent-output-behavior-of-ssml-content" ;
+    cov:clauseTitle "1.4 Platform-Dependent Output Behavior of SSML Content" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent 1-introduction" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-1-5-terminology-299 a cov:Clause ;
+    cov:clauseNumber "1-5-terminology" ;
+    cov:clauseTitle "1.5 Terminology" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent 1-introduction" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g28-300 a cov:Clause ;
+    cov:clauseNumber "g28" ;
+    cov:clauseTitle "2. SSML Documents" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g29-301 a cov:Clause ;
+    cov:clauseNumber "g29" ;
+    cov:clauseTitle "2.1 Document Form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g28" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g34-302 a cov:Clause ;
+    cov:clauseNumber "g34" ;
+    cov:clauseTitle "2.2. Conformance" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g2-2-1-303 a cov:Clause ;
+    cov:clauseNumber "g2.2.1" ;
+    cov:clauseTitle "2.2.1 Conforming Speech Synthesis Markup Language Fragments" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g2-2-1-1-304 a cov:Clause ;
+    cov:clauseNumber "g2.2.1.1" ;
+    cov:clauseTitle "2.2.1.1 Conforming Core Speech Synthesis Markup Language Fragments" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g2-2-1-2-305 a cov:Clause ;
+    cov:clauseNumber "g2.2.1.2" ;
+    cov:clauseTitle "2.2.1.2 Conforming Extended Speech Synthesis Markup Language Fragments" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g36-306 a cov:Clause ;
+    cov:clauseNumber "g36" ;
+    cov:clauseTitle "2.2.2 Conforming Stand-Alone Speech Synthesis Markup Language Documents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g2-2-2-1-307 a cov:Clause ;
+    cov:clauseNumber "g2.2.2.1" ;
+    cov:clauseTitle "2.2.2.1 Conforming Stand-Alone Core Speech Synthesis Markup Language Documents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g2-2-2-2-308 a cov:Clause ;
+    cov:clauseNumber "g2.2.2.2" ;
+    cov:clauseTitle "2.2.2.2 Conforming Stand-Alone Extended Speech Synthesis Markup Language Documents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-2-3-using-ssml-with-other-namespaces-309 a cov:Clause ;
+    cov:clauseNumber "2-2-3-using-ssml-with-other-namespaces" ;
+    cov:clauseTitle "2.2.3 Using SSML with other Namespaces" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g38-310 a cov:Clause ;
+    cov:clauseNumber "g38" ;
+    cov:clauseTitle "2.2.4 Conforming Speech Synthesis Markup Language Processors" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g2-2-4-1-311 a cov:Clause ;
+    cov:clauseNumber "g2.2.4.1" ;
+    cov:clauseTitle "2.2.4.1 Conforming Core Speech Synthesis Markup Language Processors" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g2-2-4-2-312 a cov:Clause ;
+    cov:clauseNumber "g2.2.4.2" ;
+    cov:clauseTitle "2.2.4.2 Conforming Extended Speech Synthesis Markup Language Processors" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g2-2-5-313 a cov:Clause ;
+    cov:clauseNumber "g2.2.5" ;
+    cov:clauseTitle "2.2.5 Profiles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g2-2-6-314 a cov:Clause ;
+    cov:clauseNumber "g2.2.6" ;
+    cov:clauseTitle "2.2.6 Conforming User Agent" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g30-315 a cov:Clause ;
+    cov:clauseNumber "g30" ;
+    cov:clauseTitle "2.3 Integration With Other Markup Languages" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g31-316 a cov:Clause ;
+    cov:clauseNumber "g31" ;
+    cov:clauseTitle "2.3.1 SMIL" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g30" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g32-317 a cov:Clause ;
+    cov:clauseNumber "g32" ;
+    cov:clauseTitle "2.3.2 ACSS" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g30" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g2-3-3t-318 a cov:Clause ;
+    cov:clauseNumber "g2.3.3t" ;
+    cov:clauseTitle "2.3.3 VoiceXML" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g30" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g33-319 a cov:Clause ;
+    cov:clauseNumber "g33" ;
+    cov:clauseTitle "2.4 Fetching SSML Documents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-elements-and-attributes-320 a cov:Clause ;
+    cov:clauseNumber "3-elements-and-attributes" ;
+    cov:clauseTitle "3. Elements and Attributes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g3-1-321 a cov:Clause ;
+    cov:clauseNumber "g3.1" ;
+    cov:clauseTitle "3.1 Document Structure, Text Processing and Pronunciation" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g3-1-1-322 a cov:Clause ;
+    cov:clauseNumber "g3.1.1" ;
+    cov:clauseTitle "3.1.1 speak Root Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g3-1-1-1-323 a cov:Clause ;
+    cov:clauseNumber "g3.1.1.1" ;
+    cov:clauseTitle "3.1.1.1 Trimming Attributes" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g3-1-1-1-e-324 a cov:Clause ;
+    cov:clauseNumber "g3.1.1.1.e" ;
+    cov:clauseTitle "Examples" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1.1.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g3-1-2-325 a cov:Clause ;
+    cov:clauseNumber "g3.1.2" ;
+    cov:clauseTitle "3.1.2 Language: xml:lang Attribute" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s10-326 a cov:Clause ;
+    cov:clauseNumber "s10" ;
+    cov:clauseTitle "3.1.3 Base URI: xml:base Attribute" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s25-327 a cov:Clause ;
+    cov:clauseNumber "s25" ;
+    cov:clauseTitle "3.1.3.1 Resolving Relative URIs" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent s10" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g314-328 a cov:Clause ;
+    cov:clauseNumber "g314" ;
+    cov:clauseTitle "3.1.4 Identifier: xml:id Attribute" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-s12-329 a cov:Clause ;
+    cov:clauseNumber "s12" ;
+    cov:clauseTitle "3.1.5 Lexicon Documents: lexicon and lookup Elements" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g3151-330 a cov:Clause ;
+    cov:clauseNumber "g3151" ;
+    cov:clauseTitle "3.1.5.1 lexicon Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent s12" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-lexicon-type-331 a cov:Clause ;
+    cov:clauseNumber "lexicon_type" ;
+    cov:clauseTitle "Details of the type attribute" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent s12" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g3152-332 a cov:Clause ;
+    cov:clauseNumber "g3152" ;
+    cov:clauseTitle "3.1.5.2 lookup Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent s12" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g316-333 a cov:Clause ;
+    cov:clauseNumber "g316" ;
+    cov:clauseTitle "3.1.6 meta Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g317-334 a cov:Clause ;
+    cov:clauseNumber "g317" ;
+    cov:clauseTitle "3.1.7 metadata Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g318-335 a cov:Clause ;
+    cov:clauseNumber "g318" ;
+    cov:clauseTitle "3.1.8 Text Structure" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g3181-336 a cov:Clause ;
+    cov:clauseNumber "g3181" ;
+    cov:clauseTitle "3.1.8.1 p and s Elements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g3182-337 a cov:Clause ;
+    cov:clauseNumber "g3182" ;
+    cov:clauseTitle "3.1.8.2 token and w Elements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-mylex-338 a cov:Clause ;
+    cov:clauseNumber "mylex" ;
+    cov:clauseTitle "3.1.9 say-as Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g972-339 a cov:Clause ;
+    cov:clauseNumber "g972" ;
+    cov:clauseTitle "The interpret-as and format attributes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent mylex" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g1000-340 a cov:Clause ;
+    cov:clauseNumber "g1000" ;
+    cov:clauseTitle "The detail attribute" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent mylex" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g9-341 a cov:Clause ;
+    cov:clauseNumber "g9" ;
+    cov:clauseTitle "3.1.10 phoneme Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g10-342 a cov:Clause ;
+    cov:clauseNumber "g10" ;
+    cov:clauseTitle "3.1.10.1 Pronunciation Alphabet Registry" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g9" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g11-343 a cov:Clause ;
+    cov:clauseNumber "g11" ;
+    cov:clauseTitle "3.1.11 sub Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g3-1-1-12-344 a cov:Clause ;
+    cov:clauseNumber "g3.1.1.12" ;
+    cov:clauseTitle "3.1.12 lang Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-1-13-language-speaking-failure-onlangfailure-attribute-345 a cov:Clause ;
+    cov:clauseNumber "3-1-13-language-speaking-failure-onlangfailure-attribute" ;
+    cov:clauseTitle "3.1.13 Language Speaking Failure: onlangfailure Attribute" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3.1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g12-346 a cov:Clause ;
+    cov:clauseNumber "g12" ;
+    cov:clauseTitle "3.2 Prosody and Style" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g13-347 a cov:Clause ;
+    cov:clauseNumber "g13" ;
+    cov:clauseTitle "3.2.1 voice Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g12" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-voice-descriptions-348 a cov:Clause ;
+    cov:clauseNumber "voice_descriptions" ;
+    cov:clauseTitle "Voice descriptions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g13" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g15-349 a cov:Clause ;
+    cov:clauseNumber "g15" ;
+    cov:clauseTitle "3.2.2 emphasis Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g12" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g16-350 a cov:Clause ;
+    cov:clauseNumber "g16" ;
+    cov:clauseTitle "3.2.3 break Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g12" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g18-351 a cov:Clause ;
+    cov:clauseNumber "g18" ;
+    cov:clauseTitle "3.2.4 prosody Element" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g12" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g499-352 a cov:Clause ;
+    cov:clauseNumber "g499" ;
+    cov:clauseTitle "Number" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g18" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g4999-353 a cov:Clause ;
+    cov:clauseNumber "g4999" ;
+    cov:clauseTitle "Non-negative percentage" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g18" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g19-354 a cov:Clause ;
+    cov:clauseNumber "g19" ;
+    cov:clauseTitle "Relative values" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g18" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g20-355 a cov:Clause ;
+    cov:clauseNumber "g20" ;
+    cov:clauseTitle "Pitch contour" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g18" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g22-356 a cov:Clause ;
+    cov:clauseNumber "g22" ;
+    cov:clauseTitle "Limitations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g18" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g23-357 a cov:Clause ;
+    cov:clauseNumber "g23" ;
+    cov:clauseTitle "3.3 Other Elements" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g24-358 a cov:Clause ;
+    cov:clauseNumber "g24" ;
+    cov:clauseTitle "3.3.1 audio Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g23" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g3311-359 a cov:Clause ;
+    cov:clauseNumber "g3311" ;
+    cov:clauseTitle "3.3.1.1 Trimming attributes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g23" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-def-real-number-360 a cov:Clause ;
+    cov:clauseNumber "def_real_number" ;
+    cov:clauseTitle "Real Numbers" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3311" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-def-time-designation-361 a cov:Clause ;
+    cov:clauseNumber "def_time_designation" ;
+    cov:clauseTitle "Time Designation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3311" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g3311-e-362 a cov:Clause ;
+    cov:clauseNumber "g3311.e" ;
+    cov:clauseTitle "Examples" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g3311" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g3-3-1-2-363 a cov:Clause ;
+    cov:clauseNumber "g3.3.1.2" ;
+    cov:clauseTitle "3.3.1.2 soundLevel Attribute" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g23" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g3-3-1-3-364 a cov:Clause ;
+    cov:clauseNumber "g3.3.1.3" ;
+    cov:clauseTitle "3.3.1.3 speed Attribute" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g23" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g26-365 a cov:Clause ;
+    cov:clauseNumber "g26" ;
+    cov:clauseTitle "3.3.2 mark Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g23" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g233-366 a cov:Clause ;
+    cov:clauseNumber "g233" ;
+    cov:clauseTitle "3.3.3 desc Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g23" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g40-367 a cov:Clause ;
+    cov:clauseNumber "g40" ;
+    cov:clauseTitle "4. References" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g41-368 a cov:Clause ;
+    cov:clauseNumber "g41" ;
+    cov:clauseTitle "4.1 Normative References" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g40" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g43-369 a cov:Clause ;
+    cov:clauseNumber "g43" ;
+    cov:clauseTitle "4.2 Informative References" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g40" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g44-370 a cov:Clause ;
+    cov:clauseNumber "g44" ;
+    cov:clauseTitle "5. Acknowledgments" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g49-371 a cov:Clause ;
+    cov:clauseNumber "g49" ;
+    cov:clauseTitle "Appendix A : Audio File Formats" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g51-372 a cov:Clause ;
+    cov:clauseNumber "g51" ;
+    cov:clauseTitle "Appendix B : Internationalization" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g50-373 a cov:Clause ;
+    cov:clauseNumber "g50" ;
+    cov:clauseTitle "Appendix C : Media Types and File Suffix" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g48-374 a cov:Clause ;
+    cov:clauseNumber "g48" ;
+    cov:clauseTitle "Appendix D : Schema for the Speech Synthesis Markup Language" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g47-375 a cov:Clause ;
+    cov:clauseNumber "g47" ;
+    cov:clauseTitle "Appendix E : Example SSML" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g46-376 a cov:Clause ;
+    cov:clauseNumber "g46" ;
+    cov:clauseTitle "SMIL Integration Example" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g47" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppFVoiceXML-377 a cov:Clause ;
+    cov:clauseNumber "AppFVoiceXML" ;
+    cov:clauseTitle "VoiceXML Integration Example" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g47" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-SAppF-378 a cov:Clause ;
+    cov:clauseNumber "SAppF" ;
+    cov:clauseTitle "Appendix F : Changes since SSML 1.0" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-SAppG-379 a cov:Clause ;
+    cov:clauseNumber "SAppG" ;
+    cov:clauseTitle "Appendix G : Changes since last draft" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-0-table-of-contents-380 a cov:Clause ;
+    cov:clauseNumber "0-table-of-contents" ;
+    cov:clauseTitle "0. Table of Contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g35-381 a cov:Clause ;
+    cov:clauseNumber "g35" ;
+    cov:clauseTitle "2.2.1 Conforming Speech Synthesis Markup Language Fragments" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g388-382 a cov:Clause ;
+    cov:clauseNumber "g388" ;
+    cov:clauseTitle "2.2.5 Conforming User Agent" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent g34" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-1-document-structure-text-processing-and-pronunciation-383 a cov:Clause ;
+    cov:clauseNumber "3-1-document-structure-text-processing-and-pronunciation" ;
+    cov:clauseTitle "3.1 Document Structure, Text Processing and Pronunciation" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-1-1-speak-root-element-384 a cov:Clause ;
+    cov:clauseNumber "3-1-1-speak-root-element" ;
+    cov:clauseTitle "3.1.1 speak Root Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent 3-1-document-structure-text-processing-and-pronunciation" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-1-2-language-xml-lang-attribute-385 a cov:Clause ;
+    cov:clauseNumber "3-1-2-language-xml-lang-attribute" ;
+    cov:clauseTitle "3.1.2 Language: xml:lang Attribute" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent 3-1-document-structure-text-processing-and-pronunciation" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-the-lexicon-element-386 a cov:Clause ;
+    cov:clauseNumber "the-lexicon-element" ;
+    cov:clauseTitle "The lexicon element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent s12" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S3-1-5t-387 a cov:Clause ;
+    cov:clauseNumber "S3.1.5t" ;
+    cov:clauseTitle "3.1.5 meta Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent 3-1-document-structure-text-processing-and-pronunciation" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-S3-1-6t-388 a cov:Clause ;
+    cov:clauseNumber "S3.1.6t" ;
+    cov:clauseTitle "3.1.6 metadata Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent 3-1-document-structure-text-processing-and-pronunciation" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-CreatorsAlphabeticalBySurname-389 a cov:Clause ;
+    cov:clauseNumber "CreatorsAlphabeticalBySurname" ;
+    cov:clauseTitle "3.1.7 Text Structure: p and s Elements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent 3-1-document-structure-text-processing-and-pronunciation" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-1-8-say-as-element-390 a cov:Clause ;
+    cov:clauseNumber "3-1-8-say-as-element" ;
+    cov:clauseTitle "3.1.8 say-as Element" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent 3-1-document-structure-text-processing-and-pronunciation" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g45-391 a cov:Clause ;
+    cov:clauseNumber "g45" ;
+    cov:clauseTitle "Appendix F : Example SSML" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-AppGt-392 a cov:Clause ;
+    cov:clauseNumber "AppGt" ;
+    cov:clauseTitle "Appendix G : Summary of changes since the Candidate Recommendation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:comment "parent h1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Voice-393 a cov:Clause ;
+    cov:clauseNumber "Voice" ;
+    cov:clauseTitle "Voice Extensible Markup Language (VoiceXML) Version 2.0" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Working-394 a cov:Clause ;
+    cov:clauseNumber "Working" ;
+    cov:clauseTitle "W3C Recommendation 16 March 2004" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Voice" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Abstract001-395 a cov:Clause ;
+    cov:clauseNumber "Abstract001" ;
+    cov:clauseTitle "Abstract" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Voice" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Convention-396 a cov:Clause ;
+    cov:clauseNumber "Convention" ;
+    cov:clauseTitle "Conventions of this Document" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Voice" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Table-397 a cov:Clause ;
+    cov:clauseNumber "Table" ;
+    cov:clauseTitle "Table of Contents" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Voice" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Abbreviate-398 a cov:Clause ;
+    cov:clauseNumber "Abbreviate" ;
+    cov:clauseTitle "Abbreviated Contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Table" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Full-399 a cov:Clause ;
+    cov:clauseNumber "Full" ;
+    cov:clauseTitle "Full Contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Table" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L852-400 a cov:Clause ;
+    cov:clauseNumber "L852" ;
+    cov:clauseTitle "1. Overview" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L904-401 a cov:Clause ;
+    cov:clauseNumber "L904" ;
+    cov:clauseTitle "1.1 Introduction" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L852" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L960-402 a cov:Clause ;
+    cov:clauseNumber "L960" ;
+    cov:clauseTitle "1.2 Background" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L852" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L965-403 a cov:Clause ;
+    cov:clauseNumber "L965" ;
+    cov:clauseTitle "1.2.1 Architectural Model" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L960" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1000-404 a cov:Clause ;
+    cov:clauseNumber "L1000" ;
+    cov:clauseTitle "1.2.2 Goals of VoiceXML" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L960" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1029-405 a cov:Clause ;
+    cov:clauseNumber "L1029" ;
+    cov:clauseTitle "1.2.3 Scope of VoiceXML" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L960" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1058-406 a cov:Clause ;
+    cov:clauseNumber "L1058" ;
+    cov:clauseTitle "1.2.4 Principles of Design" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L960" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1106-407 a cov:Clause ;
+    cov:clauseNumber "L1106" ;
+    cov:clauseTitle "1.2.5 Implementation Platform Requirements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L960" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1170-408 a cov:Clause ;
+    cov:clauseNumber "L1170" ;
+    cov:clauseTitle "1.3 Concepts" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L852" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1187-409 a cov:Clause ;
+    cov:clauseNumber "L1187" ;
+    cov:clauseTitle "1.3.1 Dialogs and Subdialogs" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L1170" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1203-410 a cov:Clause ;
+    cov:clauseNumber "L1203" ;
+    cov:clauseTitle "1.3.2 Sessions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L1170" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1211-411 a cov:Clause ;
+    cov:clauseNumber "L1211" ;
+    cov:clauseTitle "1.3.3 Applications" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L1170" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1234-412 a cov:Clause ;
+    cov:clauseNumber "L1234" ;
+    cov:clauseTitle "1.3.4 Grammars" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L1170" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1257-413 a cov:Clause ;
+    cov:clauseNumber "L1257" ;
+    cov:clauseTitle "1.3.5 Events" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L1170" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1264-414 a cov:Clause ;
+    cov:clauseNumber "L1264" ;
+    cov:clauseTitle "1.3.6 Links" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L1170" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1276-415 a cov:Clause ;
+    cov:clauseNumber "L1276" ;
+    cov:clauseTitle "1.4 VoiceXML Elements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L852" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1767-416 a cov:Clause ;
+    cov:clauseNumber "L1767" ;
+    cov:clauseTitle "1.5 Document Structure and Execution" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L852" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1781-417 a cov:Clause ;
+    cov:clauseNumber "L1781" ;
+    cov:clauseTitle "1.5.1 Execution within One Document" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L1767" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1843-418 a cov:Clause ;
+    cov:clauseNumber "L1843" ;
+    cov:clauseTitle "1.5.2 Executing a Multi-Document Application" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L1767" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L1999-419 a cov:Clause ;
+    cov:clauseNumber "L1999" ;
+    cov:clauseTitle "1.5.3 Subdialogs" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L1767" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-LXXXXq234523421341-420 a cov:Clause ;
+    cov:clauseNumber "LXXXXq234523421341" ;
+    cov:clauseTitle "1.5.4 Final Processing" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L1767" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2052-421 a cov:Clause ;
+    cov:clauseNumber "L2052" ;
+    cov:clauseTitle "2. Dialog Constructs" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2055-422 a cov:Clause ;
+    cov:clauseNumber "L2055" ;
+    cov:clauseTitle "2.1 Forms" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2052" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2116-423 a cov:Clause ;
+    cov:clauseNumber "L2116" ;
+    cov:clauseTitle "2.1.1 Form Interpretation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2055" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2142-424 a cov:Clause ;
+    cov:clauseNumber "L2142" ;
+    cov:clauseTitle "2.1.2 Form Items" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2055" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2149-425 a cov:Clause ;
+    cov:clauseNumber "L2149" ;
+    cov:clauseTitle "2.1.2.1 Input Items" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2142" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2202-426 a cov:Clause ;
+    cov:clauseNumber "L2202" ;
+    cov:clauseTitle "2.1.2.2 Control Items" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2142" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2231-427 a cov:Clause ;
+    cov:clauseNumber "L2231" ;
+    cov:clauseTitle "2.1.3 Form Item Variables and Conditions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2055" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2286-428 a cov:Clause ;
+    cov:clauseNumber "L2286" ;
+    cov:clauseTitle "2.1.4 Directed Forms" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2055" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2400-429 a cov:Clause ;
+    cov:clauseNumber "L2400" ;
+    cov:clauseTitle "2.1.5 Mixed Initiative Forms" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2055" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2501-430 a cov:Clause ;
+    cov:clauseNumber "L2501" ;
+    cov:clauseTitle "2.1.5.1 Controlling the order of field collection." ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2400" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2516-431 a cov:Clause ;
+    cov:clauseNumber "L2516" ;
+    cov:clauseTitle "2.1.6 Form Interpretation Algorithm" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2055" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2526-432 a cov:Clause ;
+    cov:clauseNumber "L2526" ;
+    cov:clauseTitle "2.1.6.1 Initialization Phase" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2516" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2533-433 a cov:Clause ;
+    cov:clauseNumber "L2533" ;
+    cov:clauseTitle "2.1.6.2 Main Loop" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2516" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2566-434 a cov:Clause ;
+    cov:clauseNumber "L2566" ;
+    cov:clauseTitle "2.1.6.2.1 Select phase" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2516" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2582-435 a cov:Clause ;
+    cov:clauseNumber "L2582" ;
+    cov:clauseTitle "2.1.6.2.2 Collect phase" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2516" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2610-436 a cov:Clause ;
+    cov:clauseNumber "L2610" ;
+    cov:clauseTitle "2.1.6.2.3 Process phase" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2516" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2652-437 a cov:Clause ;
+    cov:clauseNumber "L2652" ;
+    cov:clauseTitle "2.2 Menus" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2052" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L221-438 a cov:Clause ;
+    cov:clauseNumber "L221" ;
+    cov:clauseTitle "2.2.1 menu element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2652" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L222-439 a cov:Clause ;
+    cov:clauseNumber "L222" ;
+    cov:clauseTitle "2.2.2 choice element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2652" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L223-440 a cov:Clause ;
+    cov:clauseNumber "L223" ;
+    cov:clauseTitle "2.2.3 DTMF in Menus" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2652" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L224-441 a cov:Clause ;
+    cov:clauseNumber "L224" ;
+    cov:clauseTitle "2.2.4 enumerate element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2652" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L225-442 a cov:Clause ;
+    cov:clauseNumber "L225" ;
+    cov:clauseTitle "2.2.5 Grammar Generation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2652" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L226-443 a cov:Clause ;
+    cov:clauseNumber "L226" ;
+    cov:clauseTitle "2.2.6 Interpretation Model" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2652" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2931-444 a cov:Clause ;
+    cov:clauseNumber "L2931" ;
+    cov:clauseTitle "2.3 Form Items" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2052" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L2999-445 a cov:Clause ;
+    cov:clauseNumber "L2999" ;
+    cov:clauseTitle "2.3.1 field element" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2931" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L3180-446 a cov:Clause ;
+    cov:clauseNumber "L3180" ;
+    cov:clauseTitle "2.3.1.1. Fields Using Explicit Grammars" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2999" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L3292-447 a cov:Clause ;
+    cov:clauseNumber "L3292" ;
+    cov:clauseTitle "2.3.1.2. Explicit Grammars with Platform-specific Builtins" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2999" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L3193-448 a cov:Clause ;
+    cov:clauseNumber "L3193" ;
+    cov:clauseTitle "2.3.1.3. Fields Using Option Lists" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2999" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L3429-449 a cov:Clause ;
+    cov:clauseNumber "L3429" ;
+    cov:clauseTitle "2.3.2 block element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2931" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L3475-450 a cov:Clause ;
+    cov:clauseNumber "L3475" ;
+    cov:clauseTitle "2.3.3. initial element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2931" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L3525-451 a cov:Clause ;
+    cov:clauseNumber "L3525" ;
+    cov:clauseTitle "2.3.4 subdialog element" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2931" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Document-452 a cov:Clause ;
+    cov:clauseNumber "Document" ;
+    cov:clauseTitle "Document with form that calls a subdialog" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L3525" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Document1-453 a cov:Clause ;
+    cov:clauseNumber "Document1" ;
+    cov:clauseTitle "Document containing the subdialog (generated by /cgi-bin/getlib)" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L3525" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L3697-454 a cov:Clause ;
+    cov:clauseNumber "L3697" ;
+    cov:clauseTitle "2.3.5. object element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2931" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L3844-455 a cov:Clause ;
+    cov:clauseNumber "L3844" ;
+    cov:clauseTitle "2.3.6. record element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2931" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L4002-456 a cov:Clause ;
+    cov:clauseNumber "L4002" ;
+    cov:clauseTitle "2.3.7. transfer element" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2931" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L40021-457 a cov:Clause ;
+    cov:clauseNumber "L40021" ;
+    cov:clauseTitle "2.3.7.1 Blind Transfer" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4002" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L40022-458 a cov:Clause ;
+    cov:clauseNumber "L40022" ;
+    cov:clauseTitle "2.3.7.2 Bridge Transfer" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4002" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L400221-459 a cov:Clause ;
+    cov:clauseNumber "L400221" ;
+    cov:clauseTitle "2.3.7.2.1 Listening for user input during a transfer" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L40022" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L400222-460 a cov:Clause ;
+    cov:clauseNumber "L400222" ;
+    cov:clauseTitle "2.3.7.2.2 Handling caller, callee, or network disconnections" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L40022" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L400223-461 a cov:Clause ;
+    cov:clauseNumber "L400223" ;
+    cov:clauseTitle "2.3.7.2.3 Audio during bridge transfer attempt" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L40022" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L40023-462 a cov:Clause ;
+    cov:clauseNumber "L40023" ;
+    cov:clauseTitle "2.3.7.3 Transfer Errors and Events" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4002" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L40024-463 a cov:Clause ;
+    cov:clauseNumber "L40024" ;
+    cov:clauseTitle "2.3.7.4 Example" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4002" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L4272-464 a cov:Clause ;
+    cov:clauseNumber "L4272" ;
+    cov:clauseTitle "2.4 Filled" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2052" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L4317-465 a cov:Clause ;
+    cov:clauseNumber "L4317" ;
+    cov:clauseTitle "2.5 Links" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L2052" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L4448-466 a cov:Clause ;
+    cov:clauseNumber "L4448" ;
+    cov:clauseTitle "3. User Input" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L4451-467 a cov:Clause ;
+    cov:clauseNumber "L4451" ;
+    cov:clauseTitle "3.1 Grammars" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4448" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L4454-468 a cov:Clause ;
+    cov:clauseNumber "L4454" ;
+    cov:clauseTitle "3.1.1 Speech Grammars" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4451" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L400257965955-469 a cov:Clause ;
+    cov:clauseNumber "L400257965955" ;
+    cov:clauseTitle "Elements of XML Form of SRGS" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4454" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L4615-470 a cov:Clause ;
+    cov:clauseNumber "L4615" ;
+    cov:clauseTitle "3.1.1.1 Inline Grammars" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4454" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L4720-471 a cov:Clause ;
+    cov:clauseNumber "L4720" ;
+    cov:clauseTitle "3.1.1.2 External Grammars" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4454" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L4754-472 a cov:Clause ;
+    cov:clauseNumber "L4754" ;
+    cov:clauseTitle "3.1.1.3 Grammar Weight" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4454" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L4797-473 a cov:Clause ;
+    cov:clauseNumber "L4797" ;
+    cov:clauseTitle "3.1.1.4 Grammar Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4454" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L4986-474 a cov:Clause ;
+    cov:clauseNumber "L4986" ;
+    cov:clauseTitle "3.1.2 DTMF Grammars" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4451" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L5010-475 a cov:Clause ;
+    cov:clauseNumber "L5010" ;
+    cov:clauseTitle "3.1.3 Scope of Grammars" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4451" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L5033-476 a cov:Clause ;
+    cov:clauseNumber "L5033" ;
+    cov:clauseTitle "3.1.4 Activation of Grammars" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4451" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L5067-477 a cov:Clause ;
+    cov:clauseNumber "L5067" ;
+    cov:clauseTitle "3.1.5 Semantic Interpretation of Input" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4451" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L5115-478 a cov:Clause ;
+    cov:clauseNumber "L5115" ;
+    cov:clauseTitle "3.1.6 Mapping Semantic Interpretation Results to VoiceXML forms" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L4451" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L5128-479 a cov:Clause ;
+    cov:clauseNumber "L5128" ;
+    cov:clauseTitle "3.1.6.1 Mapping form-level results" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L5115" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L5238-480 a cov:Clause ;
+    cov:clauseNumber "L5238" ;
+    cov:clauseTitle "3.1.6.2 Mapping a field-level result" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L5115" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L5273-481 a cov:Clause ;
+    cov:clauseNumber "L5273" ;
+    cov:clauseTitle "3.1.6.3 Additional examples" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L5115" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L5274-482 a cov:Clause ;
+    cov:clauseNumber "L5274" ;
+    cov:clauseTitle "3.1.6.4 Additional issues" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L5115" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L5302-483 a cov:Clause ;
+    cov:clauseNumber "L5302" ;
+    cov:clauseTitle "4. System Output" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L5305-484 a cov:Clause ;
+    cov:clauseNumber "L5305" ;
+    cov:clauseTitle "4.1 Prompts" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L5302" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L5393-485 a cov:Clause ;
+    cov:clauseNumber "L5393" ;
+    cov:clauseTitle "4.1.1 Speech Markup" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L5305" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L5367-486 a cov:Clause ;
+    cov:clauseNumber "L5367" ;
+    cov:clauseTitle "4.1.2 Basic Prompts" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L5305" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L5820-487 a cov:Clause ;
+    cov:clauseNumber "L5820" ;
+    cov:clauseTitle "4.1.3 Audio Prompting" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L5305" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L5919-488 a cov:Clause ;
+    cov:clauseNumber "L5919" ;
+    cov:clauseTitle "4.1.4 <value> Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L5305" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6037-489 a cov:Clause ;
+    cov:clauseNumber "L6037" ;
+    cov:clauseTitle "4.1.5 Bargein" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L5305" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6056-490 a cov:Clause ;
+    cov:clauseNumber "L6056" ;
+    cov:clauseTitle "4.1.5.1 Bargein type" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L5305" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6107-491 a cov:Clause ;
+    cov:clauseNumber "L6107" ;
+    cov:clauseTitle "4.1.6 Prompt Selection" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L5305" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6183-492 a cov:Clause ;
+    cov:clauseNumber "L6183" ;
+    cov:clauseTitle "4.1.7 Timeout" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L5305" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6199-493 a cov:Clause ;
+    cov:clauseNumber "L6199" ;
+    cov:clauseTitle "4.1.8 Prompt Queueing and Input Collection" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L5305" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L56544561-494 a cov:Clause ;
+    cov:clauseNumber "L56544561" ;
+    cov:clauseTitle "Case 1" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6199" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L56544562-495 a cov:Clause ;
+    cov:clauseNumber "L56544562" ;
+    cov:clauseTitle "Case 2" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6199" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L56544563-496 a cov:Clause ;
+    cov:clauseNumber "L56544563" ;
+    cov:clauseTitle "Case 3" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6199" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6390-497 a cov:Clause ;
+    cov:clauseNumber "L6390" ;
+    cov:clauseTitle "5. Control flow and scripting" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6393-498 a cov:Clause ;
+    cov:clauseNumber "L6393" ;
+    cov:clauseTitle "5.1 Variables and Expressions" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6390" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6400-499 a cov:Clause ;
+    cov:clauseNumber "L6400" ;
+    cov:clauseTitle "5.1.1 Declaring Variables" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6393" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6421-500 a cov:Clause ;
+    cov:clauseNumber "L6421" ;
+    cov:clauseTitle "5.1.2 Variable Scopes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6393" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6494-501 a cov:Clause ;
+    cov:clauseNumber "L6494" ;
+    cov:clauseTitle "5.1.3 Referencing Variables" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6393" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6509-502 a cov:Clause ;
+    cov:clauseNumber "L6509" ;
+    cov:clauseTitle "5.1.4 Standard Session Variables" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6393" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6603-503 a cov:Clause ;
+    cov:clauseNumber "L6603" ;
+    cov:clauseTitle "5.1.5 Standard Application Variables" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6393" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6660-504 a cov:Clause ;
+    cov:clauseNumber "L6660" ;
+    cov:clauseTitle "5.2 Event Handling" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6390" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6692-505 a cov:Clause ;
+    cov:clauseNumber "L6692" ;
+    cov:clauseTitle "5.2.1 throw element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6660" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6748-506 a cov:Clause ;
+    cov:clauseNumber "L6748" ;
+    cov:clauseTitle "5.2.2 catch element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6660" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6808-507 a cov:Clause ;
+    cov:clauseNumber "L6808" ;
+    cov:clauseTitle "5.2.3 Shorthand Notation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6660" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6855-508 a cov:Clause ;
+    cov:clauseNumber "L6855" ;
+    cov:clauseTitle "5.2.4 catch element selection" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6660" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L6904-509 a cov:Clause ;
+    cov:clauseNumber "L6904" ;
+    cov:clauseTitle "5.2.5 Default catch elements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6660" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7036-510 a cov:Clause ;
+    cov:clauseNumber "L7036" ;
+    cov:clauseTitle "5.2.6 Event Types" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6660" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7193-511 a cov:Clause ;
+    cov:clauseNumber "L7193" ;
+    cov:clauseTitle "5.3 Executable Content" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L6390" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7212-512 a cov:Clause ;
+    cov:clauseNumber "L7212" ;
+    cov:clauseTitle "5.3.1 var element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7193" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7255-513 a cov:Clause ;
+    cov:clauseNumber "L7255" ;
+    cov:clauseTitle "5.3.2 assign element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7193" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7288-514 a cov:Clause ;
+    cov:clauseNumber "L7288" ;
+    cov:clauseTitle "5.3.3 clear element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7193" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7320-515 a cov:Clause ;
+    cov:clauseNumber "L7320" ;
+    cov:clauseTitle "5.3.4 if, elseif, else elements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7193" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7327-516 a cov:Clause ;
+    cov:clauseNumber "L7327" ;
+    cov:clauseTitle "5.3.5 prompts" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7193" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7340-517 a cov:Clause ;
+    cov:clauseNumber "L7340" ;
+    cov:clauseTitle "5.3.6 reprompt element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7193" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7410-518 a cov:Clause ;
+    cov:clauseNumber "L7410" ;
+    cov:clauseTitle "5.3.7 goto element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7193" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7544-519 a cov:Clause ;
+    cov:clauseNumber "L7544" ;
+    cov:clauseTitle "5.3.8 submit element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7193" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7652-520 a cov:Clause ;
+    cov:clauseNumber "L7652" ;
+    cov:clauseTitle "5.3.9 exit element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7193" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7691-521 a cov:Clause ;
+    cov:clauseNumber "L7691" ;
+    cov:clauseTitle "5.3.10 return element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7193" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7732-522 a cov:Clause ;
+    cov:clauseNumber "L7732" ;
+    cov:clauseTitle "5.3.11 disconnect element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7193" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7741-523 a cov:Clause ;
+    cov:clauseNumber "L7741" ;
+    cov:clauseTitle "5.3.12 script element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7193" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7845-524 a cov:Clause ;
+    cov:clauseNumber "L7845" ;
+    cov:clauseTitle "5.3.13 log element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7193" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7892-525 a cov:Clause ;
+    cov:clauseNumber "L7892" ;
+    cov:clauseTitle "6. Environment and Resources" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7895-526 a cov:Clause ;
+    cov:clauseNumber "L7895" ;
+    cov:clauseTitle "6.1 Resource Fetching" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7892" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7898-527 a cov:Clause ;
+    cov:clauseNumber "L7898" ;
+    cov:clauseTitle "6.1.1 Fetching" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7895" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L7971-528 a cov:Clause ;
+    cov:clauseNumber "L7971" ;
+    cov:clauseTitle "6.1.2 Caching" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7895" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L8044-529 a cov:Clause ;
+    cov:clauseNumber "L8044" ;
+    cov:clauseTitle "6.1.2.1 Controlling the Caching Policy" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7971" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L8052-530 a cov:Clause ;
+    cov:clauseNumber "L8052" ;
+    cov:clauseTitle "6.1.3 Prefetching" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7895" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L8059-531 a cov:Clause ;
+    cov:clauseNumber "L8059" ;
+    cov:clauseTitle "6.1.4 Protocols" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7895" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L8064-532 a cov:Clause ;
+    cov:clauseNumber "L8064" ;
+    cov:clauseTitle "6.2 Metadata Information" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7892" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L80641-533 a cov:Clause ;
+    cov:clauseNumber "L80641" ;
+    cov:clauseTitle "6.2.1 meta element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L8064" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L806412-534 a cov:Clause ;
+    cov:clauseNumber "L806412" ;
+    cov:clauseTitle "6.2.2 metadata element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L8064" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L8168-535 a cov:Clause ;
+    cov:clauseNumber "L8168" ;
+    cov:clauseTitle "6.3 property element" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7892" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L8179-536 a cov:Clause ;
+    cov:clauseNumber "L8179" ;
+    cov:clauseTitle "6.3.1 Platform-Specific Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L8168" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L8199-537 a cov:Clause ;
+    cov:clauseNumber "L8199" ;
+    cov:clauseTitle "6.3.2 Generic Speech Recognizer Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L8168" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L8276-538 a cov:Clause ;
+    cov:clauseNumber "L8276" ;
+    cov:clauseTitle "6.3.3 Generic DTMF Recognizer Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L8168" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L8321-539 a cov:Clause ;
+    cov:clauseNumber "L8321" ;
+    cov:clauseTitle "6.3.4 Prompt and Collect Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L8168" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L8363-540 a cov:Clause ;
+    cov:clauseNumber "L8363" ;
+    cov:clauseTitle "6.3.5 Fetching Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L8168" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L8511-541 a cov:Clause ;
+    cov:clauseNumber "L8511" ;
+    cov:clauseTitle "6.3.6 Miscellaneous Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L8168" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L8551-542 a cov:Clause ;
+    cov:clauseNumber "L8551" ;
+    cov:clauseTitle "6.4 param element" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7892" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Form1-543 a cov:Clause ;
+    cov:clauseNumber "Form1" ;
+    cov:clauseTitle "Form with calling dialog" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L8551" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Subdialog1-544 a cov:Clause ;
+    cov:clauseNumber "Subdialog1" ;
+    cov:clauseTitle "Subdialog in http://another.example.com" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L8551" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L8619-545 a cov:Clause ;
+    cov:clauseNumber "L8619" ;
+    cov:clauseTitle "6.5 Value Designations" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L7892" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L86191-546 a cov:Clause ;
+    cov:clauseNumber "L86191" ;
+    cov:clauseTitle "6.5.1 Integers and Real Numbers" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L8619" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L86192-547 a cov:Clause ;
+    cov:clauseNumber "L86192" ;
+    cov:clauseTitle "6.5.2 Times" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L8619" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendices-548 a cov:Clause ;
+    cov:clauseNumber "Appendices" ;
+    cov:clauseTitle "Appendices" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendix-549 a cov:Clause ;
+    cov:clauseNumber "Appendix" ;
+    cov:clauseTitle "Appendix A &#8212; Glossary of Terms" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendix1-550 a cov:Clause ;
+    cov:clauseNumber "Appendix1" ;
+    cov:clauseTitle "Appendix B &#8212; VoiceXML Document Type Definition" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendix2-551 a cov:Clause ;
+    cov:clauseNumber "Appendix2" ;
+    cov:clauseTitle "Appendix C &#8212; Form Interpretation Algorithm" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendix3-552 a cov:Clause ;
+    cov:clauseNumber "Appendix3" ;
+    cov:clauseTitle "Appendix D &#8212; Timing Properties" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L9212-553 a cov:Clause ;
+    cov:clauseNumber "L9212" ;
+    cov:clauseTitle "D.1. DTMF Grammars" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendix3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L9217-554 a cov:Clause ;
+    cov:clauseNumber "L9217" ;
+    cov:clauseTitle "timeout, No Input Provided" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L9212" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L9226-555 a cov:Clause ;
+    cov:clauseNumber "L9226" ;
+    cov:clauseTitle "interdigittimeout, Grammar is Not Ready to Terminate" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L9212" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L9235-556 a cov:Clause ;
+    cov:clauseNumber "L9235" ;
+    cov:clauseTitle "interdigittimeout, Grammar is Ready to Terminate" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L9212" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-termchar-557 a cov:Clause ;
+    cov:clauseNumber "termchar" ;
+    cov:clauseTitle "termchar and interdigittimeout, Grammar Can Terminate" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L9212" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-termchar1-558 a cov:Clause ;
+    cov:clauseNumber "termchar1" ;
+    cov:clauseTitle "termchar Empty When Grammar Must Terminate" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L9212" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-termchar2-559 a cov:Clause ;
+    cov:clauseNumber "termchar2" ;
+    cov:clauseTitle "termchar Non-Empty and termtimeout When Grammar Must Terminate" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L9212" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-termchar3-560 a cov:Clause ;
+    cov:clauseNumber "termchar3" ;
+    cov:clauseTitle "termchar Non-Empty and termtimeout When Grammar Must Terminate" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L9212" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-invaliddtmf1-561 a cov:Clause ;
+    cov:clauseNumber "invaliddtmf1" ;
+    cov:clauseTitle "Invalid DTMF Input" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L9212" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L9280-562 a cov:Clause ;
+    cov:clauseNumber "L9280" ;
+    cov:clauseTitle "D.2. Speech Grammars." ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendix3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-timeout-563 a cov:Clause ;
+    cov:clauseNumber "timeout" ;
+    cov:clauseTitle "timeout When No Speech Provided" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L9280" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-completeti-564 a cov:Clause ;
+    cov:clauseNumber "completeti" ;
+    cov:clauseTitle "completetimeout With Speech Grammar Recognized" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L9280" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-incomplete-565 a cov:Clause ;
+    cov:clauseNumber "incomplete" ;
+    cov:clauseTitle "incompletetimeout with Speech Grammar Unrecognized" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent L9280" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendix4-566 a cov:Clause ;
+    cov:clauseNumber "Appendix4" ;
+    cov:clauseTitle "Appendix E &#8212; Audio File Formats" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendix5-567 a cov:Clause ;
+    cov:clauseNumber "Appendix5" ;
+    cov:clauseTitle "Appendix F &#8212;Conformance" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Conforming-568 a cov:Clause ;
+    cov:clauseNumber "Conforming" ;
+    cov:clauseTitle "F1. Conforming VoiceXML Document" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendix5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-ConformingNS-569 a cov:Clause ;
+    cov:clauseNumber "ConformingNS" ;
+    cov:clauseTitle "F.2 Using VoiceXML with other namespaces" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendix5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Conforming1-570 a cov:Clause ;
+    cov:clauseNumber "Conforming1" ;
+    cov:clauseTitle "F.3 Conforming VoiceXML Processors" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendix5" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendix6-571 a cov:Clause ;
+    cov:clauseNumber "Appendix6" ;
+    cov:clauseTitle "Appendix G &#8212;Internationalization" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendix7-572 a cov:Clause ;
+    cov:clauseNumber "Appendix7" ;
+    cov:clauseTitle "Appendix H &#8212;Accessibility" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendix8-573 a cov:Clause ;
+    cov:clauseNumber "Appendix8" ;
+    cov:clauseTitle "Appendix I &#8212;Privacy" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendix9-574 a cov:Clause ;
+    cov:clauseNumber "Appendix9" ;
+    cov:clauseTitle "Appendix J &#8212;Changes from VoiceXML 1.0" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Elements-575 a cov:Clause ;
+    cov:clauseNumber "Elements" ;
+    cov:clauseTitle "New Elements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendix9" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Obsolete-576 a cov:Clause ;
+    cov:clauseNumber "Obsolete" ;
+    cov:clauseTitle "Obsolete Elements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendix9" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Incompatib-577 a cov:Clause ;
+    cov:clauseNumber "Incompatib" ;
+    cov:clauseTitle "Incompatibly Modified Elements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendix9" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Modified-578 a cov:Clause ;
+    cov:clauseNumber "Modified" ;
+    cov:clauseTitle "Modified Elements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendix9" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Clarificat-579 a cov:Clause ;
+    cov:clauseNumber "Clarificat" ;
+    cov:clauseTitle "Clarifications" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendix9" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Miscellane-580 a cov:Clause ;
+    cov:clauseNumber "Miscellane" ;
+    cov:clauseTitle "Miscellaneous" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendix9" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendix10-581 a cov:Clause ;
+    cov:clauseNumber "Appendix10" ;
+    cov:clauseTitle "Appendix K &#8212; Reusability" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L10470-582 a cov:Clause ;
+    cov:clauseNumber "L10470" ;
+    cov:clauseTitle "K.1 Reusable dialog components" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendix10" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-L10480-583 a cov:Clause ;
+    cov:clauseNumber "L10480" ;
+    cov:clauseTitle "K.2 Templates and samples" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendix10" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendix1l-584 a cov:Clause ;
+    cov:clauseNumber "Appendix1l" ;
+    cov:clauseTitle "Appendix L &#8212;Acknowledgements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendix1m-585 a cov:Clause ;
+    cov:clauseNumber "Appendix1m" ;
+    cov:clauseTitle "Appendix M &#8212;References" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-m-1-normative-references-586 a cov:Clause ;
+    cov:clauseNumber "m-1-normative-references" ;
+    cov:clauseTitle "M.1. Normative References" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-ref-XMLNAMES-587 a cov:Clause ;
+    cov:clauseNumber "ref_XMLNAMES" ;
+    cov:clauseTitle "M.2. Informative References" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendix1n-588 a cov:Clause ;
+    cov:clauseNumber "Appendix1n" ;
+    cov:clauseTitle "Appendix N &#8212;Media Type and File Suffix" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendix1schema1-589 a cov:Clause ;
+    cov:clauseNumber "Appendix1schema1" ;
+    cov:clauseTitle "Appendix O &#8212;VoiceXML XML Schema Definition" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-Appendixbuiltins-590 a cov:Clause ;
+    cov:clauseNumber "Appendixbuiltins" ;
+    cov:clauseTitle "Appendix P &#8212; Builtin Grammar Types" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent Appendices" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-voice-extensible-markup-language-voicexml-2-1-591 a cov:Clause ;
+    cov:clauseNumber "voice-extensible-markup-language-voicexml-2-1" ;
+    cov:clauseTitle "Voice Extensible Markup Language (VoiceXML) 2.1" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-w3c-recommendation-19-june-2007-592 a cov:Clause ;
+    cov:clauseNumber "w3c-recommendation-19-june-2007" ;
+    cov:clauseTitle "W3C Recommendation 19 June 2007" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-status-of-this-document-593 a cov:Clause ;
+    cov:clauseNumber "status-of-this-document" ;
+    cov:clauseTitle "Status of this Document" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-table-of-contents-594 a cov:Clause ;
+    cov:clauseNumber "table-of-contents" ;
+    cov:clauseTitle "Table of Contents" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-1-1-terminology-595 a cov:Clause ;
+    cov:clauseNumber "1-1-terminology" ;
+    cov:clauseTitle "1.1 Terminology" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent 1-introduction" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-1-2-elements-introduced-or-enhanced-in-voicexml-2-1-596 a cov:Clause ;
+    cov:clauseNumber "1-2-elements-introduced-or-enhanced-in-voicexml-2-1" ;
+    cov:clauseTitle "1.2 Elements Introduced or Enhanced in VoiceXML 2.1" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent 1-introduction" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-referencing-grammars-dynamically-597 a cov:Clause ;
+    cov:clauseNumber "2-referencing-grammars-dynamically" ;
+    cov:clauseTitle "2 Referencing Grammars Dynamically" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-get-address-598 a cov:Clause ;
+    cov:clauseNumber "get_address" ;
+    cov:clauseTitle "3 Referencing Scripts Dynamically" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-4-using-mark-to-detect-barge-in-during-prompt-playback-599 a cov:Clause ;
+    cov:clauseNumber "4-using-mark-to-detect-barge-in-during-prompt-playback" ;
+    cov:clauseTitle "4 Using <mark> to Detect Barge-in During Prompt Playback" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-5-using-data-to-fetch-xml-without-requiring-a-dialog-transition-600 a cov:Clause ;
+    cov:clauseNumber "5-using-data-to-fetch-xml-without-requiring-a-dialog-transition" ;
+    cov:clauseTitle "5 Using <data> to Fetch XML Without Requiring a Dialog Transition" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-play-quote-601 a cov:Clause ;
+    cov:clauseNumber "play_quote" ;
+    cov:clauseTitle "5.1 <data> Fetching Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent 5-using-data-to-fetch-xml-without-requiring-a-dialog-transition" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-6-using-foreach-to-concatenate-prompts-and-loop-through-executable-content-602 a cov:Clause ;
+    cov:clauseNumber "6-using-foreach-to-concatenate-prompts-and-loop-through-executable-content" ;
+    cov:clauseTitle "6" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-m0027-603 a cov:Clause ;
+    cov:clauseNumber "m0027" ;
+    cov:clauseTitle "7 Recording User Utterances While Attempting Recognition" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-7-1-specifying-the-media-format-of-utterance-recordings-604 a cov:Clause ;
+    cov:clauseNumber "7-1-specifying-the-media-format-of-utterance-recordings" ;
+    cov:clauseTitle "7.1 Specifying the Media Format of Utterance Recordings" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent m0027" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-8-adding-namelist-to-disconnect-605 a cov:Clause ;
+    cov:clauseNumber "8-adding-namelist-to-disconnect" ;
+    cov:clauseTitle "8 Adding namelist to <disconnect>" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-9-adding-type-to-transfer-606 a cov:Clause ;
+    cov:clauseNumber "9-adding-type-to-transfer" ;
+    cov:clauseTitle "9 Adding type to <transfer>" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-9-1-consultation-transfer-607 a cov:Clause ;
+    cov:clauseNumber "9-1-consultation-transfer" ;
+    cov:clauseTitle "9.1 Consultation Transfer" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent 9-adding-type-to-transfer" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-9-2-consultation-transfer-errors-and-events-608 a cov:Clause ;
+    cov:clauseNumber "9-2-consultation-transfer-errors-and-events" ;
+    cov:clauseTitle "9.2 Consultation Transfer Errors and Events" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent 9-adding-type-to-transfer" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-9-3-example-of-a-consultation-transfer-609 a cov:Clause ;
+    cov:clauseNumber "9-3-example-of-a-consultation-transfer" ;
+    cov:clauseTitle "9.3 Example of a Consultation Transfer" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent 9-adding-type-to-transfer" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-consultation-xfer-610 a cov:Clause ;
+    cov:clauseNumber "consultation_xfer" ;
+    cov:clauseTitle "A VoiceXML Document Type Definition" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-b-voicexml-schema-611 a cov:Clause ;
+    cov:clauseNumber "b-voicexml-schema" ;
+    cov:clauseTitle "B VoiceXML Schema" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-c-conformance-612 a cov:Clause ;
+    cov:clauseNumber "c-conformance" ;
+    cov:clauseTitle "C Conformance" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-c-1-conforming-voicexml-2-1-document-613 a cov:Clause ;
+    cov:clauseNumber "c-1-conforming-voicexml-2-1-document" ;
+    cov:clauseTitle "C.1 Conforming VoiceXML 2.1 Document" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent c-conformance" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-c-2-using-voicexml-with-other-namespaces-614 a cov:Clause ;
+    cov:clauseNumber "c-2-using-voicexml-with-other-namespaces" ;
+    cov:clauseTitle "C.2 Using VoiceXML with other namespaces" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent c-conformance" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-c-3-conforming-voicexml-2-1-processors-615 a cov:Clause ;
+    cov:clauseNumber "c-3-conforming-voicexml-2-1-processors" ;
+    cov:clauseTitle "C.3 Conforming VoiceXML 2.1 Processors" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent c-conformance" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-d-ecmascript-language-binding-for-dom-616 a cov:Clause ;
+    cov:clauseNumber "d-ecmascript-language-binding-for-dom" ;
+    cov:clauseTitle "D ECMAScript Language Binding for DOM" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-e-voicexml-media-type-617 a cov:Clause ;
+    cov:clauseNumber "e-voicexml-media-type" ;
+    cov:clauseTitle "E VoiceXML Media Type" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-f-references-618 a cov:Clause ;
+    cov:clauseNumber "f-references" ;
+    cov:clauseTitle "F References" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-f-1-normative-references-619 a cov:Clause ;
+    cov:clauseNumber "f-1-normative-references" ;
+    cov:clauseTitle "F.1 Normative References" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent f-references" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-ref-SIP-EX-620 a cov:Clause ;
+    cov:clauseNumber "ref_SIP_EX" ;
+    cov:clauseTitle "F.3 Acknowledgements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent f-references" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g-change-summary-621 a cov:Clause ;
+    cov:clauseNumber "g-change-summary" ;
+    cov:clauseTitle "G Change Summary" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent voice-extensible-markup-language-voicexml-2-1" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g-1-summary-of-changes-since-the-last-call-working-draft-622 a cov:Clause ;
+    cov:clauseNumber "g-1-summary-of-changes-since-the-last-call-working-draft" ;
+    cov:clauseTitle "G.1 Summary of changes since the Last Call Working Draft" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent g-change-summary" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g-2-summary-of-changes-since-the-candidate-recommendation-623 a cov:Clause ;
+    cov:clauseNumber "g-2-summary-of-changes-since-the-candidate-recommendation" ;
+    cov:clauseTitle "G.2 Summary of changes since the Candidate Recommendation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent g-change-summary" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-g-3-summary-of-changes-since-the-second-last-call-working-draft-624 a cov:Clause ;
+    cov:clauseNumber "g-3-summary-of-changes-since-the-second-last-call-working-draft" ;
+    cov:clauseTitle "G.3 Summary of changes since the second Last Call Working Draft" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:comment "parent g-change-summary" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-1-625 a cov:Clause ;
+    cov:clauseNumber "1" ;
+    cov:clauseTitle "Introduction" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-626 a cov:Clause ;
+    cov:clauseNumber "2" ;
+    cov:clauseTitle "Registration of application/voicexml+xml, application/ssml+xml," ;
+    cov:isLeaf false ;
+    cov:owningPhase "P7" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-1-627 a cov:Clause ;
+    cov:clauseNumber "2.1" ;
+    cov:clauseTitle "Encoding Considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-2-628 a cov:Clause ;
+    cov:clauseNumber "2.2" ;
+    cov:clauseTitle "Interoperability Considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-3-629 a cov:Clause ;
+    cov:clauseNumber "2.3" ;
+    cov:clauseTitle "Published Specifications" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-4-630 a cov:Clause ;
+    cov:clauseNumber "2.4" ;
+    cov:clauseTitle "Applications that Use These Media Types" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-5-631 a cov:Clause ;
+    cov:clauseNumber "2.5" ;
+    cov:clauseTitle "Security Considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-6-632 a cov:Clause ;
+    cov:clauseNumber "2.6" ;
+    cov:clauseTitle "Additional Information" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 2" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-6-1-633 a cov:Clause ;
+    cov:clauseNumber "2.6.1" ;
+    cov:clauseTitle "Magic Numbers" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 2.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-6-2-634 a cov:Clause ;
+    cov:clauseNumber "2.6.2" ;
+    cov:clauseTitle "File Extensions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 2.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-6-3-635 a cov:Clause ;
+    cov:clauseNumber "2.6.3" ;
+    cov:clauseTitle "Fragment Identifiers" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 2.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-6-4-636 a cov:Clause ;
+    cov:clauseNumber "2.6.4" ;
+    cov:clauseTitle "Macintosh File Type Code" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 2.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-6-5-637 a cov:Clause ;
+    cov:clauseNumber "2.6.5" ;
+    cov:clauseTitle "Person and Email Address to Contact for Further Information" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 2.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-6-6-638 a cov:Clause ;
+    cov:clauseNumber "2.6.6" ;
+    cov:clauseTitle "Intended Usage" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 2.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-2-6-7-639 a cov:Clause ;
+    cov:clauseNumber "2.6.7" ;
+    cov:clauseTitle "Change Controller" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 2.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-640 a cov:Clause ;
+    cov:clauseNumber "3" ;
+    cov:clauseTitle "Registration of application/srgs" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P7" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-1-641 a cov:Clause ;
+    cov:clauseNumber "3.1" ;
+    cov:clauseTitle "Encoding Considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-2-642 a cov:Clause ;
+    cov:clauseNumber "3.2" ;
+    cov:clauseTitle "Interoperability Considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-3-643 a cov:Clause ;
+    cov:clauseNumber "3.3" ;
+    cov:clauseTitle "Published Specifications" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-4-644 a cov:Clause ;
+    cov:clauseNumber "3.4" ;
+    cov:clauseTitle "Applications That Use This Media Type" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-5-645 a cov:Clause ;
+    cov:clauseNumber "3.5" ;
+    cov:clauseTitle "Security Considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-6-646 a cov:Clause ;
+    cov:clauseNumber "3.6" ;
+    cov:clauseTitle "Additional Information" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 3" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-6-1-647 a cov:Clause ;
+    cov:clauseNumber "3.6.1" ;
+    cov:clauseTitle "Magic Numbers" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 3.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-6-2-648 a cov:Clause ;
+    cov:clauseNumber "3.6.2" ;
+    cov:clauseTitle "File Extensions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 3.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-6-3-649 a cov:Clause ;
+    cov:clauseNumber "3.6.3" ;
+    cov:clauseTitle "Macintosh File Type Code" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 3.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-6-4-650 a cov:Clause ;
+    cov:clauseNumber "3.6.4" ;
+    cov:clauseTitle "Person and Email Address to Contact for Further Information" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 3.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-6-5-651 a cov:Clause ;
+    cov:clauseNumber "3.6.5" ;
+    cov:clauseTitle "Intended Usage" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 3.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-3-6-6-652 a cov:Clause ;
+    cov:clauseNumber "3.6.6" ;
+    cov:clauseTitle "Change Controller" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:comment "parent 3.6" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-4-653 a cov:Clause ;
+    cov:clauseNumber "4" ;
+    cov:clauseTitle "IANA Considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:label "clause"@en .
+
+voice:Clause-n-5-654 a cov:Clause ;
+    cov:clauseNumber "5" ;
+    cov:clauseTitle "Normative References" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P7" ;
+    rdfs:label "clause"@en .
+

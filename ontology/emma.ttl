@@ -1,0 +1,159 @@
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://hiltonroscoe.com/ns/gufo/voice#emma> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/voice#> ;
+    dc:title "EMMA constructs"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "Phase 6. EMMA, 10 February 2009. This module imports the spine only. It does not import XML."@en .
+
+skos:definition a owl:AnnotationProperty .
+cov:clauseNumber a owl:AnnotationProperty .
+dct:license a owl:AnnotationProperty .
+
+voice:EmmaElementType a owl:Class , gufo:Type ;
+    rdfs:label "EMMA element type"@en ;
+    skos:definition "A powertype whose instances are EMMA element types."@en ;
+    rdfs:comment "Particular: types. Stereotype: gufo:Type."@en .
+voice:EmmaLanguage a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:FormalLanguage ;
+    rdfs:label "EMMA language"@en ;
+    skos:definition "The rule-set of the EMMA recommendation of 10 February 2009."@en ;
+    cov:clauseNumber "s1.1" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType."@en .
+voice:EmmaDocument a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "EMMA document"@en ;
+    skos:definition "A document whose root is an emma element."@en ;
+    cov:clauseNumber "s3.1" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:Kind. Not a subclass of the XML document class, and not a VoiceXML document."@en .
+voice:EmmaElement a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "EMMA element"@en ;
+    skos:definition "An element in the EMMA namespace."@en ;
+    rdfs:comment "Particular: object. Stereotype: gufo:Kind."@en .
+voice:EmmaAttribute a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:IntrinsicMode ;
+    rdfs:label "EMMA attribute"@en ;
+    skos:definition "An attribute that inheres in an EMMA element."@en ;
+    rdfs:comment "Particular: intrinsic mode. Stereotype: gufo:Kind."@en .
+voice:Interpretation a owl:Class , gufo:SubKind , voice:EmmaElementType ;
+    rdfs:subClassOf voice:EmmaElement ;
+    rdfs:label "interpretation"@en ;
+    skos:definition "An element that carries one interpretation of user input."@en ;
+    cov:clauseNumber "s3.2" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType."@en .
+voice:OneOf a owl:Class , gufo:SubKind , voice:EmmaElementType ;
+    rdfs:subClassOf voice:EmmaElement ;
+    rdfs:label "one-of"@en ;
+    skos:definition "An element that groups alternative interpretations."@en ;
+    cov:clauseNumber "s3.3.1" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType."@en .
+voice:Group a owl:Class , gufo:SubKind , voice:EmmaElementType ;
+    rdfs:subClassOf voice:EmmaElement ;
+    rdfs:label "group"@en ;
+    skos:definition "An element that groups interpretations that belong together."@en ;
+    cov:clauseNumber "s3.3.2" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType."@en .
+voice:GroupInfo a owl:Class , gufo:SubKind , voice:EmmaElementType ;
+    rdfs:subClassOf voice:EmmaElement ;
+    rdfs:label "group-info"@en ;
+    skos:definition "An element that names the grouping criteria of a group."@en ;
+    cov:clauseNumber "s3.3.2.1" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType."@en .
+voice:Sequence a owl:Class , gufo:SubKind , voice:EmmaElementType ;
+    rdfs:subClassOf voice:EmmaElement ;
+    rdfs:label "sequence"@en ;
+    skos:definition "An element that groups interpretations in order."@en ;
+    cov:clauseNumber "s3.3.3" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType."@en .
+voice:Lattice a owl:Class , gufo:SubKind , voice:EmmaElementType ;
+    rdfs:subClassOf voice:EmmaElement ;
+    rdfs:label "lattice"@en ;
+    skos:definition "An element that carries a lattice of tokens."@en ;
+    cov:clauseNumber "s3.4" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType."@en .
+voice:EmmaArc a owl:Class , gufo:SubKind , voice:EmmaElementType ;
+    rdfs:subClassOf voice:EmmaElement ;
+    rdfs:label "EMMA arc"@en ;
+    skos:definition "An arc element of a lattice."@en ;
+    cov:clauseNumber "s3.4.1" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType."@en .
+voice:EmmaNode a owl:Class , gufo:SubKind , voice:EmmaElementType ;
+    rdfs:subClassOf voice:EmmaElement ;
+    rdfs:label "EMMA node"@en ;
+    skos:definition "A node element of a lattice."@en ;
+    cov:clauseNumber "s3.4.1" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType."@en .
+voice:Literal a owl:Class , gufo:SubKind , voice:EmmaElementType ;
+    rdfs:subClassOf voice:EmmaElement ;
+    rdfs:label "literal"@en ;
+    skos:definition "An element that carries literal semantics."@en ;
+    cov:clauseNumber "s3.5" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType."@en .
+voice:EmmaModel a owl:Class , gufo:SubKind , voice:EmmaElementType ;
+    rdfs:subClassOf voice:EmmaElement ;
+    rdfs:label "EMMA model"@en ;
+    skos:definition "An element that points at a data model. The element is not that model."@en ;
+    cov:clauseNumber "s4.1.1" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType."@en .
+voice:DerivedFrom a owl:Class , gufo:SubKind , voice:EmmaElementType ;
+    rdfs:subClassOf voice:EmmaElement ;
+    rdfs:label "derived-from"@en ;
+    skos:definition "An element that records how one interpretation was derived from another."@en ;
+    cov:clauseNumber "s4.1.2" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType."@en .
+voice:EmmaInfo a owl:Class , gufo:SubKind , voice:EmmaElementType ;
+    rdfs:subClassOf voice:EmmaElement ;
+    rdfs:label "EMMA info"@en ;
+    skos:definition "An element that carries application-specific annotation."@en ;
+    cov:clauseNumber "s4.1.4" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Also an instance of voice:EmmaElementType."@en .
+voice:NoInput a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:EmmaAttribute ;
+    rdfs:label "no-input"@en ;
+    skos:definition "An attribute that marks an interpretation as the lack of input."@en ;
+    cov:clauseNumber "s4.2.3" ;
+    rdfs:comment "Particular: intrinsic mode. Stereotype: gufo:SubKind."@en .
+voice:Uninterpreted a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:EmmaAttribute ;
+    rdfs:label "uninterpreted"@en ;
+    skos:definition "An attribute that marks input the processor did not interpret."@en ;
+    cov:clauseNumber "s4.2.4" ;
+    rdfs:comment "Particular: intrinsic mode. Stereotype: gufo:SubKind."@en .
+voice:EmmaLang a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:EmmaAttribute ;
+    rdfs:label "EMMA language attribute"@en ;
+    skos:definition "An attribute that names the human language of input. The attribute is not a language-tag class."@en ;
+    cov:clauseNumber "s4.2.5" ;
+    rdfs:comment "Particular: intrinsic mode. Stereotype: gufo:SubKind."@en .
+voice:Confidence a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Quality ;
+    rdfs:label "confidence"@en ;
+    skos:definition "A quality, inhering in an interpretation, whose value is a confidence score."@en ;
+    cov:clauseNumber "s4.2.8" ;
+    rdfs:comment "Particular: quality. Stereotype: gufo:Kind. The value is voice:hasConfidenceValue. The interpretation element is not this quality."@en .
+voice:EmmaProcessor a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Object ;
+    rdfs:label "EMMA processor"@en ;
+    skos:definition "A processor that produces or consumes EMMA documents."@en ;
+    cov:clauseNumber "s5.3" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:Kind. Direct parent gufo:Object. No finer gUFO class applies: a program is not a functional complex, a collection, or a quantity."@en .
+
+voice:hasConfidenceValue a owl:DatatypeProperty ;
+    rdfs:subPropertyOf gufo:hasQualityValue ;
+    rdfs:domain voice:Confidence ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "has confidence value"@en ;
+    skos:definition "The decimal confidence of an interpretation."@en ;
+    cov:clauseNumber "s4.2.8" .
+
+voice:EmmaDocument owl:disjointWith voice:VoiceXmlDocument .

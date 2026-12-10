@@ -1,0 +1,112 @@
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Citation record. A reasoned spine does not import this module.
+# This module does not import XML, Namespaces, DOM, XML Base, or any voice module.
+# It declares no domain class.
+
+<https://hiltonroscoe.com/ns/gufo/voice#citations> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/citation#> , <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "Voice Browser citation record"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment """
+        Edition strings for documents the Voice Browser recommendations name
+        and that this ontology does not treat as the same edition of an
+        imported ontology. citedEdition and modeledEdition differ wherever
+        both are stated, so those ontologies are not imported.
+    """@en .
+
+dct:license a owl:AnnotationProperty .
+
+# A cited publication is an object. A formal language is the rule-set, and it is not that object.
+markup:FormalLanguage owl:disjointWith markup:ReferencedPublication .
+
+voice:citedXml21 a markup:ReferencedPublication ;
+    rdfs:label "XML 1.0 as cited by VoiceXML 2.1"@en ;
+    cit:citedEdition "Extensible Markup Language (XML) 1.0, W3C Recommendation, February 2004" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xml#> .
+
+voice:citedXml20 a markup:ReferencedPublication ;
+    rdfs:label "XML 1.0 as cited by VoiceXML 2.0"@en ;
+    cit:citedEdition "Extensible Markup Language (XML) 1.0, W3C Recommendation, 6 October 2000" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xml#> .
+
+<https://hiltonroscoe.com/ns/gufo/xml#> cit:modeledEdition "XML 1.0 Fifth Edition, 26 November 2008" .
+
+voice:citedNamespaces21 a markup:ReferencedPublication ;
+    rdfs:label "Namespaces as cited by VoiceXML 2.1"@en ;
+    cit:citedEdition "Namespaces in XML 1.0 (Second Edition), 16 August 2006, or the undated latest version at https://www.w3.org/TR/xml-names/" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xmlns#> .
+
+voice:citedNamespaces20 a markup:ReferencedPublication ;
+    rdfs:label "Namespaces as cited by VoiceXML 2.0"@en ;
+    cit:citedEdition "Namespaces in XML, W3C Recommendation, January 1999" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xmlns#> .
+
+<https://hiltonroscoe.com/ns/gufo/xmlns#> cit:modeledEdition "Namespaces in XML 1.0 Third Edition, 8 December 2009" .
+
+voice:citedDom2 a markup:ReferencedPublication ;
+    rdfs:label "DOM Level 2 as cited by VoiceXML 2.1"@en ;
+    cit:citedEdition "DOM Level 2, W3C Recommendation, November 2000" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/dom#> .
+
+<https://hiltonroscoe.com/ns/gufo/dom#> cit:modeledEdition "DOM Standard Review Draft, 15 June 2020" .
+
+voice:citedXmlBase a markup:ReferencedPublication ;
+    rdfs:label "XML Base as cited by VoiceXML 2.0"@en ;
+    cit:citedEdition "XML Base, W3C Recommendation, June 2001" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xmlbase#> .
+
+<https://hiltonroscoe.com/ns/gufo/xmlbase#> cit:modeledEdition "XML Base (Second Edition), 28 January 2009" .
+
+voice:citedSsmlCr a markup:ReferencedPublication ;
+    rdfs:label "SSML 1.0 Candidate Recommendation"@en ;
+    cit:citedEdition "Speech Synthesis Markup Language Version 1.0, W3C Candidate Recommendation, 18 December 2003" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/voice#ssml> ;
+    rdfs:comment "The draft reuses the Recommendation anchors, so it is not a second extract. This ontology axiomatizes the Recommendation of 7 September 2004 in ontology/ssml.ttl."@en .
+
+<https://hiltonroscoe.com/ns/gufo/voice#ssml> cit:modeledEdition "Speech Synthesis Markup Language (SSML) Version 1.0, W3C Recommendation, 7 September 2004" .
+
+voice:citedSrgsPr a markup:ReferencedPublication ;
+    rdfs:label "SRGS 1.0 Proposed Recommendation"@en ;
+    cit:citedEdition "Speech Recognition Grammar Specification Version 1.0, W3C Proposed Recommendation, 18 December 2003" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/voice#srgs> ;
+    rdfs:comment "The draft reuses the Recommendation anchors, so it is not a second extract. This ontology axiomatizes the Recommendation of 16 March 2004 in ontology/srgs.ttl."@en .
+
+<https://hiltonroscoe.com/ns/gufo/voice#srgs> cit:modeledEdition "Speech Recognition Grammar Specification Version 1.0, W3C Recommendation, 16 March 2004" .
+
+voice:citedEcma262 a markup:ReferencedPublication ;
+    rdfs:label "ECMA-262"@en ;
+    cit:citedEdition "Standard ECMA-262 ECMAScript Language Specification, December 1999" ;
+    rdfs:comment "No ontology of that edition is imported. No ECMAScript class is declared in this namespace. voice:ScriptElement is the VoiceXML element."@en .
+
+voice:citedRfc2119 a markup:ReferencedPublication ;
+    rdfs:label "RFC 2119"@en ;
+    cit:citedEdition "RFC 2119, Key words for use in RFCs to Indicate Requirement Levels, March 1997" .
+
+voice:citedRfc2388 a markup:ReferencedPublication ;
+    rdfs:label "RFC 2388"@en ;
+    cit:citedEdition "RFC 2388, Returning Values from Forms: multipart/form-data, August 1998" .
+
+voice:citedRfc2616 a markup:ReferencedPublication ;
+    rdfs:label "RFC 2616"@en ;
+    cit:citedEdition "RFC 2616, Hypertext Transfer Protocol HTTP/1.1, June 1999" .
+
+voice:citedRfc3023 a markup:ReferencedPublication ;
+    rdfs:label "RFC 3023"@en ;
+    cit:citedEdition "RFC 3023, XML Media Types, January 2001" .
+
+voice:citedRfc3987 a markup:ReferencedPublication ;
+    rdfs:label "RFC 3987"@en ;
+    cit:citedEdition "RFC 3987, Internationalized Resource Identifiers, January 2005" ;
+    rdfs:comment "Informative in VoiceXML 2.1. No IRI class is declared in this namespace."@en .
+
+voice:citedCcxml a markup:ReferencedPublication ;
+    rdfs:label "CCXML 1.0"@en ;
+    cit:citedEdition "Voice Browser Call Control: CCXML Version 1.0, W3C Recommendation, 5 July 2011" ;
+    rdfs:comment "RFC 4267 registers a CCXML media type. This ontology does not axiomatize CCXML. The media type is an individual of voice:SpeechMediaType."@en .

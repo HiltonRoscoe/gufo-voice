@@ -1,0 +1,63 @@
+@prefix voice: <https://hiltonroscoe.com/ns/gufo/voice#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://hiltonroscoe.com/ns/gufo/voice#srgs> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/voice#> ;
+    dc:title "SRGS constructs"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "Phase 4. SRGS 1.0, 16 March 2004. The grammar document is not the VoiceXML grammar element. This module imports the spine only."@en .
+
+skos:definition a owl:AnnotationProperty .
+cov:clauseNumber a owl:AnnotationProperty .
+dct:license a owl:AnnotationProperty .
+
+voice:SrgsLanguage a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:FormalLanguage ;
+    rdfs:label "SRGS language"@en ;
+    skos:definition "The rule-set of the speech-recognition grammar recommendation of 16 March 2004."@en ;
+    cov:clauseNumber "id-S1.2" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. VoiceXML 2.1 cites this recommendation. The Proposed Recommendation of 18 December 2003 is a citation, not this individual."@en .
+voice:SrgsGrammarDocument a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "SRGS grammar document"@en ;
+    skos:definition "A grammar document, either the XML form or the ABNF form."@en ;
+    rdfs:comment "Particular: object. Stereotype: gufo:Kind. The VoiceXML grammar element points at a document of this class and is not this document."@en .
+voice:SrgsXmlDocument a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:SrgsGrammarDocument ;
+    rdfs:label "SRGS XML grammar"@en ;
+    skos:definition "A grammar document in the XML form."@en ;
+    cov:clauseNumber "id-S2.1-xml" ;
+    cov:clauseNumber "id-S4.3" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Not a subclass of the XML document class. Disjoint with the ABNF form."@en .
+voice:SrgsAbnfDocument a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf voice:SrgsGrammarDocument ;
+    rdfs:label "SRGS ABNF grammar"@en ;
+    skos:definition "A grammar document in the ABNF form."@en ;
+    cov:clauseNumber "id-S2.1-abnf" ;
+    cov:clauseNumber "id-S4.2" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:SubKind. An ABNF grammar is not an XML document. Disjoint with the XML form."@en .
+voice:SrgsRule a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "grammar rule"@en ;
+    skos:definition "A named rule in a grammar. The rule is a rule-set fragment, not a document and not an element."@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType."@en .
+voice:SrgsProcessor a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Object ;
+    rdfs:label "SRGS processor"@en ;
+    skos:definition "A processor that accepts SRGS grammar documents."@en ;
+    cov:clauseNumber "id-S1.1" ;
+    cov:clauseNumber "id-S5.4" ;
+    cov:clauseNumber "id-S5.6" ;
+    rdfs:comment "Particular: object. Stereotype: gufo:Kind. Direct parent gufo:Object. No finer gUFO class applies: a program is not a functional complex, a collection, or a quantity."@en .
+voice:SrgsXmlDocument owl:disjointWith voice:SrgsAbnfDocument .
+voice:SrgsGrammarDocument owl:disjointWith voice:GrammarElement .
+voice:SrgsXmlDocument owl:disjointWith voice:VoiceXmlDocument .
+voice:SrgsGrammarDocument owl:disjointWith voice:VoiceXmlDocument .
